@@ -289,3 +289,43 @@ Gaps (UNKNOWN):
   - Gift card minimum (rules state one cash/prize minimum only).
   - Referral program: none found on official pages. Operator affiliate program: none found.
 
+----------------------------------------------------------------------
+6. CHUMBA CASINO  (slug: chumba-casino)
+----------------------------------------------------------------------
+Domain check: chumbacasino.com/terms-and-conditions and /sweeps-rules link to PDFs on VGW's content
+server (edge.sitecorecloud.io/vgwholdings...). The Terms name VGW Malta Limited as owner and operator.
+Treated as official.
+
+Official pages fetched 2026-12-16:
+  - Terms and Conditions v29.0, last updated 1 Dec 2026 (PDF)
+  - Sweeps Rules v28.0, last updated 1 Dec 2026 (PDF)
+  - help.chumbacasino.com was not read (not needed for the fields below; see gaps).
+
+Facts confirmed:
+  [VERIFIED] Operator: VGW Malta Limited; sweepstakes sponsor VGW Games Limited (Malta, C76814).
+  [VERIFIED] Daily Bonus: offered "at our election" to enabled participants, once per day; "the daily
+             clock resets every 24 hours" (Rules 3). Amount not stated.
+  [VERIFIED] Free entry request (online, handwritten card photographed in the app): 5 SC (Rules 3).
+  [VERIFIED] Redemption: minimum US$100 = 100 SC for any prize; US$1 per SC prize ratio; played once,
+             up to 20 plays at sponsor discretion; Florida US$5,000 per spin; US$10,000/day cap
+             (Rules 4.4, 4.6, 6.5, 6.7, 6.8).
+  [VERIFIED] Expiration: SC valid 60 days from last login (Rules 3.7).
+  [VERIFIED] Minimum age 21 or age of majority if higher (Rules 1.1; Terms 3.1).
+  [VERIFIED] OPERATOR, all play excluded: WA, MI, MT, CT, NV, DE (Terms "Excluded Territory").
+  [VERIFIED] OPERATOR, Promotional Play excluded: CA, ID, IN, LA, ME, MS, NJ, NY, OK, TN, UT, WV
+             (Terms notice and 3.1(b)(ii); Rules 1.1). For these 12 states Standard Play (Gold Coins) is
+             stored as AVAILABLE because the Terms restrict it only in the Excluded Territories.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Named in both the TN AG and NY AG lists.
+
+Conflicts between sources:
+  - Daily reset: "every 24 hours" does not say fixed time or rolling from claim. Stored as UNKNOWN rather
+    than guessing.
+  - Third-party news gives differing counts of VGW state exits; the official lists above are used.
+  - Third-party news reports VGW's LuckyLand Slots brand closed in 2026 and says Chumba is unaffected.
+
+Gaps (UNKNOWN):
+  - Daily bonus amount; signup bonus amount.
+  - Referral program: not found in the Terms or Rules. Operator affiliate program: not found.
+  - Help-center articles on verification documents were not read; verification is stored as the
+    Rules describe it.
+
