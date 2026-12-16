@@ -115,3 +115,55 @@ Gaps (UNKNOWN):
   - Operator affiliate program: no official affiliate terms found.
   - Any state not listed above: UNKNOWN (no row). Florida has a redemption cap, not a restriction.
 
+----------------------------------------------------------------------
+2. MODO  (slug: modo)
+----------------------------------------------------------------------
+Domain check: modo.us is the site named in the Terms and Rules ("www.modo.us"). Its /terms-of-use and
+/rules pages redirect to PDFs on the same domain. Both treated as official.
+
+Official pages fetched 2026-12-16:
+  - https://modo.us/modo-terms-of-use.pdf (Terms of Use, effective 14 Dec 2026)
+  - https://modo.us/promo-rules.pdf (Sweepstakes Official Rules, last updated 7 Dec 2026)
+  - modo.us HTML pages are a JavaScript app; /restricted-states, /referrals, /amoe and /welcome/offer
+    could not be read without running the app.
+
+Facts confirmed:
+  [VERIFIED] Operator: ARB Gaming, LLC d/b/a Modo.us, Delaware LLC, mailing address Scottsdale AZ
+             (Rules 1; Terms preamble).
+  [VERIFIED] Daily Logon Reward: Sweepstakes Coins (SC), once per day, amount varies and is shown in
+             the app; "the daily clock resets daily at midnight ET" (Rules 6.A). Stored as FIXED_DAILY
+             00:00 America/New_York.
+  [VERIFIED] Mail-in request: 3 SC per request; 12-digit code valid 30 days; signed handwritten card;
+             signature must match verified ID; posted from the verified home state (Rules 6.E).
+  [VERIFIED] Social media giveaways (Rules 6.C).
+  [VERIFIED] Redemption minimums: gift card 20 SC, cash 50 SC, "unless otherwise displayed on the
+             Platform"; free SC played through at least once, operator may require up to 30 plays;
+             one request per day; up to 30 days processing; Florida cap USD 5,000 per monthly entry
+             period (Rules 7, 9).
+  [VERIFIED] Expiration: Virtual Coins expire after 60 days without coin gameplay (Dormant); promotional
+             credits expire after 60 days of inactivity (Terms 12.11, 13.7, 4.9).
+  [VERIFIED] Verification: KYC before redeeming (photo ID, facial scan, proof of address, SSN), plus
+             utility bill, source of funds, location services (Rules 8; Terms 14).
+  [VERIFIED] Minimum age: 21 for the Sweepstakes (Rules 2); 18 for the Service (Terms 3.1). Seed stores 21
+             on the redemption rule.
+  [VERIFIED] OPERATOR restrictions: Washington for all services (Terms 3.4) and for the Sweepstakes.
+             Sweepstakes excluded while located in AZ, CA, CT, DE, ID, IN, LA, ME, MI, MT, NV, NJ, NY,
+             OK, TN, UT, WA, WV (Rules 2): stored as RESTRICTED for SWEEPSTAKES, PROMO_CURRENCY and
+             REDEMPTION. Registration and Gold Coin play in those states are not addressed: UNKNOWN.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). TN AG release lists "Modo". Not on the NY AG list.
+  [PARTIALLY_VERIFIED] Referral: up to 10 referred users (Rules 6.D); reward amounts are on an app-only
+             page that could not be read.
+
+Conflicts between sources:
+  - Minimum age differs by document (18 Terms, 21 Sweepstakes). Not a conflict of fact; both stored in notes.
+  - Third-party sources disagree on the entity (ARB Gaming LLC vs ARB Interactive). Official documents
+    name ARB Gaming, LLC only.
+
+Gaps (UNKNOWN):
+  - Daily reward amount and streak schedule; welcome/signup bonus (app-only pages).
+  - Referral reward amounts.
+  - USD redemption ratio per SC (not stated in the fetched documents).
+  - Support/help center URL (no public help center found; support appears to be in-app).
+  - Operator affiliate program terms.
+  - Third-party press reports a "super gaming app" with prediction markets. Not a shutdown; not stored.
+
