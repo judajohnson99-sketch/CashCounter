@@ -167,3 +167,49 @@ Gaps (UNKNOWN):
   - Operator affiliate program terms.
   - Third-party press reports a "super gaming app" with prediction markets. Not a shutdown; not stored.
 
+----------------------------------------------------------------------
+3. ZULA CASINO  (slug: zula-casino)
+----------------------------------------------------------------------
+Domain check: zulacasino.com footer names SCPS LLC as operator of the sweepstakes promotions and links
+the support portal support.zulacasino.com. Both treated as official.
+
+Fetch method: zulacasino.com returns HTTP 403 to plain HTTP clients. Its promotion and About pages were
+read by rendering them in a headless browser. The Terms and Conditions link serves a file download; the
+attempt to download it through the headless browser was blocked by this session's permission
+classifier, so the Terms were NOT fetched and nothing from them is used. The support portal (Zoho Desk)
+was read the same way and does not block plain clients.
+
+Official pages fetched 2026-12-16:
+  - https://www.zulacasino.com/about-us
+  - https://www.zulacasino.com/promotions/promo/daily-login-bonus
+  - https://www.zulacasino.com/promotions/promo/zula-casino-sign-up-promotion
+  - Support articles: Important Updates for CA Players; Important updates for TN players; minimum age;
+    why verify; where to read the Terms (links to the same download)
+
+Facts confirmed:
+  [PARTIALLY_VERIFIED] Operator: SCPS LLC (site footer and About page). Full legal details would be in
+             the Terms, not fetched.
+  [VERIFIED] Daily login bonus: GC plus SC, claimed once per day in the Coin Store; amount not stated.
+  [VERIFIED] Sign-up package: up to 120,000 GC and 10 SC, split across registration (2 SC), phone
+             verification (3), email consent (2), SMS consent (2), daily login (1).
+  [VERIFIED] Minimum age 18 in the US, may be higher by location (support article).
+  [VERIFIED] Verification: identity documents required for prize redemption (support article).
+  [VERIFIED] OPERATOR exit, California: SC play ended 22 Dec 2025 10:00 a.m. ET; Gold Coin play only;
+             KYC deadline 17 Dec 2025 and redemption deadline 26 Dec 2025 (support article).
+  [VERIFIED] OPERATOR exit, Tennessee: SC play ended 22 Jan 2026 10:00 a.m. ET; unredeemed SC forfeited
+             after 26 Jan 2026; Gold Coin play continues (support article).
+             For CA and TN: SWEEPSTAKES, PROMO_CURRENCY, REDEMPTION RESTRICTED; ENTERTAINMENT AVAILABLE.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Zula is named in both the TN AG and NY AG lists.
+
+Conflicts between sources:
+  - None between official pages read. Third-party reviews were not used.
+
+Gaps (UNKNOWN or UNVERIFIED):
+  - Terms and Conditions (restricted-state list, redemption minimums, playthrough, expiration, referral
+    terms): UNVERIFIED, document not fetched. Retry needs permission to download the Terms file.
+  - Daily reset time and type: not stated. resetType UNKNOWN.
+  - Daily SC amount.
+  - Referral program: no official page found; none stored.
+  - Operator affiliate program: footer has "Become an Affiliate"; terms not read.
+  - All states other than CA, TN and the section 0 laws: UNKNOWN.
+

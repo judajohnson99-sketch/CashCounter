@@ -1,0 +1,541 @@
+{
+  "slug": "zula-casino",
+  "name": "Zula Casino",
+  "description": "Social casino with Gold Coins for play and Sweeps Coins for sweepstakes promotions.",
+  "officialUrl": "https://www.zulacasino.com",
+  "rulesUrl": "https://www.zulacasino.com/terms-and-conditions",
+  "supportUrl": "https://support.zulacasino.com/portal/en/kb",
+  "facts": {
+    "legalEntity": "SCPS LLC (named on zulacasino.com as the operator of the sweepstakes promotions)",
+    "operationalNotice": "Withdrew sweepstakes (Sweeps Coins) play from California from 22 Dec 2025 and from Tennessee from 22 Jan 2026; Gold Coin play continues there. Named by the Tennessee and New York Attorneys General among platforms that agreed to comply with cease-and-desist letters.",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "sources": [
+      "about",
+      "kb-ca",
+      "kb-tn",
+      "tn-ag-2025-12-29",
+      "ny-ag-2025-06-06"
+    ],
+    "lastVerifiedAt": "2026-12-16T12:00:00Z",
+    "verifiedBy": "phase-2b-research",
+    "provenanceNotes": "Entity: About Us page and site footer ('The sweepstakes promotions offered are operated by SCPS LLC'). The Terms and Conditions document, which would state the full legal entity, could not be fetched. Exits: support articles for CA and TN players."
+  },
+  "sources": [
+    {
+      "key": "about",
+      "url": "https://www.zulacasino.com/about-us",
+      "type": "OFFICIAL_SITE",
+      "title": "Zula Casino About Us page"
+    },
+    {
+      "key": "daily",
+      "url": "https://www.zulacasino.com/promotions/promo/daily-login-bonus",
+      "type": "OFFICIAL_SITE",
+      "title": "Zula Casino Daily Login Bonus promotion page"
+    },
+    {
+      "key": "signup",
+      "url": "https://www.zulacasino.com/promotions/promo/zula-casino-sign-up-promotion",
+      "type": "OFFICIAL_SITE",
+      "title": "Zula Casino Sign Up Promotion page"
+    },
+    {
+      "key": "tc",
+      "url": "https://www.zulacasino.com/terms-and-conditions",
+      "type": "OFFICIAL_RULES",
+      "title": "Zula Casino Terms and Conditions (download; not fetched this session)"
+    },
+    {
+      "key": "kb-ca",
+      "url": "https://support.zulacasino.com/portal/en/kb/articles/zula-important-updates-for-ca-players",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Zula support: Important Updates for CA Players"
+    },
+    {
+      "key": "kb-tn",
+      "url": "https://support.zulacasino.com/portal/en/kb/articles/zula-important-updates-for-tn-players",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Zula support: Important updates for TN players"
+    },
+    {
+      "key": "kb-age",
+      "url": "https://support.zulacasino.com/portal/en/kb/articles/what-is-the-minimum-age-to-play-our-games-11-8-2023",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Zula support: What is the minimum age to play our games?"
+    },
+    {
+      "key": "kb-verify",
+      "url": "https://support.zulacasino.com/portal/en/kb/articles/zula-why-do-i-need-to-verify-my-account",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Zula support: Why do I need to verify my account?"
+    },
+    {
+      "key": "tn-sb2136",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2136&GA=114",
+      "type": "REGULATOR",
+      "title": "Tennessee General Assembly: SB2136 (Public Chapter 1117), online sweepstakes games unlawful"
+    },
+    {
+      "key": "tn-ag-2025-12-29",
+      "url": "https://www.tn.gov/attorneygeneral/news/2025/12/29/pr25-61.html",
+      "type": "REGULATOR",
+      "title": "Tennessee Attorney General press release, 29 Dec 2025: cease-and-desist letters to online sweepstakes casinos"
+    },
+    {
+      "key": "ny-s5935",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S5935",
+      "type": "REGULATOR",
+      "title": "New York Senate: S5935A, signed 5 Dec 2025 (chapter 605), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ct-pa25-112",
+      "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00112-R00SB-01235-PA.PDF",
+      "type": "REGULATOR",
+      "title": "Connecticut Public Act 25-112 (SB 1235), section 14 amending CGS 42-301"
+    },
+    {
+      "key": "me-pl645",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0825&item=3&snum=132",
+      "type": "REGULATOR",
+      "title": "Maine Public Law 2026 chapter 645 (LD 2007): online sweepstakes games prohibited"
+    },
+    {
+      "key": "ok-sb1589",
+      "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1589%20ENR.PDF",
+      "type": "REGULATOR",
+      "title": "Oklahoma Enrolled SB 1589 (2026), amending 21 O.S. 941, enacted over veto"
+    },
+    {
+      "key": "ny-ag-2025-06-06",
+      "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-stops-illegal-online-sweepstakes-casinos",
+      "type": "REGULATOR",
+      "title": "New York Attorney General press release, 6 Jun 2025: 26 sweepstakes casinos end sale of sweepstakes coins in New York"
+    }
+  ],
+  "rewardRules": [
+    {
+      "key": "daily-login",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "DAILY",
+      "resetType": "UNKNOWN",
+      "eligibilityNotes": "Daily login bonus of Gold Coins plus Sweeps Coins, claimed once per day in the Coin Store, for eligible registered players in non-restricted jurisdictions. Amount and reset time are not stated on the promotion page. Free SC go to the unplayed balance.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "daily"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Daily Login Bonus promotion page, 'How to claim' and promotion terms. The sign-up page lists 'Daily Login 10,000 GC / 1 SC' as one line of the welcome package, not as the ongoing daily amount."
+    },
+    {
+      "key": "signup",
+      "rewardType": "SIGNUP_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "amountMax": "10",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "ONE_TIME",
+      "eligibilityNotes": "Welcome package up to 120,000 GC and 10 SC, split by action: registration 2 SC, phone verification 3 SC, email consent 2 SC, SMS consent 2 SC, daily login 1 SC (Facebook and Google links give GC only). Offered to new players who consent to communications.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "signup"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sign Up Promotion page, 'Your Welcome Package Breakdown' table."
+    }
+  ],
+  "redemptionRules": [
+    {
+      "key": "sc",
+      "currencyCode": "SC",
+      "verificationRequirements": "Account and identity verification (identity documents) is required to confirm eligibility for prize redemptions; bank and address verification articles exist in the support center.",
+      "minimumAge": 18,
+      "additionalConditions": "Redemption minimums, playthrough and expiration are in the Terms and Conditions, which could not be fetched; they are not confirmed.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "kb-age",
+        "kb-verify",
+        "tc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Support articles on minimum age (18 in the US, may be higher by location) and verification. All other redemption fields are not confirmed."
+    }
+  ],
+  "stateRules": [
+    {
+      "key": "exit-ca-sweepstakes",
+      "jurisdictionCode": "CA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "effectiveFrom": "2025-12-22T15:00:00Z",
+      "notes": "Zula stopped Sweeps Coins play in California from 22 Dec 2025, 10:00 a.m. ET; California players have access to the social (Gold Coin) platform only.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "kb-ca"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Support article 'Important Updates for CA Players'. The article cites recent regulatory changes; the California statute itself was not fetched."
+    },
+    {
+      "key": "exit-ca-promo-currency",
+      "jurisdictionCode": "CA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "effectiveFrom": "2025-12-22T15:00:00Z",
+      "notes": "Zula stopped Sweeps Coins play in California from 22 Dec 2025, 10:00 a.m. ET; California players have access to the social (Gold Coin) platform only.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "kb-ca"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Support article 'Important Updates for CA Players'. The article cites recent regulatory changes; the California statute itself was not fetched."
+    },
+    {
+      "key": "exit-ca-redemption",
+      "jurisdictionCode": "CA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "effectiveFrom": "2025-12-22T15:00:00Z",
+      "notes": "Zula stopped Sweeps Coins play in California from 22 Dec 2025, 10:00 a.m. ET; California players have access to the social (Gold Coin) platform only.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "kb-ca"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Support article 'Important Updates for CA Players'. The article cites recent regulatory changes; the California statute itself was not fetched."
+    },
+    {
+      "key": "exit-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "effectiveFrom": "2026-01-22T15:00:00Z",
+      "notes": "Zula withdrew sweepstakes services from Tennessee from 22 Jan 2026, 10:00 a.m. ET; Gold Coin play continues.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "kb-tn"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Support article 'Important updates for TN players'."
+    },
+    {
+      "key": "exit-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "effectiveFrom": "2026-01-22T15:00:00Z",
+      "notes": "Zula withdrew sweepstakes services from Tennessee from 22 Jan 2026, 10:00 a.m. ET; Gold Coin play continues.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "kb-tn"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Support article 'Important updates for TN players'."
+    },
+    {
+      "key": "exit-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "effectiveFrom": "2026-01-22T15:00:00Z",
+      "notes": "Zula withdrew sweepstakes services from Tennessee from 22 Jan 2026, 10:00 a.m. ET; Gold Coin play continues.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "kb-tn"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Support article 'Important updates for TN players'."
+    },
+    {
+      "key": "gc-ca",
+      "jurisdictionCode": "CA",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin (social) play remains available after the sweepstakes exit.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "kb-ca"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Support article 'Important Updates for CA Players' ('access to our social platform only')."
+    },
+    {
+      "key": "gc-tn",
+      "jurisdictionCode": "TN",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin (social) play remains available after the sweepstakes exit.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "kb-tn"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Support article 'Important updates for TN players' (Gold Coins balance unaffected; play continues)."
+    },
+    {
+      "key": "law-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    }
+  ],
+  "referralPrograms": []
+}
