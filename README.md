@@ -3,7 +3,7 @@
 An information and organization tool for free promotional rewards from sweepstakes platforms.
 It is not a gambling product. See `CLAUDE.md` for product and engineering rules and `docs/DECISIONS.md` for stack choices.
 
-Phase 1 status: foundation and authentication only.
+Status: Phase 1 (foundation, authentication) and Phase 2A (platform schema, eligibility and availability engines; no UI yet).
 
 ## Requirements
 

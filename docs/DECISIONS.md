@@ -43,3 +43,43 @@ One line of reasoning per choice. Newest at the bottom.
 - Outbound HTTPS works (npm registry, PyPI, arbitrary sites), so web fetch for Phase 2B is available.
 - Preinstalled Chromium is revision 1243; the project's Playwright 1.66 expects 1259. Set `PLAYWRIGHT_CHROMIUM_PATH=/opt/pw-browsers/chromium` here.
 - `npm audit` reports 4 moderate advisories, all in `drizzle-kit`'s dev-only esbuild dependency (dev server CORS issue; drizzle-kit does not run a dev server). Not shipped to production.
+
+## Phase 2A — Platform schema and engines
+
+| Area | Choice | Why |
+| --- | --- | --- |
+| Time library | `temporal-polyfill` (TC39 Temporal API) | Timezone-aware, explicit DST disambiguation, will become native. |
+| Skipped/repeated reset times | Temporal "compatible" disambiguation: a reset in a skipped hour moves forward by the gap; in a repeated hour it fires at the first occurrence only | Matches RFC 5545 calendar behaviour; a window never resets twice in one night. Tested for New York and Santiago (DST at midnight). |
+| Rolling interval | Elapsed time (instant + minutes), not wall clock | "24 hours after your last claim" is elapsed time; across DST the wall-clock time shifts by an hour, which the display shows. |
+| Availability states | FIXED_DAILY: AVAILABLE_NOW / COLLECTED. ROLLING: AVAILABLE_NOW / UPCOMING. UNKNOWN for UNKNOWN resets and any missing/invalid field | Reminders are only possible when `canScheduleReminder` is true, i.e. a time was computed from documented data. |
+| Claims in the future | Ignored | A claim after `now` is bad data and must not mark a reward collected. |
+| Enums | Domain constant arrays (`src/modules/platforms/domain/types.ts`) feed `pgEnum` | Engines and database cannot drift. |
+| OUTDATED | Not a storable enum value; derived at read time from `last_verified_at` vs `PLATFORM_STALE_AFTER_DAYS` (default 90). Never-verified rows keep their stored status but are flagged stale | The stored status is never overwritten. |
+| VERIFIED integrity | CHECK: VERIFIED / PARTIALLY_VERIFIED require `last_verified_at` | A verification without a date cannot age. |
+| Provenance links | One join table per record type (`*_sources`), cascade on record delete, RESTRICT on source delete | Real FKs; a cited source cannot disappear. The "at least one source" rule is enforced by the engine (unsourced rows are ignored with reason `IGNORED_UNSOURCED`) and will be enforced on write in Phase 5. |
+| State rule timing | `effective_from` / `effective_until` as instants (not dates) | A date has no meaning without a zone and US states span zones; the editor resolves the source's local date to an instant once. `effective_until` retires superseded rows without deleting them, otherwise "most restrictive wins" would keep an old restriction alive forever. |
+| Row statuses | state_rule rows assert AVAILABLE, PARTIALLY_AVAILABLE or RESTRICTED; absence of a row is UNKNOWN | UNKNOWN is never stored as if it were data. |
+| Reset field integrity | CHECK: FIXED_DAILY needs time and zone; ROLLING needs interval > 0; UNKNOWN must have no time, zone or interval | A guessed time cannot be stored on an UNKNOWN rule. |
+| Amounts | `numeric` (strings in TypeScript) | Never floats. |
+| Jurisdictions | 50 states + DC inserted by migration 0002 (USPS codes) | Reference data, not operator facts; FK target for state rules. |
+| Audit log | Table only (`entity_type`, `entity_id`, `field`, previous/new jsonb, editor FK set null + `editor_label`, source FK) | Phase 5 adds the workflow; history survives editor account deletion. |
+
+### Eligibility precedence: two fixes to the specified rules
+
+The specified order was: REGISTRATION RESTRICTED -> RESTRICTED; all five AVAILABLE -> AVAILABLE;
+REGISTRATION UNKNOWN or all five UNKNOWN -> UNKNOWN; anything else -> PARTIALLY_AVAILABLE.
+Two cases fell into "anything else" and overstated availability:
+
+- **Fix A**: registration open, all four other checks RESTRICTED -> now RESTRICTED (`ONLY_REGISTRATION_OPEN`).
+  You can make an account but can use nothing.
+- **Fix B**: registration open, no other check AVAILABLE or PARTIALLY_AVAILABLE (a mix of RESTRICTED and UNKNOWN,
+  or all UNKNOWN) -> now UNKNOWN (`NOTHING_KNOWN_BEYOND_REGISTRATION`). Otherwise "we only know sign-up works"
+  became a positive availability claim, against "UNKNOWN is never AVAILABLE".
+
+"All five UNKNOWN" is already covered by "REGISTRATION UNKNOWN". An exhaustive test over all 1,024 combinations
+checks that overall AVAILABLE happens only when all five checks are AVAILABLE.
+
+### Open question for later phases
+
+`state_rules.platform_id` is required, as specified, so a state law that applies to every platform is stored once
+per platform. If that gets repetitive, a nullable `platform_id` meaning "all platforms" would be a small change.

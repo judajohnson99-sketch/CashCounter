@@ -28,3 +28,17 @@ ENGINEERING
 - `src/jobs/` — idempotent background jobs, callable from a cron route or a pg-boss worker.
 - `src/db/schema.ts` + `drizzle/` — schema and generated SQL migrations (`npm run db:generate`).
 - Decisions and reasons: `docs/DECISIONS.md`.
+- `src/modules/platforms/domain/` — the eligibility engine (`eligibility.ts`), availability engine (`availability.ts`)
+  and read-time verification/staleness (`verification.ts`). Time math uses `temporal-polyfill` (Temporal API).
+
+## Environment: database URLs in the Claude Code web container
+
+The container presets `DATABASE_URL` and `TEST_DATABASE_URL` to Neon hosts. Outbound TCP 5432 is blocked there,
+so Neon is unreachable, and these shell variables override `.env`. Start the local Postgres
+(`service postgresql start`) and override both on every command that touches the database, e.g.:
+
+```bash
+DATABASE_URL=postgres://sweeprewards:sweeprewards@127.0.0.1:5432/sweeprewards_dev \
+TEST_DATABASE_URL=postgres://sweeprewards:sweeprewards@127.0.0.1:5432/postgres \
+npm test
+```
