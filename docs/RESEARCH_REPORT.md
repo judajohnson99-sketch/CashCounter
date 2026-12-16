@@ -247,3 +247,45 @@ Gaps (UNVERIFIED, official page not fetched):
     referral and affiliate terms. Retry needs permission to render mcluck.com in a browser, or a
     fetch route the site does not block.
 
+----------------------------------------------------------------------
+5. CIDER CASINO  (slug: cider-casino)
+----------------------------------------------------------------------
+Domain check: cidercasino.com footer names Mystic Mirror Studio Limited as owner and operator; its Terms
+and Sweeps Rules are served from the same domain. www.cider.casino is a parked domain (not the operator).
+
+Official pages fetched 2026-12-16:
+  - https://cidercasino.com/ (footer)
+  - https://cidercasino.com/tos.html (Terms of Services, version 7.3, updated 10 Nov 2026)
+  - https://cidercasino.com/sr.html (Sweeps Rules, version 13.8, last updated 1 Dec 2026)
+  - https://cidercasino.com/help/ (FAQ)
+
+Facts confirmed:
+  [VERIFIED] Operator: Mystic Mirror Studio Limited, Hong Kong (Terms preamble, footer). Sweeps Rules
+             name Aevorix Play Inc (Denver, CO) as sole sponsor/promoter; Terms and footer call it the
+             US payment agent.
+  [VERIFIED] Daily Bonus: once per day, "the daily clock resets at UTC-0"; amount shown in account; only
+             after account verification (Rules 6). Stored as FIXED_DAILY 00:00 UTC.
+  [VERIFIED] Mail-in request: 2 SC per request; 12-digit code valid 30 days (Rules 6).
+  [VERIFIED] Redemption: minimum US$100 = 100 eligible SC; US$1 per SC prize ratio; free SC played at least
+             once, up to 20 plays at sponsor discretion; one request per day; up to 30 days; daily cap
+             US$10,000 at sponsor discretion (Rules 7, 9).
+  [VERIFIED] Expiration: SC expire 90 days after last login; GC expire after 12 months with no login
+             (Rules 6; Terms 4.8, 6.11).
+  [VERIFIED] Verification: KYC with photo ID, facial scan, proof of address (90 days), SSN (Rules 8; FAQ).
+  [VERIFIED] Minimum age 18 or age of majority (Rules 2; Terms 3.1; FAQ).
+  [VERIFIED] OPERATOR restrictions (all services): CA, CT, DE, ID, IN, IA, KY, LA, ME, MI, MT, NV, NJ, NY,
+             OK, TN, UT, WA (Terms definitions and 3.4; Rules 2).
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Cider is not named in the TN or NY AG lists.
+
+Conflicts between sources:
+  - Sponsor: Rules name Aevorix Play Inc as sole sponsor; Terms call Mystic Mirror Studio Limited "Sponsor".
+    Both stored in legal_entity text.
+  - Rules 9 set a US$5,000 per-period cap "in New York", while New York is a Restricted Territory.
+    Recorded as written.
+  - Third-party reviews mention a third currency ("Splash Coins"); not on the official pages read.
+
+Gaps (UNKNOWN):
+  - Daily bonus amount; signup/welcome bonus amount (FAQ mentions a welcome bonus without numbers).
+  - Gift card minimum (rules state one cash/prize minimum only).
+  - Referral program: none found on official pages. Operator affiliate program: none found.
+

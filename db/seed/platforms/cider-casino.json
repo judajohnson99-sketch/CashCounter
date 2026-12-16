@@ -1,0 +1,1836 @@
+{
+  "slug": "cider-casino",
+  "name": "Cider Casino",
+  "description": "Social casino with Gold Coins for play and Sweeps Coins for sweepstakes promotions.",
+  "officialUrl": "https://cidercasino.com",
+  "rulesUrl": "https://cidercasino.com/sr.html",
+  "supportUrl": "https://cidercasino.com/help/",
+  "facts": {
+    "legalEntity": "Mystic Mirror Studio Limited (Hong Kong), owner and operator; Aevorix Play Inc (Denver, CO) is named as sweepstakes sponsor and US payment agent",
+    "operationalNotice": null,
+    "verificationStatus": "VERIFIED",
+    "sources": [
+      "tos",
+      "rules",
+      "home"
+    ],
+    "lastVerifiedAt": "2026-12-16T12:00:00Z",
+    "verifiedBy": "phase-2b-research",
+    "provenanceNotes": "Terms of Services preamble and definition of Payment Administration Services; Sweeps Rules section 1 names Aevorix Play Inc as sole sponsor/promoter; homepage footer says the site is owned and operated by Mystic Mirror Studio Limited and Aevorix Play Inc is its US payment agent. The homepage also notes a Google Play listing published with Marconi Apps."
+  },
+  "sources": [
+    {
+      "key": "home",
+      "url": "https://cidercasino.com/",
+      "type": "OFFICIAL_SITE",
+      "title": "Cider Casino homepage (footer with operator details)"
+    },
+    {
+      "key": "tos",
+      "url": "https://cidercasino.com/tos.html",
+      "type": "OFFICIAL_RULES",
+      "title": "Cider Casino Terms of Services, version 7.3, updated 10 November 2026"
+    },
+    {
+      "key": "rules",
+      "url": "https://cidercasino.com/sr.html",
+      "type": "OFFICIAL_RULES",
+      "title": "Cider Casino Sweeps Rules, version 13.8, last updated 1 December 2026"
+    },
+    {
+      "key": "help",
+      "url": "https://cidercasino.com/help/",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Cider Casino Help page (FAQ)"
+    },
+    {
+      "key": "tn-sb2136",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2136&GA=114",
+      "type": "REGULATOR",
+      "title": "Tennessee General Assembly: SB2136 (Public Chapter 1117), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ny-s5935",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S5935",
+      "type": "REGULATOR",
+      "title": "New York Senate: S5935A, signed 5 Dec 2025 (chapter 605), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ct-pa25-112",
+      "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00112-R00SB-01235-PA.PDF",
+      "type": "REGULATOR",
+      "title": "Connecticut Public Act 25-112 (SB 1235), section 14 amending CGS 42-301"
+    },
+    {
+      "key": "me-pl645",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0825&item=3&snum=132",
+      "type": "REGULATOR",
+      "title": "Maine Public Law 2026 chapter 645 (LD 2007): online sweepstakes games prohibited"
+    },
+    {
+      "key": "ok-sb1589",
+      "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1589%20ENR.PDF",
+      "type": "REGULATOR",
+      "title": "Oklahoma Enrolled SB 1589 (2026), amending 21 O.S. 941, enacted over veto"
+    }
+  ],
+  "rewardRules": [
+    {
+      "key": "daily-bonus",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "DAILY",
+      "resetType": "FIXED_DAILY",
+      "resetLocalTime": "00:00",
+      "resetTimezone": "UTC",
+      "eligibilityNotes": "Daily Bonus via the 'Daily Reward' button in the lobby, once per day; the daily clock resets at UTC-0. Amount is shown in the user account. Only available after the account is verified.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweeps Rules section 6 (Daily Bonus paragraph): 'the daily clock resets at UTC-0'; available only after account verification."
+    },
+    {
+      "key": "mail-in",
+      "rewardType": "MAIL_IN_REQUEST",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "amountMin": "2",
+      "amountMax": "2",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "IRREGULAR",
+      "eligibilityNotes": "2 Sweeps Coins per mail-in request, one per envelope. Needs a 12-digit single-use Postal Request Code (expires 30 days after display) and a handwritten statement copied verbatim; mailed from the state of the verified residential address.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweeps Rules section 6, Mail-In Entry."
+    },
+    {
+      "key": "giveaways",
+      "rewardType": "SOCIAL_MEDIA_PROMO",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "IRREGULAR",
+      "eligibilityNotes": "No-cost Sweeps Coins giveaway contests on the sponsor's marketing pages.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweeps Rules section 6 (no-cost giveaway contests)."
+    }
+  ],
+  "redemptionRules": [
+    {
+      "key": "sc",
+      "currencyCode": "SC",
+      "minCashRedemption": "100",
+      "minGiftCardRedemption": null,
+      "usdValuePerUnit": "1",
+      "playthroughMultiplier": "1",
+      "playthroughNotes": "Free Sweeps Coins must be used at least once before redemption; the sponsor may require up to 20 plays at its discretion.",
+      "additionalConditions": "Minimum prize redemption US$100 (100 eligible Sweeps Coins); one request per day; up to 30 days processing; sponsor may cap redemptions at US$10,000 a day; a US$5,000 per-period cap is stated for New York; fees may be charged; cash paid to the account used to purchase Gold Coins where possible. The USD figure is the documented prize-redemption ratio; Sweeps Coins are not cash.",
+      "expirationRules": "Sweeps Coins expire 90 days after the participant last logged in. Gold Coins expire when the account is Dormant (no login or logout for more than 12 consecutive months).",
+      "verificationRequirements": "Account verification is required before claiming the Daily Bonus. KYC before redemption may include government photo ID, biometric facial scan, proof of address (document from the last 90 days) and SSN validation.",
+      "minimumAge": 18,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "tos",
+        "help"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweeps Rules sections 2 (age 18 or age of majority), 6 (SC validity 90 days), 7 (play through and US$1 per SC), 8 (KYC), 9 (minimum 100, one per day, caps, 30 days). Terms 3.1, 4.8, 6.11. Help FAQ on KYC and address documents. Gift card minimum not stated."
+    }
+  ],
+  "stateRules": [
+    {
+      "key": "op-ca-registration",
+      "jurisdictionCode": "CA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ca-entertainment",
+      "jurisdictionCode": "CA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ca-sweepstakes",
+      "jurisdictionCode": "CA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ca-promo-currency",
+      "jurisdictionCode": "CA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ca-redemption",
+      "jurisdictionCode": "CA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ct-registration",
+      "jurisdictionCode": "CT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ct-entertainment",
+      "jurisdictionCode": "CT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-de-registration",
+      "jurisdictionCode": "DE",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-de-entertainment",
+      "jurisdictionCode": "DE",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-de-sweepstakes",
+      "jurisdictionCode": "DE",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-de-promo-currency",
+      "jurisdictionCode": "DE",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-de-redemption",
+      "jurisdictionCode": "DE",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-id-registration",
+      "jurisdictionCode": "ID",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-id-entertainment",
+      "jurisdictionCode": "ID",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-id-sweepstakes",
+      "jurisdictionCode": "ID",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-id-promo-currency",
+      "jurisdictionCode": "ID",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-id-redemption",
+      "jurisdictionCode": "ID",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-in-registration",
+      "jurisdictionCode": "IN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-in-entertainment",
+      "jurisdictionCode": "IN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-in-sweepstakes",
+      "jurisdictionCode": "IN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-in-promo-currency",
+      "jurisdictionCode": "IN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-in-redemption",
+      "jurisdictionCode": "IN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ia-registration",
+      "jurisdictionCode": "IA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ia-entertainment",
+      "jurisdictionCode": "IA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ia-sweepstakes",
+      "jurisdictionCode": "IA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ia-promo-currency",
+      "jurisdictionCode": "IA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ia-redemption",
+      "jurisdictionCode": "IA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ky-registration",
+      "jurisdictionCode": "KY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ky-entertainment",
+      "jurisdictionCode": "KY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ky-sweepstakes",
+      "jurisdictionCode": "KY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ky-promo-currency",
+      "jurisdictionCode": "KY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ky-redemption",
+      "jurisdictionCode": "KY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-la-registration",
+      "jurisdictionCode": "LA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-la-entertainment",
+      "jurisdictionCode": "LA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-la-sweepstakes",
+      "jurisdictionCode": "LA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-la-promo-currency",
+      "jurisdictionCode": "LA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-la-redemption",
+      "jurisdictionCode": "LA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-me-registration",
+      "jurisdictionCode": "ME",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-me-entertainment",
+      "jurisdictionCode": "ME",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-mi-registration",
+      "jurisdictionCode": "MI",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-mi-entertainment",
+      "jurisdictionCode": "MI",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-mi-sweepstakes",
+      "jurisdictionCode": "MI",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-mi-promo-currency",
+      "jurisdictionCode": "MI",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-mi-redemption",
+      "jurisdictionCode": "MI",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-mt-registration",
+      "jurisdictionCode": "MT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-mt-entertainment",
+      "jurisdictionCode": "MT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-mt-sweepstakes",
+      "jurisdictionCode": "MT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-mt-promo-currency",
+      "jurisdictionCode": "MT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-mt-redemption",
+      "jurisdictionCode": "MT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-nv-registration",
+      "jurisdictionCode": "NV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-nv-entertainment",
+      "jurisdictionCode": "NV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-nv-sweepstakes",
+      "jurisdictionCode": "NV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-nv-promo-currency",
+      "jurisdictionCode": "NV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-nv-redemption",
+      "jurisdictionCode": "NV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-nj-registration",
+      "jurisdictionCode": "NJ",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-nj-entertainment",
+      "jurisdictionCode": "NJ",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-nj-sweepstakes",
+      "jurisdictionCode": "NJ",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-nj-promo-currency",
+      "jurisdictionCode": "NJ",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-nj-redemption",
+      "jurisdictionCode": "NJ",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ny-registration",
+      "jurisdictionCode": "NY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ny-entertainment",
+      "jurisdictionCode": "NY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ok-registration",
+      "jurisdictionCode": "OK",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ok-entertainment",
+      "jurisdictionCode": "OK",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-tn-registration",
+      "jurisdictionCode": "TN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-tn-entertainment",
+      "jurisdictionCode": "TN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ut-registration",
+      "jurisdictionCode": "UT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ut-entertainment",
+      "jurisdictionCode": "UT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ut-sweepstakes",
+      "jurisdictionCode": "UT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ut-promo-currency",
+      "jurisdictionCode": "UT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-ut-redemption",
+      "jurisdictionCode": "UT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-wa-registration",
+      "jurisdictionCode": "WA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-wa-entertainment",
+      "jurisdictionCode": "WA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-wa-sweepstakes",
+      "jurisdictionCode": "WA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-wa-promo-currency",
+      "jurisdictionCode": "WA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "op-wa-redemption",
+      "jurisdictionCode": "WA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Listed as a Restricted Territory: users may not reside in or access the Service from this state, and the Sweepstakes excludes it.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Services definition of Restricted Territories and section 3.4; Sweeps Rules section 2."
+    },
+    {
+      "key": "law-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    }
+  ],
+  "referralPrograms": []
+}
