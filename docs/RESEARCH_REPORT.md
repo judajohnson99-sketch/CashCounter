@@ -554,3 +554,147 @@ Gaps (UNKNOWN):
   - Terms and Conditions and SC Game Rules content: all reward amounts, daily reset, mail-in amount,
     redemption minimums, coin to US$ ratio, expiration, sweepstakes minimum age, full operator state
     list, referral program terms, affiliate program.
+
+======================================================================
+11. LIST OF ALL UNKNOWN ITEMS
+======================================================================
+Generated from db/seed/platforms/*.json on 2026-12-16. Each item displays as "Not confirmed" in the
+app. A null field, a missing row, resetType UNKNOWN, or a status other than VERIFIED counts here.
+Jurisdictions = 50 states + DC.
+
+Chumba Casino (chumba-casino)
+  - signup bonus (no row)
+  - daily-bonus: amount
+  - daily-bonus: reset time (resetType UNKNOWN)
+  - giveaways: amount
+  - referral program (no row: not found, or terms not readable)
+  - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CA, ID, IN, LA, ME, MS, NJ, NY, OK, TN, UT, WV
+  - affiliate program (affiliate_info empty for all platforms)
+
+Cider Casino (cider-casino)
+  - signup bonus (no row)
+  - daily-bonus: amount
+  - giveaways: amount
+  - min gift card redemption
+  - referral program (no row: not found, or terms not readable)
+  - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program (affiliate_info empty for all platforms)
+
+High 5 Casino (high-5-casino)
+  - signup bonus (no row)
+  - daily-bonus: amount
+  - daily-bonus: reset time (resetType UNKNOWN)
+  - referral: referrer reward
+  - referral: referee reward
+  - state eligibility: 29 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: AZ, CA, DE, IA, ID, IN, KY, MD, ME, MT, NJ, NV, NY, PA, RI, TN, WV
+  - affiliate program (affiliate_info empty for all platforms)
+
+LuckyLand Casino (luckyland-casino)
+  - support URL
+  - signup bonus (no row)
+  - daily-bonus: amount
+  - daily-bonus: reset time (resetType UNKNOWN)
+  - referral program (no row: not found, or terms not readable)
+  - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CA, ID, IN, LA, ME, MS, NJ, NY, OK, TN, UT, WV
+  - affiliate program (affiliate_info empty for all platforms)
+
+McLuck (mcluck)
+  - legal entity
+  - official rules URL
+  - support URL
+  - signup bonus (no row)
+  - mail-in amount (no row)
+  - daily-login: amount
+  - daily-login: reset time (resetType UNKNOWN)
+  - daily-login: status THIRD_PARTY_REPORTED
+  - coin to US$ ratio
+  - minimum age
+  - redemption rule status THIRD_PARTY_REPORTED
+  - referral program (no row: not found, or terms not readable)
+  - state eligibility: 46 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CT, ME, NY, OK, TN
+  - affiliate program (affiliate_info empty for all platforms)
+
+Modo (modo)
+  - support URL
+  - signup bonus (no row)
+  - daily-logon-sc: amount
+  - social-giveaways: amount
+  - coin to US$ ratio
+  - referral: referrer reward
+  - referral: referee reward
+  - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: AZ, CA, CT, DE, ID, IN, LA, ME, MI, MT, NJ, NV, NY, OK, TN, UT, WV
+  - affiliate program (affiliate_info empty for all platforms)
+
+RealPrize (realprize)
+  - daily-bonus: amount
+  - daily-bonus: reset time (resetType UNKNOWN)
+  - registration-bonus: amount
+  - min cash redemption
+  - min gift card redemption
+  - coin to US$ ratio
+  - referral: referee reward
+  - state eligibility: 36 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CA, DE, IN, LA, ME, NJ, OK, TN
+  - affiliate program (affiliate_info empty for all platforms)
+
+Spree (spree)
+  - daily-login-sc: reset time (resetType UNKNOWN)
+  - daily-login-gc: amount
+  - daily-login-gc: reset time (resetType UNKNOWN)
+  - signup-sc: status PARTIALLY_VERIFIED
+  - social-media: amount
+  - weekly-draw: amount
+  - referral: referee reward
+  - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program (affiliate_info empty for all platforms)
+
+WOW Vegas (wow-vegas)
+  - legal entity
+  - support URL
+  - daily bonus (no row)
+  - signup bonus (no row)
+  - mail-in amount (no row)
+  - min cash redemption
+  - min gift card redemption
+  - coin to US$ ratio
+  - minimum age
+  - redemption rule status THIRD_PARTY_REPORTED
+  - referral program (no row: not found, or terms not readable)
+  - state eligibility: 43 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CT, ME, NY, OK, TN
+  - affiliate program (affiliate_info empty for all platforms)
+
+Zula Casino (zula-casino)
+  - mail-in amount (no row)
+  - daily-login: amount
+  - daily-login: reset time (resetType UNKNOWN)
+  - min cash redemption
+  - min gift card redemption
+  - coin to US$ ratio
+  - playthrough
+  - expiration
+  - redemption rule status PARTIALLY_VERIFIED
+  - referral program (no row: not found, or terms not readable)
+  - state eligibility: 45 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CA, CT, ME, NY, OK, TN
+  - affiliate program (affiliate_info empty for all platforms)
+
+Official sources that could not be read (cause of most UNKNOWN items above):
+  - McLuck: mcluck.com and support.mcluck.com (HTTP 403). A headless-browser attempt was blocked by this
+    session's permission controls and not retried.
+  - Zula Casino: Terms & Conditions PDF (a headless-browser download was blocked by this session's
+    permission controls and not retried). Note: Zula promotion and support pages WERE read through a
+    headless browser after plain HTTP returned 403.
+  - WOW Vegas: Terms and Conditions and SC Game Rules (cms4.wowvegas.com, HTTP 403); help centers (403).
+  - RealPrize: help.realprize.com (403).
+  - Modo: in-app Referral Program page (app-only).
+  - State law not verified (no STATE_LAW rows): CA AB831, NJ A5447, MT SB555, IN HB1052, LA HB883, and
+    regulator notices for DE, IL, NV (see section 0).
+
+All STATE_LAW rows are RESTRICTED for SWEEPSTAKES, PROMO_CURRENCY and REDEMPTION only; REGISTRATION and
+ENTERTAINMENT remain UNKNOWN in those states unless an operator row says otherwise.
