@@ -329,3 +329,55 @@ Gaps (UNKNOWN):
   - Help-center articles on verification documents were not read; verification is stored as the
     Rules describe it.
 
+
+----------------------------------------------------------------------
+7. LUCKYLAND CASINO  (slug: luckyland-casino)
+----------------------------------------------------------------------
+Domain check: luckylandcasino.com/legal/terms and /legal/sweeps-rules link to PDFs on VGW's content
+server (edge.sitecorecloud.io/vgwholdings...), the same server Chumba's legal pages use. The Terms name
+Beells Ltd as owner and operator of "LuckyLand Casino". luckylandslots.com redirected to
+luckylandcasino.com when fetched. Treated as official.
+
+Official pages fetched 2026-12-16:
+  - Terms and Conditions v12.0, last updated 1 Dec 2026 (PDF)
+  - Sweeps Rules v8.0, last updated 1 Dec 2026 (PDF)
+  - luckylandcasino.com homepage and legal pages (link discovery only)
+
+Facts confirmed:
+  [VERIFIED] Operator: Beells Ltd (Beells Limited, Malta, reg. C109472) owns and operates the platform and
+             processes payments; sweepstakes sponsored by VGW Games Limited (Terms, definitions and
+             ownership paragraph).
+  [VERIFIED] Daily Bonus: offered at the sponsor's election to enabled participants, collected via
+             "Collect" once per day; "the daily clock resets every 24 hours" (Rules 3). Amount not stated.
+  [VERIFIED] Free entry request (online, handwritten card photographed in the app): 5 SC (Rules 3).
+  [VERIFIED] Redemption: minimum US$50 = 50 eligible SC for any prize (Rules 6.5; Terms "redemption
+             threshold of SC50"); US$1 per SC prize ratio; played once, up to 20 plays at sponsor
+             discretion; Florida US$5,000 per prize; sponsor may cap redemptions at US$10,000/day.
+  [VERIFIED] Expiration: SC valid 60 days from last login (Rules 3; Terms).
+  [VERIFIED] Minimum age 21 for Promotional Play (Rules 1.1).
+  [VERIFIED] OPERATOR, all play excluded: WA, MI, MT, CT, NV, DE (Terms "Excluded Territory").
+  [VERIFIED] OPERATOR, Promotional Play excluded: CA, ID, IN, LA, ME, MS, NJ, NY, OK, TN, UT, WV
+             (Terms 3.1(b); Rules 1.1 Permitted Territories). Standard Play stored as AVAILABLE for these
+             12 states because the Terms restrict it only in the Excluded Territories.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). "Luckyland" is named in both the TN AG and NY AG
+             lists.
+
+FLAG (rebrand / brand closure):
+  - The sister brand LuckyLand Slots no longer has its own site: luckylandslots.com redirects to
+    luckylandcasino.com (observed this session). Third-party news reports VGW closed LuckyLand Slots in
+    2026 (Gold Coin sales, gameplay and then redemptions ended Aug-Sept) and says LuckyLand Casino
+    continues. The closure dates are THIRD_PARTY_REPORTED and were not stored as facts; only the
+    observed redirect is in operational_notice. Users with old LuckyLand Slots records should be told
+    the brand is closed only once an official notice is found.
+
+Conflicts between sources:
+  - Daily reset: "every 24 hours" does not say fixed time or rolling from claim. Stored as UNKNOWN.
+  - The TN and NY AG lists say "Luckyland" without saying Slots or Casino. The STATE_LAW rows do not
+    depend on the name match (the statutes apply to every sweepstakes casino), so this changes nothing
+    in the data.
+
+Gaps (UNKNOWN):
+  - Daily bonus amount; signup bonus amount.
+  - Referral program: not found in the Terms or Rules. Operator affiliate program: not found.
+  - Help-center articles (verification documents, redemption timing) were not read.
+  - Official notice of the LuckyLand Slots closure was not found.
