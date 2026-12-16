@@ -444,3 +444,61 @@ Gaps (UNKNOWN):
   - Daily bonus amount and reset time or zone (stored as resetType UNKNOWN).
   - Signup bonus amount (the homepage banner advertises spins; not an SC amount; not stored).
   - Refer A Friend reward amounts. Operator affiliate program: not found.
+
+----------------------------------------------------------------------
+9. REALPRIZE  (slug: realprize)
+----------------------------------------------------------------------
+Domain check: realprize.com (www redirects there) serves the Terms of Use, which name Realplay Tech Inc.
+and say card statements show "Realplay Tech Inc. DBA Realprize.com". The site's own page config maps the
+US "Sweepstakes Rules" link to /pages/ppr (Promotional Play Rules). Treated as official.
+
+Official pages fetched 2026-12-16 (plain HTTP):
+  - /pages/terms-of-use-service-agreement: Terms of Use v2.5, last updated 28 Jul 2026
+  - /pages/ppr: Promotional Play Rules v3.3, last updated 9 Dec 2026
+  - /pages/promotion-terms: Refer A Friend Promotion Terms v1.1, effective 15 May 2025
+  - Not read: help.realprize.com (403 to plain HTTP; not retried by other means).
+  - Not used: /pages/sweepstakes-rules-germany (the site config maps it to Germany, not the US).
+
+Facts confirmed:
+  [VERIFIED] Entity: Realplay Tech Inc. (Delaware corporation) with Related Entities Realplay Ltd.,
+             Realplay (EU) Limited and Clearline Innovations Ltd.; Realplay Tech Inc. and its Related
+             Entities are the sole sponsor (Terms opening paragraph; Rules 1.1).
+  [VERIFIED] Daily Bonus: claim by logging in, once per 24-hour period; amount shown on the site
+             (Rules 7.1.2). Reset stored as UNKNOWN.
+  [VERIFIED] Registration bonus: free Sweep Coins for registering and logging in within 3 days; amount
+             not stated (Rules 7.1.1).
+  [VERIFIED] Other free SC routes named in the Rules, not stored as separate rows: Daily Missions,
+             Reward Calendar, tournaments, other promotions (Rules 7.1.3-7.1.11).
+  [VERIFIED] Mail-in (AMOE): 1 Sweep Coin per valid request, credited up to 20 days after receipt;
+             amount may change (Rules 7.2.4, 7.2.5).
+  [VERIFIED] Redemption: minimum US$100 cash, US$45 gift card; daily cap US$10,000; Florida US$5,000 per
+             spin; payment may be in instalments (Rules notice, 9.1.1-9.1.4, 9.2.8).
+  [VERIFIED] Playthrough: at least once; sponsor may require more (Rules 9.1.2).
+  [VERIFIED] Expiration: Virtual Coins expire when the account is Dormant, i.e. no game play with
+             Virtual Coins for 60 consecutive days (Terms 6.13; Rules 8.9).
+  [VERIFIED] Verification: checks may be run before redemption; ID, utility bill, source of funds
+             (Terms 8.3; Rules 9.2.5, 14).
+  [VERIFIED] Minimum age 18 or the local age of majority if higher (Terms 3.1).
+  [VERIFIED] OPERATOR, all play restricted: CT, ID, MI, MT, NV, NY, WA (Terms 3.4).
+  [VERIFIED] OPERATOR, promotional play excluded: CA, DE, LA, NJ, IN, ME, OK, TN (Rules "Excluded
+             States"). Gold Coin play stored as AVAILABLE for these 8 since the Terms do not restrict it.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Named in both the TN AG and NY AG lists.
+  [VERIFIED] Refer A Friend: referrer gets 100,000 GC + 20 SC when the friend buys at least US$15 of
+             Gold Coins within 30 days, plus 100,000 GC + 50 SC at US$500; max 200,000 GC + 70 SC per
+             friend; no cap on friends; private sharing only (RAF Terms 12-17). The friend gets nothing
+             under this promotion. Requires the friend to purchase; the app must label it sponsored.
+
+Conflicts between sources:
+  - Redemption minimums are stated in US dollars and no Sweep Coin to dollar ratio is stated in the
+    Rules or Terms. min_cash_redemption, min_gift_card_redemption and usd_value_per_unit are left
+    null; the dollar minimums are in additional_conditions. Third-party sites commonly say 1 SC = US$1;
+    not used.
+  - The site's client config also lists blocked states (CT, ID, MI, MT, NV, WA, and NY from
+    2025-03-27T04:00Z). This matches the Terms list and is not stored separately.
+  - Age: 18 here, while most other platforms in this set require 21.
+
+Gaps (UNKNOWN):
+  - Daily bonus amount and whether the 24-hour period is fixed or rolling.
+  - Registration bonus amount.
+  - Sweep Coin to US$ ratio.
+  - Help Center content (403). Operator affiliate program: not found.
