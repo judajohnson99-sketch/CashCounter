@@ -502,3 +502,55 @@ Gaps (UNKNOWN):
   - Registration bonus amount.
   - Sweep Coin to US$ ratio.
   - Help Center content (403). Operator affiliate program: not found.
+
+----------------------------------------------------------------------
+10. WOW VEGAS  (slug: wow-vegas)
+----------------------------------------------------------------------
+Domain check: www.wowvegas.com is the site the operator's own app code serves (legal routes
+/terms-and-conditions and /sc-game-rules; /sweepstakes-rules points to the SC Game Rules). The legal
+entity could not be confirmed from an official page.
+
+Official material fetched 2026-12-16:
+  - www.wowvegas.com homepage and its JavaScript bundles (client-rendered app; the HTML has no text).
+  - NOT readable: the Terms and Conditions and SC Game Rules. The app loads them from
+    cms4.wowvegas.com/api/static/v1/content-page, which returned HTTP 403. help.wowvegas.com and
+    support.wowvegas.com also returned 403. These were not retried by other means (no headless
+    browser, no header spoofing).
+
+Facts confirmed:
+  [PARTIALLY_VERIFIED] Registration form text: player confirms being at least 18 and not resident in
+             Washington, Nevada or Idaho. Stored as OPERATOR rows, all 5 checks RESTRICTED for WA, NV, ID.
+             PARTIALLY_VERIFIED because the source is UI text in the site's code, not the Terms.
+  [PARTIALLY_VERIFIED] WOW Heroes: the site code describes a separate card-battle product for players
+             aged 21+ in CA, CT, IL, IN, IA, LA, ME, MD, MI, MT, NJ, NY and OK, and a flow for leftover
+             Sweepstakes Coin balances when a player activates it. Recorded in operational_notice only;
+             no state rows were created from it because the text does not say sweepstakes play is
+             unavailable there.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Named in the TN AG list. Not found in the NY AG
+             list of 26.
+  [THIRD_PARTY_REPORTED] Playthrough 1x (next.io and The Spike agree).
+  [THIRD_PARTY_REPORTED] Inactivity: balances may be reset after 60 days without login (The Spike).
+  [THIRD_PARTY_REPORTED] ID verification required before redemption (The Spike).
+
+FLAG (possible model change / state exits):
+  - WOW Heroes in 13 states, with a Sweepstakes Coin "residual" flow, suggests WOW Vegas is replacing
+    sweepstakes play in those states. Third-party news (Deadspin; Bonus.com, not readable: 403) reports
+    the launch and lists 11 states; the site code lists 13 (adds Iowa and Oklahoma). Third-party
+    sources also report an Illinois cease-and-desist (Feb 2026) and the end of Sweepstakes Coin play for
+    Illinois residents from 1 May 2026. Not stored as rows: third-party only.
+
+Conflicts between sources:
+  - Redemption minimums: next.io says 100 SC cash / 25 SC gift card; The Spike says 50 SC / 20 SC.
+    Both left empty.
+  - Restricted states: the registration form names WA, NV, ID; The Spike lists 10 (NV, WA, ID, MI, MT,
+    CT, LA, NY, MD, NJ). Only the three named on the official site are stored.
+  - Age: registration form says 18+; WOW Heroes says 21+; third-party banners say 21+. Sweepstakes age
+    left empty.
+  - Daily bonus: older third-party reports describe a fixed daily login bonus; newer ones describe a
+    daily wheel. No reward row stored.
+
+Gaps (UNKNOWN):
+  - Legal entity (one third-party review names MW Services Limited as parent; not used).
+  - Terms and Conditions and SC Game Rules content: all reward amounts, daily reset, mail-in amount,
+    redemption minimums, coin to US$ ratio, expiration, sweepstakes minimum age, full operator state
+    list, referral program terms, affiliate program.

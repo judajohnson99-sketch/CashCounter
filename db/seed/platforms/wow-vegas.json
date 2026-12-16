@@ -1,0 +1,571 @@
+{
+  "slug": "wow-vegas",
+  "name": "WOW Vegas",
+  "description": "Social casino with WOW Coins for standard play and Sweepstakes Coins for promotional play.",
+  "officialUrl": "https://www.wowvegas.com",
+  "rulesUrl": "https://www.wowvegas.com/sc-game-rules",
+  "supportUrl": null,
+  "facts": {
+    "legalEntity": null,
+    "operationalNotice": "The site code offers a separate product, WOW Heroes (card battles, 21+), to players in CA, CT, IL, IN, IA, LA, ME, MD, MI, MT, NJ, NY and OK, and handles leftover Sweepstakes Coin balances when a player moves to it. This suggests sweepstakes play is being replaced in those states; no official notice was readable.",
+    "verificationStatus": "PARTIALLY_VERIFIED",
+    "sources": [
+      "site-heroes"
+    ],
+    "lastVerifiedAt": "2026-12-16T12:00:00Z",
+    "verifiedBy": "phase-2b-research",
+    "provenanceNotes": "WOW Heroes activation text in the site's JavaScript bundle served by wowvegas.com (fetched 16 Dec 2026). The Terms and Conditions and SC Game Rules could not be read: the site loads them from cms4.wowvegas.com, which returned HTTP 403. Legal entity not confirmed."
+  },
+  "sources": [
+    {
+      "key": "site-reg",
+      "url": "https://www.wowvegas.com/_nuxt/2LOd9wsk.js",
+      "type": "OFFICIAL_SITE",
+      "title": "WOW Vegas registration form text in the site's JavaScript bundle (served by wowvegas.com; file name changes with each release)"
+    },
+    {
+      "key": "site-heroes",
+      "url": "https://www.wowvegas.com/_nuxt/PHBTNOcA.js",
+      "type": "OFFICIAL_SITE",
+      "title": "WOW Vegas 'WOW Heroes' activation text in the site's JavaScript bundle (served by wowvegas.com; file name changes with each release)"
+    },
+    {
+      "key": "nextio",
+      "url": "https://next.io/sweepstakes-casinos-us/wow-vegas/redemptions/",
+      "type": "THIRD_PARTY",
+      "title": "next.io: WOW Vegas redemptions guide (third-party; page says last updated 14 Dec 2026)"
+    },
+    {
+      "key": "spike",
+      "url": "https://www.thespike.gg/reviews/wow-vegas/rules",
+      "type": "THIRD_PARTY",
+      "title": "The Spike: WOW Vegas rules guide (third-party; page says last updated 11.12.2026)"
+    },
+    {
+      "key": "tn-sb2136",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2136&GA=114",
+      "type": "REGULATOR",
+      "title": "Tennessee General Assembly: SB2136 (Public Chapter 1117), online sweepstakes games unlawful"
+    },
+    {
+      "key": "tn-ag-2025-12-29",
+      "url": "https://www.tn.gov/attorneygeneral/news/2025/12/29/pr25-61.html",
+      "type": "REGULATOR",
+      "title": "Tennessee Attorney General press release, 29 Dec 2025: cease-and-desist letters to online sweepstakes casinos"
+    },
+    {
+      "key": "ny-s5935",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S5935",
+      "type": "REGULATOR",
+      "title": "New York Senate: S5935A, signed 5 Dec 2025 (chapter 605), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ct-pa25-112",
+      "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00112-R00SB-01235-PA.PDF",
+      "type": "REGULATOR",
+      "title": "Connecticut Public Act 25-112 (SB 1235), section 14 amending CGS 42-301"
+    },
+    {
+      "key": "me-pl645",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0825&item=3&snum=132",
+      "type": "REGULATOR",
+      "title": "Maine Public Law 2026 chapter 645 (LD 2007): online sweepstakes games prohibited"
+    },
+    {
+      "key": "ok-sb1589",
+      "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1589%20ENR.PDF",
+      "type": "REGULATOR",
+      "title": "Oklahoma Enrolled SB 1589 (2026), amending 21 O.S. 941, enacted over veto"
+    }
+  ],
+  "rewardRules": [],
+  "redemptionRules": [
+    {
+      "key": "sc",
+      "currencyCode": "SC",
+      "minCashRedemption": null,
+      "minGiftCardRedemption": null,
+      "usdValuePerUnit": null,
+      "playthroughMultiplier": "1",
+      "playthroughNotes": "Third-party reports: Sweepstakes Coins must be played through once before redemption. Not confirmed by the operator.",
+      "additionalConditions": "Not confirmed by the operator. Third-party minimums conflict: next.io gives 100 SC (cash) and 25 SC (gift card); The Spike gives 50 SC and 20 SC. Left empty.",
+      "expirationRules": "One third-party report says balances may be reset after 60 consecutive days without login. Not confirmed.",
+      "verificationRequirements": "Third-party reports: government ID verification required. Not confirmed.",
+      "minimumAge": null,
+      "verificationStatus": "THIRD_PARTY_REPORTED",
+      "sources": [
+        "nextio",
+        "spike"
+      ],
+      "provenanceNotes": "next.io redemption table (1x playthrough, 25 / 100 SC); The Spike rules guide (50 / 20 SC, 60-day inactivity, 18+). The site's registration form says 18+, but the sweepstakes age is not confirmed; WOW Heroes is 21+."
+    }
+  ],
+  "stateRules": [
+    {
+      "key": "reg-wa-registration",
+      "jurisdictionCode": "WA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-wa-entertainment",
+      "jurisdictionCode": "WA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-wa-sweepstakes",
+      "jurisdictionCode": "WA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-wa-promo-currency",
+      "jurisdictionCode": "WA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-wa-redemption",
+      "jurisdictionCode": "WA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-nv-registration",
+      "jurisdictionCode": "NV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-nv-entertainment",
+      "jurisdictionCode": "NV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-nv-sweepstakes",
+      "jurisdictionCode": "NV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-nv-promo-currency",
+      "jurisdictionCode": "NV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-nv-redemption",
+      "jurisdictionCode": "NV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-id-registration",
+      "jurisdictionCode": "ID",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-id-entertainment",
+      "jurisdictionCode": "ID",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-id-sweepstakes",
+      "jurisdictionCode": "ID",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-id-promo-currency",
+      "jurisdictionCode": "ID",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "reg-id-redemption",
+      "jurisdictionCode": "ID",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "site-reg"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+    },
+    {
+      "key": "law-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    }
+  ],
+  "referralPrograms": []
+}
