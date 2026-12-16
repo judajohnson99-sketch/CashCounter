@@ -381,3 +381,66 @@ Gaps (UNKNOWN):
   - Referral program: not found in the Terms or Rules. Operator affiliate program: not found.
   - Help-center articles (verification documents, redemption timing) were not read.
   - Official notice of the LuckyLand Slots closure was not found.
+
+----------------------------------------------------------------------
+8. HIGH 5 CASINO  (slug: high-5-casino)
+----------------------------------------------------------------------
+Domain check: high5casino.com serves the Terms of Use and Sweepstakes Rules, both of which name High 5
+Entertainment, LLC as the company and sole sponsor, and give https://high5casino.com as the platform URL.
+Treated as official.
+
+Official pages fetched 2026-12-16 (plain HTTP, server-rendered):
+  - /terms-of-use: Terms of Use v47.0, dated 29 Oct 2026
+  - /sweepstakes-rules: Sweepstakes Official Rules v45.0, dated 29 Oct 2026
+  - /helpcenter/ pages: how to get free Sweeps Coins, how to redeem, playthrough, verification,
+    legal states (page title says "Updated December 2026")
+
+Facts confirmed:
+  [VERIFIED] Operator and sponsor: High 5 Entertainment, LLC, P.O. Box, Mahwah, New Jersey (Rules 1.1;
+             Terms opening paragraph).
+  [VERIFIED] Daily bonus: a set number of free Sweeps Coins on the first login each day (Rules 6.2.1;
+             Help Center calls it "Daily Harvest"). Amount and day boundary not stated.
+  [VERIFIED] Mail-in request: 3 SC per valid handwritten Request Card; needs an in-account Mail-In Code
+             that expires 60 days after display (Rules 6.2.4.9, 6.2.4.10).
+  [VERIFIED] Redemption: minimum 50 eligible SC for a non-cash prize, 100 for a cash prize; 1 SC = US$1
+             for redemption only; one request per 48 hours; up to 10 days processing; Florida US$5,000
+             per entry period; sponsor may cap at US$10,000/day and US$100,000/month; fees may apply
+             (Rules 8.2, 8.4, 8.7-8.10).
+  [VERIFIED] Playthrough: free SC must be played at least once; sponsor may require more (Rules 7.7).
+  [VERIFIED] Expiration: Virtual Coins expire when the account is Dormant (no login for 60 consecutive
+             days) (Terms 4.9, 6.10).
+  [VERIFIED] Verification: KYC may be required before any redemption; ID documents listed (driver's
+             licence or state ID, passports not accepted; utility bill; source of funds; payment
+             method) (Rules 9.2; Terms 8.2; Help Center verification guide).
+  [VERIFIED] Minimum age 21 (Terms 3.1.1; Rules 2.1).
+  [VERIFIED] OPERATOR, all play restricted (Sweepstakes and Classic platforms): CT, LA, MI, WA (Terms
+             3.1.4).
+  [VERIFIED] OPERATOR, sweepstakes restricted, Classic (Game Coin) play not excluded: AZ, CA, DE, ID, IN,
+             IA, KY, ME, MD, MT, NV, NJ, NY, PA, RI, TN, WV (Terms 3.1.4; Rules 2.1). ENTERTAINMENT is
+             stored as AVAILABLE for these 17, per the Terms.
+  [VERIFIED] OPERATOR, Oklahoma exit: all 5 checks RESTRICTED (special notice, see flag).
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Named in both the TN AG and NY AG lists.
+  [PARTIALLY_VERIFIED] Refer A Friend: up to 20 friends per calendar month; friend must be new, register,
+             verify and spend at least US$10 within 30 days (Terms 7.6). Reward amounts are on an
+             in-site page that was not read.
+
+FLAG (exiting a state):
+  - Oklahoma: no new registrations or purchases from 15 Oct 2026; existing players could play and
+    redeem until 29 Oct 2026; from 29 Oct 2026 no access while located in Oklahoma (special notice at
+    the top of both the Terms and the Rules). Stored in operational_notice and as OPERATOR rows. The
+    notice gives dates only, no time or zone, so no effectiveFrom time was invented; both dates are
+    already past.
+
+Conflicts between sources:
+  - Help Center state page lists 20 states where players "are not permitted to use the platform"; it
+    omits Oklahoma and Washington, and says nothing about the Classic platform. The Terms list 22
+    sweepstakes-restricted states plus a separate Classic list (CT, LA, MI, WA). The Terms are used; the
+    Help Center wording is noted on the ENTERTAINMENT rows.
+  - Help Center playthrough page uses a 3x example; the Rules state a minimum of one play with sponsor
+    discretion to require more. Stored as 1x with that note.
+  - Help Center says High 5 operates in "31 states" plus DC, PR and USVI; not used for rows.
+
+Gaps (UNKNOWN):
+  - Daily bonus amount and reset time or zone (stored as resetType UNKNOWN).
+  - Signup bonus amount (the homepage banner advertises spins; not an SC amount; not stored).
+  - Refer A Friend reward amounts. Operator affiliate program: not found.
