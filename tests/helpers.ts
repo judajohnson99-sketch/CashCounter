@@ -8,7 +8,7 @@ export const APP_ORIGIN = "http://localhost:3000";
 export const STRONG_PASSWORD = "correct horse battery staple";
 
 export async function resetDb(): Promise<void> {
-  await getDb().execute(sql`TRUNCATE users, sessions, password_reset_tokens, rate_limits RESTART IDENTITY CASCADE`);
+  await getDb().execute(sql`TRUNCATE users, sessions, password_reset_tokens, rate_limits, platforms, sources, audit_log RESTART IDENTITY CASCADE`);
 }
 
 export function installMemoryMailer(): MemoryMailer {
