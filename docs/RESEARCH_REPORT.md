@@ -213,3 +213,37 @@ Gaps (UNKNOWN or UNVERIFIED):
   - Operator affiliate program: footer has "Become an Affiliate"; terms not read.
   - All states other than CA, TN and the section 0 laws: UNKNOWN.
 
+----------------------------------------------------------------------
+4. MCLUCK  (slug: mcluck)
+----------------------------------------------------------------------
+Domain check: not completed. mcluck.com and support.mcluck.com return HTTP 403 to plain HTTP clients
+from this environment. Rendering the site in a headless browser was blocked by this session's
+permission classifier, so no McLuck-owned page was read. officialUrl is stored as the domain named in
+the regulator releases ("McLuck"); its ownership is not confirmed from an official page.
+
+Official pages fetched: none (blocked). Regulator pages fetched: TN AG and NY AG releases (section 0).
+
+Facts confirmed:
+  [VERIFIED] Named by the Tennessee AG (29 Dec 2025) and the New York AG (6 Jun 2025) among platforms that
+             agreed to comply with cease-and-desist letters.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0).
+  [THIRD_PARTY_REPORTED] Redemption minimums 10 SC (gift card) and 75 SC (cash), 1x playthrough
+             (thespike.gg and sportsgrid.com agree).
+  [THIRD_PARTY_REPORTED] Daily login bonus exists (GC + SC). Amount differs across third parties.
+  [THIRD_PARTY_REPORTED] SC valid 60 days; ID and address proof before redemption (one source each).
+
+Conflicts between sources (all third-party):
+  - Minimum age: 21 (thespike.gg) vs 18 (sportsgrid.com). Left empty.
+  - Daily bonus amount: 1,500 GC + 0.2 SC vs 800 GC + 0.4 SC vs a wheel up to 2,500 GC + 2.5 SC.
+  - Restricted states: lists of 10, 15, 16 and 18 states that disagree with each other. The fetched
+    thespike.gg list (dated 2025) still shows CA and TN as available. No state rows were created from
+    third-party lists.
+  - Operator: B-Two Operations Limited vs B2Services OÜ in different reviews. Not stored.
+  - Cash minimum: one review says 100 SC; two others say 75 SC.
+
+Gaps (UNVERIFIED, official page not fetched):
+  - Legal entity, terms, sweepstakes rules, daily reward amount and reset, signup bonus, mail-in
+    request, redemption rules, expiration, verification, minimum age, OPERATOR state restrictions,
+    referral and affiliate terms. Retry needs permission to render mcluck.com in a browser, or a
+    fetch route the site does not block.
+
