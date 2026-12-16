@@ -83,3 +83,15 @@ checks that overall AVAILABLE happens only when all five checks are AVAILABLE.
 
 `state_rules.platform_id` is required, as specified, so a state law that applies to every platform is stored once
 per platform. If that gets repetitive, a nullable `platform_id` meaning "all platforms" would be a small change.
+
+## Phase 2B — Research and seed
+
+| Area | Choice | Why |
+| --- | --- | --- |
+| Seed format | One JSON file per platform in `db/seed/platforms/<slug>.json`, validated by `src/modules/platforms/domain/seed-schema.ts` (zod) | Plain data, reviewable in a diff; platform names stay out of application code. |
+| Seed rules enforced by schema | Every record cites a source declared in its file; VERIFIED needs a date and an official or regulator source; THIRD_PARTY_REPORTED needs a third-party or news source; STATE_LAW rows need a REGULATOR source; amounts are decimal strings; reset fields match the reset type; unknown fields are rejected | The research rules become machine checks, not conventions. |
+| Idempotency | Platforms upsert by slug, sources by URL; child records get a deterministic UUID from (slug, section, key) and upsert by id; their source links are replaced to match the file | Re-running never duplicates, ids stay stable for later foreign keys (claims). |
+| Rows not in the seed file | Never deleted; counted and reported as "unmanaged" | Admin edits arriving in Phase 5 must not be wiped by a seed run. Removing a seeded record is a deliberate manual step. |
+| Platform-level facts | Migration 0003 adds `legal_entity`, `operational_notice`, provenance columns and `platform_sources` to `platforms` | "Every operator fact needs a source URL and a verification date" applies to the operator entity and to shutdown or state-exit notices too. |
+| Unknown | A fact that could not be confirmed is a null field or a missing record; a state with no row is UNKNOWN | Same rule as Phase 2A. Gaps are listed in `docs/RESEARCH_REPORT.md`. |
+| Operator affiliate programs | Recorded in the research report only; `affiliate_info` stays empty | That table is for our own sponsored links, which do not exist yet. |

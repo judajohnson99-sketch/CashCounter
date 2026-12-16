@@ -137,33 +137,6 @@ export const jurisdictions = pgTable("jurisdictions", {
   kind: jurisdictionKind("kind").notNull(),
 });
 
-export const platforms = pgTable(
-  "platforms",
-  {
-    id: uuid("id").primaryKey().defaultRandom(),
-    slug: text("slug").notNull().unique(),
-    name: text("name").notNull(),
-    description: text("description"),
-    officialUrl: text("official_url").notNull(),
-    rulesUrl: text("rules_url"),
-    supportUrl: text("support_url"),
-    /** Optional until logo permission is reviewed; the UI uses a generated monogram tile. */
-    logoUrl: text("logo_url"),
-    active: boolean("active").notNull().default(true),
-    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
-    updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
-  },
-  (t) => [check("platforms_slug_format", sql`${t.slug} ~ '^[a-z0-9]+(-[a-z0-9]+)*$'`)],
-);
-
-export const sources = pgTable("sources", {
-  id: uuid("id").primaryKey().defaultRandom(),
-  url: text("url").notNull().unique(),
-  type: sourceType("type").notNull(),
-  title: text("title"),
-  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
-});
-
 /** Record-level provenance columns shared by reward, redemption, state and referral rows. */
 const provenanceColumns = () => ({
   verificationStatus: verificationStatus("verification_status").notNull().default("UNVERIFIED"),
@@ -177,6 +150,42 @@ const verifiedNeedsDate = (name: string, t: { verificationStatus: AnyPgColumn; l
     name,
     sql`${t.verificationStatus} NOT IN ('VERIFIED', 'PARTIALLY_VERIFIED') OR ${t.lastVerifiedAt} IS NOT NULL`,
   );
+
+export const platforms = pgTable(
+  "platforms",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    slug: text("slug").notNull().unique(),
+    name: text("name").notNull(),
+    description: text("description"),
+    officialUrl: text("official_url").notNull(),
+    rulesUrl: text("rules_url"),
+    supportUrl: text("support_url"),
+    /** Optional until logo permission is reviewed; the UI uses a generated monogram tile. */
+    logoUrl: text("logo_url"),
+    active: boolean("active").notNull().default(true),
+    /** Legal operator entity as named in the operator's own terms. Null means not confirmed. */
+    legalEntity: text("legal_entity"),
+    /** Sourced notice that the operator is shutting down, rebranding or exiting states. */
+    operationalNotice: text("operational_notice"),
+    /** Provenance of the platform-level facts above (entity, notice). */
+    ...provenanceColumns(),
+    createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+    updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [
+    check("platforms_slug_format", sql`${t.slug} ~ '^[a-z0-9]+(-[a-z0-9]+)*$'`),
+    verifiedNeedsDate("platforms_verified_has_date", t),
+  ],
+);
+
+export const sources = pgTable("sources", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  url: text("url").notNull().unique(),
+  type: sourceType("type").notNull(),
+  title: text("title"),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+});
 
 const timestamps = () => ({
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
@@ -344,6 +353,7 @@ function sourceLink<T extends string>(table: string, column: T, parent: () => An
   );
 }
 
+export const platformSources = sourceLink("platform_sources", "platform_id", () => platforms.id);
 export const rewardRuleSources = sourceLink("reward_rule_sources", "reward_rule_id", () => rewardRules.id);
 export const redemptionRuleSources = sourceLink("redemption_rule_sources", "redemption_rule_id", () => redemptionRules.id);
 export const stateRuleSources = sourceLink("state_rule_sources", "state_rule_id", () => stateRules.id);

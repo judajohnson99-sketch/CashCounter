@@ -1,0 +1,67 @@
+{
+  "slug": "example-sweeps",
+  "name": "Example Sweeps",
+  "description": "Fictional platform used by tests.",
+  "officialUrl": "https://example-sweeps.example.test",
+  "rulesUrl": "https://example-sweeps.example.test/rules",
+  "supportUrl": null,
+  "facts": {
+    "legalEntity": "Example Sweeps LLC",
+    "operationalNotice": null,
+    "verificationStatus": "VERIFIED",
+    "lastVerifiedAt": "2026-12-16T00:00:00Z",
+    "verifiedBy": "test",
+    "provenanceNotes": "Rules section 1.",
+    "sources": ["rules"]
+  },
+  "sources": [
+    { "key": "rules", "url": "https://example-sweeps.example.test/rules", "type": "OFFICIAL_RULES", "title": "Official rules" },
+    { "key": "law", "url": "https://regulator.example.test/notice", "type": "REGULATOR", "title": "Regulator notice" },
+    { "key": "blog", "url": "https://blog.example.test/review", "type": "THIRD_PARTY", "title": "Review" }
+  ],
+  "rewardRules": [
+    {
+      "key": "daily-login",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "amountMin": "0.3",
+      "amountMax": "1.0",
+      "availabilityClass": "GUARANTEED",
+      "frequency": "DAILY",
+      "resetType": "ROLLING_FROM_CLAIM",
+      "resetIntervalMinutes": 1440,
+      "verificationStatus": "VERIFIED",
+      "lastVerifiedAt": "2026-12-16T00:00:00Z",
+      "sources": ["rules"]
+    },
+    {
+      "key": "mail-in",
+      "rewardType": "MAIL_IN_REQUEST",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "availabilityClass": "CONDITIONAL",
+      "verificationStatus": "THIRD_PARTY_REPORTED",
+      "sources": ["blog"]
+    }
+  ],
+  "redemptionRules": [
+    {
+      "key": "sc",
+      "currencyCode": "SC",
+      "minCashRedemption": "100",
+      "playthroughMultiplier": "1",
+      "minimumAge": 18,
+      "verificationStatus": "VERIFIED",
+      "lastVerifiedAt": "2026-12-16T00:00:00Z",
+      "sources": ["rules"]
+    }
+  ],
+  "stateRules": [
+    { "key": "wa-law", "jurisdictionCode": "WA", "checkType": "SWEEPSTAKES", "status": "RESTRICTED", "origin": "STATE_LAW", "verificationStatus": "VERIFIED", "lastVerifiedAt": "2026-12-16T00:00:00Z", "sources": ["law", "rules"] },
+    { "key": "id-op", "jurisdictionCode": "ID", "checkType": "REGISTRATION", "status": "RESTRICTED", "origin": "OPERATOR", "verificationStatus": "VERIFIED", "lastVerifiedAt": "2026-12-16T00:00:00Z", "sources": ["rules"] }
+  ],
+  "referralPrograms": [
+    { "key": "refer", "description": "Refer a friend.", "verificationStatus": "UNVERIFIED", "sources": ["rules"] }
+  ]
+}
