@@ -19,6 +19,47 @@ regulator, statute or official notice.
 Seed data: db/seed/platforms/<slug>.json, loaded by `npm run db:seed`.
 
 ----------------------------------------------------------------------
+0. STATE LAWS USED FOR STATE_LAW ROWS (shared by all platforms)
+----------------------------------------------------------------------
+A STATE_LAW row is stored only where an official statute or regulator page was fetched this session.
+Each verified statute prohibits online sweepstakes games / dual-currency casino-style games in general,
+so it is applied to every platform for the SWEEPSTAKES, PROMO_CURRENCY and REDEMPTION checks.
+REGISTRATION and ENTERTAINMENT (free Gold Coin play) are not covered by these statutes and stay UNKNOWN
+unless an operator source restricts them.
+
+  [VERIFIED] Tennessee: SB2136, Public Chapter 1117, effective 22 May 2026. Makes operating, conducting
+             or commercially promoting online sweepstakes games (including dual/multi-currency systems)
+             unlawful. Source: TN General Assembly bill page (caption "As enacted", summary, amendment 1).
+             Also: TN Attorney General release of 29 Dec 2025 naming platforms that received
+             cease-and-desist letters and agreed to comply (added to the rows of named platforms).
+  [VERIFIED] New York: S5935A, chapter 605 of 2025, signed 5 Dec 2025, "shall take effect immediately".
+             New section 912 of the Racing, Pari-Mutuel Wagering and Breeding Law defines online
+             sweepstakes games by a dual-currency system and makes operating or promoting them unlawful.
+             Source: nysenate.gov bill page. Also: NY Attorney General release of 6 Jun 2025 naming 26
+             platforms that agreed to stop selling sweepstakes coins in NY (added for named platforms).
+  [VERIFIED] Connecticut: Public Act 25-112 (SB 1235), section 14 amending CGS 42-301, effective 1 Oct
+             2025. No person may conduct or promote a sweepstakes that allows or facilitates participation
+             in real or simulated online casino gaming unless licensed. Source: cga.ct.gov Public Act PDF.
+  [VERIFIED] Maine: Public Law 2026 chapter 645 (LD 2007), approved 6 Apr 2026, new 8 MRSA 1351-1352:
+             operating or promoting an online sweepstakes game with a dual-currency system is a civil
+             violation (fines USD 10,000 to 100,000). Effective date is not stated in the fetched text;
+             effectiveFrom left empty. Source: legislature.maine.gov chapter PDF.
+  [VERIFIED] Oklahoma: SB 1589, vetoed 7 May 2026, veto overridden 14 May 2026, effective 1 Nov 2026.
+             Amends 21 O.S. 941 so online casino games played for any representative of value, including
+             dual-currency systems, are a felony. Source: oklegislature.gov enrolled bill PDF and status page.
+
+  Not verified (official page could not be fetched or read; no STATE_LAW rows created):
+  - California AB 831: leginfo.legislature.ca.gov returned 403 to every request.
+  - New Jersey A5447: njleg pages returned 404 or an empty JavaScript shell.
+  - Montana SB 555: bills.legmt.gov is a JavaScript shell; archive URL returned 404.
+  - Indiana HB 1052: iga.in.gov is a JavaScript shell.
+  - Louisiana HB 883: bill page not located; HB 53 (Act 48, effective 1 Aug 2026) was fetched but makes
+    gambling crimes racketeering predicates and is not itself a sweepstakes ban, so it is not used.
+  - Delaware, Illinois, Nevada regulator notices: DE and IL gaming sites did not resolve from this
+    environment; no Nevada notice on sweepstakes casinos was found on gaming.nv.gov.
+  Third-party trackers report bans in several of these states. They are not used for STATE_LAW rows.
+
+----------------------------------------------------------------------
 1. SPREE  (slug: spree)
 ----------------------------------------------------------------------
 Domain check: spree.com footer and Terms name Play Spree Ltd as owner and operator; the help center
@@ -52,6 +93,7 @@ Facts confirmed:
   [VERIFIED] STATE_LAW, Tennessee: SB2136 (Public Chapter 1117, effective 22 May 2026) makes operating
              online sweepstakes games unlawful (TN General Assembly bill page). The TN Attorney General
              release of 29 Dec 2025 lists "Spree Social Casino" among platforms that agreed to comply.
+  [VERIFIED] STATE_LAW, NY, CT, ME, OK: statutes in section 0 (Spree is not on the NY AG list).
   [PARTIALLY_VERIFIED] Signup bonus: see conflicts.
   [PARTIALLY_VERIFIED] Refer a Friend: 25 SC when the friend buys USD 50+, plus 75 SC at USD 1,000+
              (Rules 3.2.7, referral page, Help Center). Reward depends on the friend's purchases.
