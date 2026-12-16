@@ -1,0 +1,11 @@
+export { GET as csrf } from "@/app/api/v1/auth/csrf/route";
+export { POST as register } from "@/app/api/v1/auth/register/route";
+export { POST as login } from "@/app/api/v1/auth/login/route";
+export { POST as logout } from "@/app/api/v1/auth/logout/route";
+export { GET as session } from "@/app/api/v1/auth/session/route";
+export { POST as resetRequest } from "@/app/api/v1/auth/password-reset/request/route";
+export { POST as resetConfirm } from "@/app/api/v1/auth/password-reset/confirm/route";
+export { PATCH as changeEmail } from "@/app/api/v1/account/email/route";
+export { PATCH as changePassword } from "@/app/api/v1/account/password/route";
+export { DELETE as deleteAccount } from "@/app/api/v1/account/route";
+export { GET as cronCleanupGet, POST as cronCleanupPost } from "@/app/api/v1/cron/cleanup-auth/route";
