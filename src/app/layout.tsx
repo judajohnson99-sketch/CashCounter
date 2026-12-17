@@ -28,6 +28,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               SweepRewards
             </Link>
             <div className="flex items-center gap-3 text-sm">
+              <Link href="/platforms" className="hover:underline">
+                Platforms
+              </Link>
               {user ? (
                 <>
                   <Link href="/account" className="hover:underline">

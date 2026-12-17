@@ -95,3 +95,18 @@ per platform. If that gets repetitive, a nullable `platform_id` meaning "all pla
 | Platform-level facts | Migration 0003 adds `legal_entity`, `operational_notice`, provenance columns and `platform_sources` to `platforms` | "Every operator fact needs a source URL and a verification date" applies to the operator entity and to shutdown or state-exit notices too. |
 | Unknown | A fact that could not be confirmed is a null field or a missing record; a state with no row is UNKNOWN | Same rule as Phase 2A. Gaps are listed in `docs/RESEARCH_REPORT.md`. |
 | Operator affiliate programs | Recorded in the research report only; `affiliate_info` stays empty | That table is for our own sponsored links, which do not exist yet. |
+
+## Phase 3 — Directory UI and per-user tracking
+
+| Area | Choice | Why |
+| --- | --- | --- |
+| User data | Migration 0004: `user_profiles` (home state, IANA zone), `reward_claims` (user's own "collected" marks, server timestamp), `balance_entries` (numeric, history kept) — all cascade on user delete | Kept apart from auth's `users` table; deleting an account removes every personal record. |
+| Directory reads | `GET /platforms` and `/platforms/{slug}` are `public`, personalized when a session cookie is valid; signed-out reads are rate limited per IP | Platform facts are public information and a public directory helps people check eligibility before signing up. |
+| Order | Eligibility in the viewer's state (available, partial, unknown, restricted), then name. `orderPlatforms` takes no sponsorship input | CLAUDE.md: affiliate links never affect ordering. A unit test checks it. |
+| Claims | Only active `DAILY_BONUS` rules can be marked; a second mark within 60 s is a 409; claim time is the server clock, never client input | Prevents double clicks and back-dated records. The user collects on the operator's site; we only record that they said so. |
+| Balances | Decimal strings `^(0|[1-9]\d{0,11})(\.\d{1,4})?$`, stored as `numeric(18,4)`, labelled "Recorded by you" | No floats; balances can never be shown as verified. |
+| Unknown display | No state rule → "Not confirmed"; unknown amount → "Amount not confirmed"; unknown reset → "Reset time not confirmed", no next time | UNKNOWN is never AVAILABLE and nothing is defaulted. |
+| External links | Rendered only if `http(s)` without credentials (`safeExternalUrl`); official links `rel="noopener noreferrer"`, sponsored `rel="sponsored noopener noreferrer nofollow"` | A bad stored URL can never become a `javascript:` link. |
+| Affiliate links | Set only by the `affiliate:set` CLI: https only, disclosure label must say sponsored/affiliate/partner, one active link per platform (older rows deactivated, not deleted), audited | Real partner URLs must come from the owner; nothing is invented. |
+| Security headers | CSP (same-origin only, `frame-ancestors 'none'`, `object-src 'none'`; `'unsafe-inline'` scripts because Next.js inlines bootstrap scripts), COOP, Permissions-Policy; HSTS and `upgrade-insecure-requests` only when `APP_URL` is https at build time | Tightens what the browser will load without breaking http localhost and e2e runs. Nonce-based CSP is a later step. |
+| Route params | Handlers built with `defineRoute` receive only the request, so `{slug}`/`{id}` are read from the URL and validated (slug regex, UUID); invalid → 404 | Keeps the single `defineRoute` entry point that the policy test enforces. |

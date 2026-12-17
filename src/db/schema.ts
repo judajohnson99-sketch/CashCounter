@@ -381,3 +381,58 @@ export const auditLog = pgTable(
 export type Platform = typeof platforms.$inferSelect;
 export type RewardRule = typeof rewardRules.$inferSelect;
 export type StateRule = typeof stateRules.$inferSelect;
+
+/* ------------------------------------------------------------------------------------------------
+ * Phase 3: per-user tracking. Everything here is the user's own record, never operator data.
+ * ---------------------------------------------------------------------------------------------- */
+
+/** Personalization: home state for eligibility and IANA zone for display. Both optional. */
+export const userProfiles = pgTable("user_profiles", {
+  userId: uuid("user_id")
+    .primaryKey()
+    .references(() => users.id, { onDelete: "cascade" }),
+  homeState: varchar("home_state", { length: 2 }).references(() => jurisdictions.code),
+  timeZone: text("time_zone"),
+  updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+});
+
+/** "I collected this reward" marks made by the user. The app never claims anything itself. */
+export const rewardClaims = pgTable(
+  "reward_claims",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    rewardRuleId: uuid("reward_rule_id")
+      .notNull()
+      .references(() => rewardRules.id, { onDelete: "cascade" }),
+    /** Server time when the user recorded it (UTC instant). */
+    claimedAt: timestamp("claimed_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [index("reward_claims_user_rule_idx").on(t.userId, t.rewardRuleId, t.claimedAt)],
+);
+
+/** Balances "recorded by you". History is kept; the newest row per currency is the current one. */
+export const balanceEntries = pgTable(
+  "balance_entries",
+  {
+    id: uuid("id").primaryKey().defaultRandom(),
+    userId: uuid("user_id")
+      .notNull()
+      .references(() => users.id, { onDelete: "cascade" }),
+    platformId: uuid("platform_id")
+      .notNull()
+      .references(() => platforms.id, { onDelete: "cascade" }),
+    currencyCode: text("currency_code").notNull(),
+    amount: numeric("amount", { precision: 18, scale: 4 }).notNull(),
+    recordedAt: timestamp("recorded_at", { withTimezone: true }).notNull(),
+  },
+  (t) => [
+    index("balance_entries_user_platform_idx").on(t.userId, t.platformId, t.recordedAt),
+    check("balance_entries_amount_nonnegative", sql`${t.amount} >= 0`),
+    check("balance_entries_currency_format", sql`${t.currencyCode} ~ '^[A-Z]{2,5}$'`),
+  ],
+);
+
+export type UserProfile = typeof userProfiles.$inferSelect;

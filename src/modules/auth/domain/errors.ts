@@ -6,7 +6,9 @@ export type AuthErrorCode =
   | "forbidden"
   | "rate_limited"
   | "validation_failed"
-  | "csrf_failed";
+  | "csrf_failed"
+  | "not_found"
+  | "conflict";
 
 const STATUS: Record<AuthErrorCode, number> = {
   invalid_credentials: 401,
@@ -17,6 +19,8 @@ const STATUS: Record<AuthErrorCode, number> = {
   rate_limited: 429,
   validation_failed: 400,
   csrf_failed: 403,
+  not_found: 404,
+  conflict: 409,
 };
 
 export class AuthError extends Error {

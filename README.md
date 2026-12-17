@@ -3,7 +3,8 @@
 An information and organization tool for free promotional rewards from sweepstakes platforms.
 It is not a gambling product. See `CLAUDE.md` for product and engineering rules and `docs/DECISIONS.md` for stack choices.
 
-Status: Phase 1 (foundation, authentication) and Phase 2A (platform schema, eligibility and availability engines; no UI yet).
+Status: Phase 1 (foundation, authentication), Phase 2A (platform schema, eligibility and availability engines),
+Phase 2B (10 researched platforms in `db/seed/platforms`) and Phase 3 (platform directory UI, per-user tracking).
 
 ## Requirements
 
@@ -45,6 +46,7 @@ Variables already set in your shell override `.env` (dotenv does not overwrite t
 | `npm run db:generate` | Generate a SQL migration from `src/db/schema.ts` |
 | `npm run db:migrate` | Apply migrations to `DATABASE_URL` |
 | `npm run db:seed` | Idempotent seed (Phase 1: optional demo user via `SEED_DEMO_USER_PASSWORD`) |
+| `npm run affiliate:set -- --slug <slug> --url <https url> [--terms <url>] [--partner <name>]` | Set the sponsored (affiliate) link for a platform; `--disable` removes it. Changes go to `audit_log`. |
 | `npm run admin:create -- --email you@example.com` | Create an admin (password from `ADMIN_PASSWORD` or stdin). `--promote` upgrades an existing user. |
 
 ## Email
@@ -79,6 +81,22 @@ it returns in the `x-csrf-token` header, and a same-origin `Origin`. Typed contr
 | PATCH | `/account/password` | user + current password |
 | DELETE | `/account` | user + current password + `confirm: "DELETE"` |
 | GET/POST | `/cron/cleanup-auth` | cron secret |
+| GET | `/platforms` (optional `?state=XX` when signed out) | public; personalized with a session |
+| GET | `/platforms/{slug}` | public; personalized with a session |
+| GET/PATCH | `/me/profile` (`homeState`, `timeZone`, both nullable) | user |
+| POST | `/me/claims` (`rewardRuleId`): the user marks a daily reward collected | user |
+| DELETE | `/me/claims/{id}` | user (own records only) |
+| GET/POST | `/me/balances` (`platformId`, `currencyCode`, `amount` as a decimal string) | user |
+
+## Pages
+
+- `/platforms`: directory. Signed out, pick a state to see eligibility. Signed in, it uses the home state and time
+  zone saved under Account → Settings and shows each daily reward's state ("Ready to collect", "Collected", "Reset
+  time not confirmed") with an "I collected it" button. The app never logs in to or claims anything from an operator.
+- `/platforms/{slug}`: every documented rule with its source and check date, state-by-state checks, redemption rules,
+  the operator's own referral program, and balances "recorded by you".
+- Sponsored links appear only when set with `affiliate:set`, in a separate dashed box labelled "Sponsored", with
+  `rel="sponsored noopener noreferrer nofollow"`.
 
 ## Responsible use
 

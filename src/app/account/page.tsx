@@ -1,13 +1,18 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
+import { getDb } from "@/db/client";
+import { getProfile } from "@/modules/tracking/service";
 import { getCurrentUser } from "@/server/current-user";
+import { listJurisdictions } from "@/server/page-viewer";
 import { ChangeEmailForm, ChangePasswordForm, DeleteAccountForm } from "./account-forms";
+import { ProfileForm } from "./profile-form";
 
 export const metadata: Metadata = { title: "Account" };
 
 export default async function AccountPage() {
   const user = await getCurrentUser();
   if (!user) redirect("/login");
+  const [profile, states] = await Promise.all([getProfile(getDb(), user.id), listJurisdictions()]);
   return (
     <section className="mx-auto max-w-md space-y-10">
       <div>
@@ -16,6 +21,7 @@ export default async function AccountPage() {
           Signed in as <span data-testid="account-email">{user.email}</span>
         </p>
       </div>
+      <ProfileForm states={states} homeState={profile.homeState} timeZone={profile.timeZone} />
       <ChangeEmailForm currentEmail={user.email} />
       <ChangePasswordForm />
       <aside className="rounded-md border border-slate-200 p-4 text-sm dark:border-slate-800">
