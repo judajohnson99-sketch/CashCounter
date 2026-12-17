@@ -6,17 +6,30 @@
   "rulesUrl": "https://www.wowvegas.com/sc-game-rules",
   "supportUrl": null,
   "facts": {
-    "legalEntity": null,
-    "operationalNotice": "The site code offers a separate product, WOW Heroes (card battles, 21+), to players in CA, CT, IL, IN, IA, LA, ME, MD, MI, MT, NJ, NY and OK, and handles leftover Sweepstakes Coin balances when a player moves to it. This suggests sweepstakes play is being replaced in those states; no official notice was readable.",
-    "verificationStatus": "PARTIALLY_VERIFIED",
+    "legalEntity": "WRC Promotions Limited (Isle of Man, reg. 023230V), operator since 4 Dec 2026 18:00 UTC; previously MW Services Limited",
+    "operationalNotice": "Operator handover on 4 Dec 2026 at 18:00 UTC: WRC Promotions Limited replaced MW Services Limited, and players must accept new Terms (v11.0). Accounts are now assigned to one of two models: the WOW Vegas model (WOW Coins and Sweepstakes Coins) or the WOW Heroes model (card games and Secret Coins, 21+) for residents of 13 states (CA, CT, IL, IN, IA, LA, ME, MD, MI, MT, NJ, NY, OK). Balances do not move between models.",
+    "verificationStatus": "VERIFIED",
     "sources": [
-      "site-heroes"
+      "tou",
+      "heroes"
     ],
     "lastVerifiedAt": "2026-12-16T12:00:00Z",
     "verifiedBy": "phase-2b-research",
-    "provenanceNotes": "WOW Heroes activation text in the site's JavaScript bundle served by wowvegas.com (fetched 16 Dec 2026). The Terms and Conditions and SC Game Rules could not be read: the site loads them from cms4.wowvegas.com, which returned HTTP 403. Legal entity not confirmed."
+    "provenanceNotes": "Terms of Use v11.0 (published 4 Dec 2026): handover notice, opening paragraph, 3.4, 5.2-5.4; WOW Heroes Rules 1.2. Read through a headless browser with the user's approval. The SC Game Rules require login and were not read."
   },
   "sources": [
+    {
+      "key": "tou",
+      "url": "https://www.wowvegas.com/terms-and-conditions",
+      "type": "OFFICIAL_RULES",
+      "title": "WOW Vegas Terms of Use, version 11.0, published 4 Dec 2026 (WRC Promotions Limited)"
+    },
+    {
+      "key": "heroes",
+      "url": "https://www.wowvegas.com/heroes-rules",
+      "type": "OFFICIAL_RULES",
+      "title": "WOW Heroes Rules (WRC Promotions Limited)"
+    },
     {
       "key": "site-reg",
       "url": "https://www.wowvegas.com/_nuxt/2LOd9wsk.js",
@@ -89,15 +102,18 @@
       "playthroughMultiplier": "1",
       "playthroughNotes": "Third-party reports: Sweepstakes Coins must be played through once before redemption. Not confirmed by the operator.",
       "additionalConditions": "Not confirmed by the operator. Third-party minimums conflict: next.io gives 100 SC (cash) and 25 SC (gift card); The Spike gives 50 SC and 20 SC. Left empty.",
-      "expirationRules": "One third-party report says balances may be reset after 60 consecutive days without login. Not confirmed.",
-      "verificationRequirements": "Third-party reports: government ID verification required. Not confirmed.",
-      "minimumAge": null,
-      "verificationStatus": "THIRD_PARTY_REPORTED",
+      "expirationRules": "Virtual Coins expire automatically when the account is Dormant: no game play with Virtual Coins for 60 consecutive days. Dormant accounts may be closed.",
+      "verificationRequirements": "Verification checks may restrict account use until complete; documents may include government photo ID, a utility bill matching the address, and source-of-funds documents.",
+      "minimumAge": 18,
+      "verificationStatus": "PARTIALLY_VERIFIED",
       "sources": [
+        "tou",
         "nextio",
         "spike"
       ],
-      "provenanceNotes": "next.io redemption table (1x playthrough, 25 / 100 SC); The Spike rules guide (50 / 20 SC, 60-day inactivity, 18+). The site's registration form says 18+, but the sweepstakes age is not confirmed; WOW Heroes is 21+."
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official: Terms of Use v11.0, 3.1 (18 or age of majority), 4.9 and 6.11 (60-day dormancy), 8.2-8.3 (verification). Third-party only: playthrough (next.io and The Spike agree on 1x); minimums conflict (next.io 100 / 25 SC; The Spike 50 / 20 SC) and are left empty. The SC Game Rules require login."
     }
   ],
   "stateRules": [
@@ -107,14 +123,15 @@
       "checkType": "REGISTRATION",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-wa-entertainment",
@@ -122,14 +139,15 @@
       "checkType": "ENTERTAINMENT",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-wa-sweepstakes",
@@ -137,14 +155,15 @@
       "checkType": "SWEEPSTAKES",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-wa-promo-currency",
@@ -152,14 +171,15 @@
       "checkType": "PROMO_CURRENCY",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-wa-redemption",
@@ -167,14 +187,15 @@
       "checkType": "REDEMPTION",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-nv-registration",
@@ -182,14 +203,15 @@
       "checkType": "REGISTRATION",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-nv-entertainment",
@@ -197,14 +219,15 @@
       "checkType": "ENTERTAINMENT",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-nv-sweepstakes",
@@ -212,14 +235,15 @@
       "checkType": "SWEEPSTAKES",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-nv-promo-currency",
@@ -227,14 +251,15 @@
       "checkType": "PROMO_CURRENCY",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-nv-redemption",
@@ -242,14 +267,15 @@
       "checkType": "REDEMPTION",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-id-registration",
@@ -257,14 +283,15 @@
       "checkType": "REGISTRATION",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-id-entertainment",
@@ -272,14 +299,15 @@
       "checkType": "ENTERTAINMENT",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-id-sweepstakes",
@@ -287,14 +315,15 @@
       "checkType": "SWEEPSTAKES",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-id-promo-currency",
@@ -302,14 +331,15 @@
       "checkType": "PROMO_CURRENCY",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
     },
     {
       "key": "reg-id-redemption",
@@ -317,14 +347,90 @@
       "checkType": "REDEMPTION",
       "status": "RESTRICTED",
       "origin": "OPERATOR",
-      "notes": "The registration form requires the player to confirm they are not resident in Washington, Nevada or Idaho.",
-      "verificationStatus": "PARTIALLY_VERIFIED",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, this state.",
+      "verificationStatus": "VERIFIED",
       "sources": [
+        "tou",
         "site-reg"
       ],
       "lastVerifiedAt": "2026-12-16T12:00:00Z",
       "verifiedBy": "phase-2b-research",
-      "provenanceNotes": "Registration form confirmation text in the site's JavaScript bundle. The Terms and Conditions were not readable, so other operator restrictions are not confirmed."
+      "provenanceNotes": "Terms of Use v11.0, 3.4; registration form confirmation text."
+    },
+    {
+      "key": "reg-tn-registration",
+      "jurisdictionCode": "TN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, Tennessee.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tou"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v11.0, 3.4."
+    },
+    {
+      "key": "reg-tn-entertainment",
+      "jurisdictionCode": "TN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, Tennessee.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tou"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v11.0, 3.4."
+    },
+    {
+      "key": "reg-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, Tennessee.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tou"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v11.0, 3.4."
+    },
+    {
+      "key": "reg-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, Tennessee.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tou"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v11.0, 3.4."
+    },
+    {
+      "key": "reg-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "The platform and all products are not available to anyone resident in, or physically located in, Tennessee.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tou"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v11.0, 3.4."
     },
     {
       "key": "law-tn-sweepstakes",

@@ -506,7 +506,8 @@ Official pages fetched 2026-12-16 (plain HTTP):
   - /pages/terms-of-use-service-agreement: Terms of Use v2.5, last updated 28 Jul 2026
   - /pages/ppr: Promotional Play Rules v3.3, last updated 9 Dec 2026
   - /pages/promotion-terms: Refer A Friend Promotion Terms v1.1, effective 15 May 2025
-  - Not read: help.realprize.com (403 to plain HTTP; not retried by other means).
+  - help.realprize.com: 403 to plain HTTP; rendered in a headless browser on 2026-12-17 with the
+    user's approval. Searches for daily bonus, redeem and coin value returned nothing relevant.
   - Not used: /pages/sweepstakes-rules-germany (the site config maps it to Germany, not the US).
 
 Facts confirmed:
@@ -551,59 +552,60 @@ Gaps (UNKNOWN):
   - Daily bonus amount and whether the 24-hour period is fixed or rolling.
   - Registration bonus amount.
   - Sweep Coin to US$ ratio.
-  - Help Center content (403). Operator affiliate program: not found.
+  - Help Center has no articles on bonuses or redemption. Operator affiliate program: not found.
 
 ----------------------------------------------------------------------
 10. WOW VEGAS  (slug: wow-vegas)
 ----------------------------------------------------------------------
-Domain check: www.wowvegas.com is the site the operator's own app code serves (legal routes
-/terms-and-conditions and /sc-game-rules; /sweepstakes-rules points to the SC Game Rules). The legal
-entity could not be confirmed from an official page.
+Domain check: www.wowvegas.com serves the Terms of Use, which govern the WOW Vegas brand and name WRC
+Promotions Limited as operator. Treated as official.
 
-Official material fetched 2026-12-16:
-  - www.wowvegas.com homepage and its JavaScript bundles (client-rendered app; the HTML has no text).
-  - NOT readable: the Terms and Conditions and SC Game Rules. The app loads them from
-    cms4.wowvegas.com/api/static/v1/content-page, which returned HTTP 403. help.wowvegas.com and
-    support.wowvegas.com also returned 403. These were not retried by other means (no headless
-    browser, no header spoofing).
+Fetch method: the site is client-rendered and loads legal text from cms4.wowvegas.com, which returns
+HTTP 403 to plain clients. On 2026-12-17, with the user's approval, the pages were rendered in a
+headless browser. The SC Game Rules page redirects to login; no login was attempted.
+
+Official material fetched:
+  - /terms-and-conditions: Terms of Use v11.0, published 4 Dec 2026 (2026-12-17)
+  - /heroes-rules: WOW Heroes Rules (2026-12-17)
+  - Homepage and JavaScript bundles (registration form text, WOW Heroes text) (2026-12-16)
+  - NOT readable: /sc-game-rules (login required); help.wowvegas.com and support.wowvegas.com (403)
 
 Facts confirmed:
-  [PARTIALLY_VERIFIED] Registration form text: player confirms being at least 18 and not resident in
-             Washington, Nevada or Idaho. Stored as OPERATOR rows, all 5 checks RESTRICTED for WA, NV, ID.
-             PARTIALLY_VERIFIED because the source is UI text in the site's code, not the Terms.
-  [PARTIALLY_VERIFIED] WOW Heroes: the site code describes a separate card-battle product for players
-             aged 21+ in CA, CT, IL, IN, IA, LA, ME, MD, MI, MT, NJ, NY and OK, and a flow for leftover
-             Sweepstakes Coin balances when a player activates it. Recorded in operational_notice only;
-             no state rows were created from it because the text does not say sweepstakes play is
-             unavailable there.
-  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Named in the TN AG list. Not found in the NY AG
-             list of 26.
+  [VERIFIED] Operator: WRC Promotions Limited (Isle of Man, reg. 023230V), Sovereign House, 4 Christian
+             Road, Douglas, from 4 Dec 2026 18:00 UTC. Previous operator: MW Services Limited (Terms
+             handover notice and opening paragraph).
+  [VERIFIED] OPERATOR, all checks RESTRICTED: Idaho, Nevada, Tennessee, Washington ("not available to
+             anyone resident in, or physically located in") (Terms 3.4). WA, NV, ID also on the
+             registration form.
+  [VERIFIED] Minimum age 18 or the local age of majority if higher (Terms 3.1).
+  [VERIFIED] Expiration: Virtual Coins expire when the account is Dormant, i.e. no game play with
+             Virtual Coins for 60 consecutive days (Terms 4.9, 6.11).
+  [VERIFIED] Verification: photo ID, utility bill, source-of-funds documents may be required (Terms 8).
+  [VERIFIED] Account models: each account is assigned to the WOW Vegas model (WOW Coins + Sweepstakes
+             Coins under the SC Game Rules) or the WOW Heroes model; no cross-model balances (Terms 5.2-5.4).
+             WOW Heroes is for verified residents of CA, CT, IL, IN, IA, LA, ME, MD, MI, MT, NJ, NY, OK,
+             21+, with "Secret Coins" (Heroes Rules 1.2, 5).
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Named in the TN AG list.
   [THIRD_PARTY_REPORTED] Playthrough 1x (next.io and The Spike agree).
-  [THIRD_PARTY_REPORTED] Inactivity: balances may be reset after 60 days without login (The Spike).
-  [THIRD_PARTY_REPORTED] ID verification required before redemption (The Spike).
 
-FLAG (possible model change / state exits):
-  - WOW Heroes in 13 states, with a Sweepstakes Coin "residual" flow, suggests WOW Vegas is replacing
-    sweepstakes play in those states. Third-party news (Deadspin; Bonus.com, not readable: 403) reports
-    the launch and lists 11 states; the site code lists 13 (adds Iowa and Oklahoma). Third-party
-    sources also report an Illinois cease-and-desist (Feb 2026) and the end of Sweepstakes Coin play for
-    Illinois residents from 1 May 2026. Not stored as rows: third-party only.
+FLAG (operator change and new model):
+  - New operator on 4 Dec 2026; users must accept new Terms. Transferred balances are honoured, per the
+    handover notice.
+  - WOW Heroes replaces the WOW Vegas model for residents of 13 states. The Terms do not state that
+    Sweepstakes Coins are unavailable in those states, so no state rows were created from it; it is in
+    operational_notice. WOW Heroes (card games, Secret Coins) is not stored as a reward or redemption
+    rule: it is a separate product under separate rules.
 
 Conflicts between sources:
-  - Redemption minimums: next.io says 100 SC cash / 25 SC gift card; The Spike says 50 SC / 20 SC.
-    Both left empty.
-  - Restricted states: the registration form names WA, NV, ID; The Spike lists 10 (NV, WA, ID, MI, MT,
-    CT, LA, NY, MD, NJ). Only the three named on the official site are stored.
-  - Age: registration form says 18+; WOW Heroes says 21+; third-party banners say 21+. Sweepstakes age
-    left empty.
-  - Daily bonus: older third-party reports describe a fixed daily login bonus; newer ones describe a
-    daily wheel. No reward row stored.
+  - Redemption minimums: next.io says 100 SC cash / 25 SC gift card; The Spike says 50 / 20 SC. Both
+    left empty. (The WOW Heroes Rules use 50 / 20 for Secret Coins, a different currency.)
+  - Restricted states: The Spike lists 10; the Terms list 4 (ID, NV, TN, WA). The Terms are used.
+  - Daily bonus: third-party reports differ (fixed bonus vs wheel). No reward row stored.
 
 Gaps (UNKNOWN):
-  - Legal entity (one third-party review names MW Services Limited as parent; not used).
-  - Terms and Conditions and SC Game Rules content: all reward amounts, daily reset, mail-in amount,
-    redemption minimums, coin to US$ ratio, expiration, sweepstakes minimum age, full operator state
-    list, referral program terms, affiliate program.
+  - SC Game Rules content (login required): all reward amounts, daily reset, mail-in amount, redemption
+    minimums, coin to US$ ratio, SC-specific state exclusions, referral terms.
+  - Affiliate program.
 
 
 ======================================================================
@@ -704,7 +706,6 @@ Spree (spree)
   - affiliate program (affiliate_info empty for all platforms)
 
 WOW Vegas (wow-vegas)
-  - legal entity
   - support URL
   - daily bonus (no row)
   - signup bonus (no row)
@@ -712,11 +713,10 @@ WOW Vegas (wow-vegas)
   - min cash redemption
   - min gift card redemption
   - coin to US$ ratio
-  - minimum age
-  - redemption rule status THIRD_PARTY_REPORTED
+  - redemption rule status PARTIALLY_VERIFIED
   - referral program (no row: not found, or terms not readable)
   - state eligibility: 43 of 51 jurisdictions have no row (UNKNOWN for every check)
-  - REGISTRATION UNKNOWN in rows-present states: CT, ME, NY, OK, TN
+  - REGISTRATION UNKNOWN in rows-present states: CT, ME, NY, OK
   - affiliate program (affiliate_info empty for all platforms)
 
 Zula Casino (zula-casino)
@@ -737,9 +737,9 @@ Official sources that could not be read (cause of most UNKNOWN items above):
   - Zula Casino: none outstanding. Terms and Sweepstakes Rules PDFs were downloaded on 2026-12-17 through
     a headless browser with the user's approval; its other pages were also read that way after plain
     HTTP returned 403.
-  - WOW Vegas: Terms and Conditions and SC Game Rules (cms4.wowvegas.com, HTTP 403); help centers (403).
-    Not retried by other means.
-  - RealPrize: help.realprize.com (403). Not retried by other means.
+  - WOW Vegas: SC Game Rules (login required); help centers (403). The Terms of Use and WOW Heroes Rules
+    WERE read on 2026-12-17 through a headless browser with the user's approval.
+  - RealPrize: help center read on 2026-12-17 (headless browser, approved); it has no relevant articles.
   - Modo: in-app Referral Program page (app-only).
   - State law not verified (no STATE_LAW rows): CA AB831, NJ A5447, MT SB555, IN HB1052, LA HB883, and
     regulator notices for DE, IL, NV (see section 0).
