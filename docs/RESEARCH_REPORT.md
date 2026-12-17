@@ -171,81 +171,131 @@ Gaps (UNKNOWN):
 3. ZULA CASINO  (slug: zula-casino)
 ----------------------------------------------------------------------
 Domain check: zulacasino.com footer names SCPS LLC as operator of the sweepstakes promotions and links
-the support portal support.zulacasino.com. Both treated as official.
+the support portal support.zulacasino.com. The Terms (served from zulacasino.com) name SCPS LLC as
+operator of the website. Treated as official.
 
-Fetch method: zulacasino.com returns HTTP 403 to plain HTTP clients. Its promotion and About pages were
-read by rendering them in a headless browser. The Terms and Conditions link serves a file download; the
-attempt to download it through the headless browser was blocked by this session's permission
-classifier, so the Terms were NOT fetched and nothing from them is used. The support portal (Zoho Desk)
-was read the same way and does not block plain clients.
+Fetch method: zulacasino.com returns HTTP 403 to plain HTTP clients. Its pages were read by rendering
+them in a headless browser. On 2026-12-17, with the user's approval, the Terms and Sweepstakes Rules
+PDFs were downloaded the same way (an earlier attempt had been blocked by this session's permission
+controls). The support portal (Zoho Desk) does not block plain clients.
 
-Official pages fetched 2026-12-16:
-  - https://www.zulacasino.com/about-us
-  - https://www.zulacasino.com/promotions/promo/daily-login-bonus
-  - https://www.zulacasino.com/promotions/promo/zula-casino-sign-up-promotion
-  - Support articles: Important Updates for CA Players; Important updates for TN players; minimum age;
-    why verify; where to read the Terms (links to the same download)
+Official pages fetched (2026-12-16, plus the two PDFs on 2026-12-17):
+  - https://www.zulacasino.com/terms-and-conditions: Terms & Conditions v2.4, published 31 Jul 2026
+  - https://www.zulacasino.com/api/Document/ContentPage/sweeps-rules.pdf: Sweepstakes Rules v2.7,
+    published 27 Oct 2026 (the /sweepstakes-rules page itself is a 404)
+  - https://www.zulacasino.com/about-us, promotions pages (daily login bonus, sign-up)
+  - Support articles: CA players update; TN players update; minimum age; why verify
 
 Facts confirmed:
-  [PARTIALLY_VERIFIED] Operator: SCPS LLC (site footer and About page). Full legal details would be in
-             the Terms, not fetched.
-  [VERIFIED] Daily login bonus: GC plus SC, claimed once per day in the Coin Store; amount not stated.
+  [VERIFIED] Operator: SCPS LLC, 1201 North Market Street, Suite 111, Wilmington, DE 19801 (Terms).
+  [VERIFIED] Daily bonus: GC plus SC once per day; the SC part is given only when the SC balance is below
+             an operator-set threshold (Rules 3.2.2; promotion page). Amount and reset not stated, so
+             availability is ACCOUNT_DEPENDENT.
   [VERIFIED] Sign-up package: up to 120,000 GC and 10 SC, split across registration (2 SC), phone
-             verification (3), email consent (2), SMS consent (2), daily login (1).
-  [VERIFIED] Minimum age 18 in the US, may be higher by location (support article).
-  [VERIFIED] Verification: identity documents required for prize redemption (support article).
-  [VERIFIED] OPERATOR exit, California: SC play ended 22 Dec 2025 10:00 a.m. ET; Gold Coin play only;
-             KYC deadline 17 Dec 2025 and redemption deadline 26 Dec 2025 (support article).
-  [VERIFIED] OPERATOR exit, Tennessee: SC play ended 22 Jan 2026 10:00 a.m. ET; unredeemed SC forfeited
-             after 26 Jan 2026; Gold Coin play continues (support article).
-             For CA and TN: SWEEPSTAKES, PROMO_CURRENCY, REDEMPTION RESTRICTED; ENTERTAINMENT AVAILABLE.
+             verification (3), email consent (2), SMS consent (2), daily login (1) (promotion page;
+             Rules 3.2.5-3.2.7).
+  [VERIFIED] Mail-in request: 5 SC per valid handwritten request with a one-time Mail Code; KYC before
+             the reward can be redeemed (Rules 3.2.4).
+  [VERIFIED] Redemption: minimum 50 SC (worded "a minimum of 50 Sweeps Coins per day"); 100 SC = US$100
+             prize value; maximum 9,550 SC per day; Florida 4,900 SC per single play; 50,000 SC single-play
+             cap in 48 hours elsewhere (Rules 4.4, 4.15, 5.3, 5.13, 5.14). Gift cards not mentioned.
+  [VERIFIED] Playthrough: once by default; operator may impose more on bonus SC, including daily, phone
+             and referral bonuses; "WAR" plays do not count (Rules 4.5-4.7, 4.13).
+  [VERIFIED] Verification: details must match the account; documents may be requested at registration or
+             before redemption; extra checks above US$2,000; 30 days to supply (Rules 5.4 and following).
+  [VERIFIED] Minimum age 18 or the local age of majority, whichever is later (Rules 1.1.11; Terms 2.1.3).
+  [VERIFIED] OPERATOR, Excluded Territory, all access: WA, ID, CA, NY, MI (Terms 1.1.6, 2.2). Michigan was
+             added 10 Jan 2024; California and New York were added 24 Jun 2026 (change log).
+  [VERIFIED] OPERATOR, outside the Sweepstakes Permitted Territory (no SC play or redemption): DE, NV,
+             LA, OK, IL, TN, CT, IN, ME, NJ, MT (Rules 1.1.8, 5.12). Gold Coin play stored as AVAILABLE for
+             these, as they are not in the Terms' Excluded Territory.
+  [VERIFIED] Exit dates: SC play ended in CA on 22 Dec 2025 and in TN on 22 Jan 2026, 10:00 a.m. ET
+             (support articles), kept as effectiveFrom on those rows.
+  [PARTIALLY_VERIFIED] Friend referral: SC for inviting friends who accept, play and deposit; amount
+             depends on the friend's actions; invites limited per 24 hours (Rules 3.2.8, 4.5.5). Amounts
+             not stated.
   [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Zula is named in both the TN AG and NY AG lists.
 
-Conflicts between sources:
-  - None between official pages read. Third-party reviews were not used.
+Corrections made on 2026-12-17 after reading the Terms:
+  - California ENTERTAINMENT changed from AVAILABLE to RESTRICTED, and a California REGISTRATION row was
+    added. The Dec 2025 support article said Gold Coin play would continue; the Terms since 24 Jun 2026
+    exclude California completely. The later official document is used.
+  - Legal entity raised from PARTIALLY_VERIFIED to VERIFIED.
 
-Gaps (UNKNOWN or UNVERIFIED):
-  - Terms and Conditions (restricted-state list, redemption minimums, playthrough, expiration, referral
-    terms): UNVERIFIED, document not fetched. Retry needs permission to download the Terms file.
-  - Daily reset time and type: not stated. resetType UNKNOWN.
-  - Daily SC amount.
-  - Referral program: no official page found; none stored.
+Conflicts between sources:
+  - California Gold Coin play: support article (Dec 2025) vs Terms change log (Jun 2026). The Terms win.
+  - Redemption minimum wording "a minimum of 50 Sweeps Coins per day" can be read as a per-day limit;
+    stored as a 50 SC minimum with the exact wording in additional_conditions.
+
+Gaps (UNKNOWN):
+  - Daily SC amount and reset time.
+  - Gift card minimum; referral reward amounts.
+  - Sweeps Coin expiration: the 2023 change log mentions inactivity forfeiture, but the current Terms and
+    Rules state no inactivity period. Left empty.
   - Operator affiliate program: footer has "Become an Affiliate"; terms not read.
-  - All states other than CA, TN and the section 0 laws: UNKNOWN.
 
 ----------------------------------------------------------------------
 4. MCLUCK  (slug: mcluck)
 ----------------------------------------------------------------------
-Domain check: not completed. mcluck.com and support.mcluck.com return HTTP 403 to plain HTTP clients
-from this environment. Rendering the site in a headless browser was blocked by this session's
-permission classifier, so no McLuck-owned page was read. officialUrl is stored as the domain named in
-the regulator releases ("McLuck"); its ownership is not confirmed from an official page.
+Domain check: mcluck.com serves the Terms of Service, which govern www.mcluck.com and name B-Two
+Operations Limited as the Company and Sponsor. support.mcluck.com is linked from the site footer.
+Treated as official.
 
-Official pages fetched: none (blocked). Regulator pages fetched: TN AG and NY AG releases (section 0).
+Fetch method: mcluck.com and support.mcluck.com return HTTP 403 to plain HTTP clients. On 2026-12-17,
+with the user's approval, they were rendered in a headless browser (an earlier attempt had been blocked
+by this session's permission controls).
+
+Official pages fetched 2026-12-17:
+  - https://www.mcluck.com/terms-of-service: Terms of Service v2.7, dated 4 Nov 2026
+  - https://www.mcluck.com/ (homepage), /promotions, /additional-restricted-states
+  - Help Center articles: minimum age; Is McLuck available in my location? (Nov 2026); How do I verify my
+    account?; How do I get free Gold Coins?; How does the Refer a Friend program work?; welcome reward
+  - Not found: a public sweepstakes rules page (/sweepstakes-rules shows "Page not found"). Third-party
+    guides say the rules appear only after login; no login was attempted.
 
 Facts confirmed:
-  [VERIFIED] Named by the Tennessee AG (29 Dec 2025) and the New York AG (6 Jun 2025) among platforms that
-             agreed to comply with cease-and-desist letters.
-  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0).
+  [VERIFIED] Operator and sponsor: B-Two Operations Limited, Isle of Man, reg. 021483V, 34 Hope Street,
+             Douglas (Terms opening paragraph).
+  [VERIFIED] Minimum age 21 or the local age of majority if higher (Terms 3.1; Help Center).
+  [VERIFIED] OPERATOR, Prohibited Territories, no service at all: CT, DE, ID, IN, KY, LA, ME, MD, MI, MT,
+             NV, NJ, NY, OK, TN, WA, WV (Terms notice and 3.4; Help Center location article).
+  [VERIFIED] OPERATOR, California: Sweepstakes Coin play not available (Help Center). Gold Coin play
+             stored as AVAILABLE since the Terms do not exclude California. Start date not stated.
+  [VERIFIED] Daily Rewards: log in every 24 hours to claim free rewards (Help Center); reset type
+             UNKNOWN, amount not stated.
+  [VERIFIED] Expiration: Virtual Coins expire when the account is Dormant, i.e. no game play with
+             Virtual Coins for 60 consecutive days (Terms 4.9, 6.12).
+  [VERIFIED] Verification before any prize redemption: photo ID, proof of address and a selfie; review
+             within 48 hours (Help Center).
+  [PARTIALLY_VERIFIED] Refer a Friend: friend registers with the link and makes qualifying purchases;
+             both accounts verified; amounts vary by promotion (Help Center). Separate RAF terms not found.
+  [VERIFIED] Named by the TN AG (29 Dec 2025) and the NY AG (6 Jun 2025). STATE_LAW: TN, NY, CT, ME, OK.
   [THIRD_PARTY_REPORTED] Redemption minimums 10 SC (gift card) and 75 SC (cash), 1x playthrough
-             (thespike.gg and sportsgrid.com agree).
-  [THIRD_PARTY_REPORTED] Daily login bonus exists (GC + SC). Amount differs across third parties.
-  [THIRD_PARTY_REPORTED] SC valid 60 days; ID and address proof before redemption (one source each).
+             (thespike.gg and sportsgrid.com agree). The redemption row is PARTIALLY_VERIFIED overall:
+             age, expiration and verification are official; minimums and playthrough are third-party.
+  [THIRD_PARTY_REPORTED] Daily login bonus includes SC; amounts differ across third parties.
 
-Conflicts between sources (all third-party):
-  - Minimum age: 21 (thespike.gg) vs 18 (sportsgrid.com). Left empty.
-  - Daily bonus amount: 1,500 GC + 0.2 SC vs 800 GC + 0.4 SC vs a wheel up to 2,500 GC + 2.5 SC.
-  - Restricted states: lists of 10, 15, 16 and 18 states that disagree with each other. The fetched
-    thespike.gg list (dated 2025) still shows CA and TN as available. No state rows were created from
-    third-party lists.
-  - Operator: B-Two Operations Limited vs B2Services OÜ in different reviews. Not stored.
-  - Cash minimum: one review says 100 SC; two others say 75 SC.
+FLAG (possible change of model):
+  - The current Terms never mention Sweepstakes Coins, sweepstakes or redemption, and refer only to
+    "Virtual Coins". The homepage, promotions page and Help Center still describe free Sweepstakes Coins
+    and prize redemption. This could mean the sweepstakes terms moved behind login or that the model is
+    changing. Recorded in operational_notice.
 
-Gaps (UNVERIFIED, official page not fetched):
-  - Legal entity, terms, sweepstakes rules, daily reward amount and reset, signup bonus, mail-in
-    request, redemption rules, expiration, verification, minimum age, OPERATOR state restrictions,
-    referral and affiliate terms. Retry needs permission to render mcluck.com in a browser, or a
-    fetch route the site does not block.
+Not stored as state rows:
+  - /additional-restricted-states lists states where individual game suppliers' games are unavailable
+    (e.g. Evolution: AZ, MS, PA, RI, WY, AL, IL, OH, UT, FL). This restricts single games, not the
+    platform, so no rows were created.
+
+Conflicts between sources:
+  - Third-party restricted-state lists (10 to 18 states) differ from the official 17; the official list
+    is used.
+  - Operator: one review said B2Services OÜ; the Terms say B-Two Operations Limited.
+  - Third-party age 18 (sportsgrid.com) vs official 21.
+
+Gaps (UNKNOWN):
+  - Sweepstakes rules: SC daily amount, signup bonus, mail-in request, redemption minimums and
+    playthrough from an official source, coin to US$ ratio.
+  - Referral reward amounts. Operator affiliate program.
 
 ----------------------------------------------------------------------
 5. CIDER CASINO  (slug: cider-casino)
@@ -555,10 +605,11 @@ Gaps (UNKNOWN):
     redemption minimums, coin to US$ ratio, expiration, sweepstakes minimum age, full operator state
     list, referral program terms, affiliate program.
 
+
 ======================================================================
 11. LIST OF ALL UNKNOWN ITEMS
 ======================================================================
-Generated from db/seed/platforms/*.json on 2026-12-16. Each item displays as "Not confirmed" in the
+Generated from db/seed/platforms/*.json on 2026-12-17. Each item displays as "Not confirmed" in the
 app. A null field, a missing row, resetType UNKNOWN, or a status other than VERIFIED counts here.
 Jurisdictions = 50 states + DC.
 
@@ -602,20 +653,19 @@ LuckyLand Casino (luckyland-casino)
   - affiliate program (affiliate_info empty for all platforms)
 
 McLuck (mcluck)
-  - legal entity
-  - official rules URL
-  - support URL
   - signup bonus (no row)
   - mail-in amount (no row)
+  - daily-rewards: amount
+  - daily-rewards: reset time (resetType UNKNOWN)
   - daily-login: amount
   - daily-login: reset time (resetType UNKNOWN)
   - daily-login: status THIRD_PARTY_REPORTED
   - coin to US$ ratio
-  - minimum age
-  - redemption rule status THIRD_PARTY_REPORTED
-  - referral program (no row: not found, or terms not readable)
-  - state eligibility: 46 of 51 jurisdictions have no row (UNKNOWN for every check)
-  - REGISTRATION UNKNOWN in rows-present states: CT, ME, NY, OK, TN
+  - redemption rule status PARTIALLY_VERIFIED
+  - referral: referrer reward
+  - referral: referee reward
+  - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CA
   - affiliate program (affiliate_info empty for all platforms)
 
 Modo (modo)
@@ -670,28 +720,26 @@ WOW Vegas (wow-vegas)
   - affiliate program (affiliate_info empty for all platforms)
 
 Zula Casino (zula-casino)
-  - mail-in amount (no row)
   - daily-login: amount
   - daily-login: reset time (resetType UNKNOWN)
-  - min cash redemption
   - min gift card redemption
-  - coin to US$ ratio
-  - playthrough
   - expiration
-  - redemption rule status PARTIALLY_VERIFIED
-  - referral program (no row: not found, or terms not readable)
-  - state eligibility: 45 of 51 jurisdictions have no row (UNKNOWN for every check)
-  - REGISTRATION UNKNOWN in rows-present states: CA, CT, ME, NY, OK, TN
+  - referral: referrer reward
+  - referral: referee reward
+  - state eligibility: 35 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CT, DE, IL, IN, LA, ME, MT, NJ, NV, OK, TN
   - affiliate program (affiliate_info empty for all platforms)
 
 Official sources that could not be read (cause of most UNKNOWN items above):
-  - McLuck: mcluck.com and support.mcluck.com (HTTP 403). A headless-browser attempt was blocked by this
-    session's permission controls and not retried.
-  - Zula Casino: Terms & Conditions PDF (a headless-browser download was blocked by this session's
-    permission controls and not retried). Note: Zula promotion and support pages WERE read through a
-    headless browser after plain HTTP returned 403.
+  - McLuck: sweepstakes rules (no public page; third-party guides say they show only after login, and no
+    login was attempted). The Terms, site pages and Help Center WERE read on 2026-12-17 through a
+    headless browser with the user's approval.
+  - Zula Casino: none outstanding. Terms and Sweepstakes Rules PDFs were downloaded on 2026-12-17 through
+    a headless browser with the user's approval; its other pages were also read that way after plain
+    HTTP returned 403.
   - WOW Vegas: Terms and Conditions and SC Game Rules (cms4.wowvegas.com, HTTP 403); help centers (403).
-  - RealPrize: help.realprize.com (403).
+    Not retried by other means.
+  - RealPrize: help.realprize.com (403). Not retried by other means.
   - Modo: in-app Referral Program page (app-only).
   - State law not verified (no STATE_LAW rows): CA AB831, NJ A5447, MT SB555, IN HB1052, LA HB883, and
     regulator notices for DE, IL, NV (see section 0).

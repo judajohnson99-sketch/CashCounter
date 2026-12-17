@@ -1,23 +1,79 @@
 {
   "slug": "mcluck",
   "name": "McLuck",
-  "description": "Social casino with Gold Coins for play and Sweeps Coins for sweepstakes promotions.",
+  "description": "Social casino with Gold Coins for play and Sweepstakes Coins for sweepstakes promotions.",
   "officialUrl": "https://www.mcluck.com",
-  "rulesUrl": null,
-  "supportUrl": null,
+  "rulesUrl": "https://www.mcluck.com/terms-of-service",
+  "supportUrl": "https://support.mcluck.com/hc/en-us",
   "facts": {
-    "legalEntity": null,
-    "operationalNotice": "Named by the Tennessee Attorney General (29 Dec 2025) and the New York Attorney General (6 Jun 2025) among platforms that agreed to comply with cease-and-desist letters.",
+    "legalEntity": "B-Two Operations Limited (Isle of Man, reg. 021483V), company and sponsor",
+    "operationalNotice": "The current Terms of Service (v2.7, 4 Nov 2026) do not mention Sweepstakes Coins, and no public sweepstakes rules page was found; the site and help center still describe Sweepstakes Coin play and prize redemption. Named by the Tennessee Attorney General (29 Dec 2025) and the New York Attorney General (6 Jun 2025) among platforms that agreed to comply with cease-and-desist letters.",
     "verificationStatus": "VERIFIED",
     "sources": [
+      "tos",
+      "home",
       "tn-ag-2025-12-29",
       "ny-ag-2025-06-06"
     ],
     "lastVerifiedAt": "2026-12-16T12:00:00Z",
     "verifiedBy": "phase-2b-research",
-    "provenanceNotes": "Both AG releases list 'McLuck'. The operator's own terms could not be fetched (mcluck.com and support.mcluck.com return HTTP 403 to this environment), so the legal entity is not confirmed."
+    "provenanceNotes": "Terms of Service v2.7 opening paragraph. Site pages were read through a headless browser with the user's approval (plain HTTP returns 403)."
   },
   "sources": [
+    {
+      "key": "tos",
+      "url": "https://www.mcluck.com/terms-of-service",
+      "type": "OFFICIAL_RULES",
+      "title": "McLuck Terms of Service, version 2.7, dated 4 Nov 2026"
+    },
+    {
+      "key": "home",
+      "url": "https://www.mcluck.com/",
+      "type": "OFFICIAL_SITE",
+      "title": "McLuck homepage"
+    },
+    {
+      "key": "promo",
+      "url": "https://www.mcluck.com/promotions",
+      "type": "OFFICIAL_SITE",
+      "title": "McLuck promotions page"
+    },
+    {
+      "key": "addl",
+      "url": "https://www.mcluck.com/additional-restricted-states",
+      "type": "OFFICIAL_SITE",
+      "title": "McLuck additional restricted states (by game supplier)"
+    },
+    {
+      "key": "hc-age",
+      "url": "https://support.mcluck.com/hc/en-us/articles/7651288518429-What-is-the-minimum-age-to-play-at-McLuck",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "McLuck Help Center: What is the minimum age to play at McLuck?"
+    },
+    {
+      "key": "hc-loc",
+      "url": "https://support.mcluck.com/hc/en-us/articles/40726788496285-Is-McLuck-available-in-my-location",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "McLuck Help Center: Is McLuck available in my location? (Nov 2026)"
+    },
+    {
+      "key": "hc-verify",
+      "url": "https://support.mcluck.com/hc/en-us/articles/9182613650461-How-do-I-verify-my-McLuck-Account",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "McLuck Help Center: How do I verify my McLuck Account?"
+    },
+    {
+      "key": "hc-free",
+      "url": "https://support.mcluck.com/hc/en-us/articles/9498201194653-How-do-I-get-free-Gold-Coins",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "McLuck Help Center: How do I get free Gold Coins?"
+    },
+    {
+      "key": "hc-raf",
+      "url": "https://support.mcluck.com/hc/en-us/articles/38182218234781-How-does-the-Refer-a-Friend-program-work",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "McLuck Help Center: How does the Refer a Friend program work?"
+    },
     {
       "key": "spike",
       "url": "https://www.thespike.gg/reviews/mcluck/rules",
@@ -75,14 +131,32 @@
   ],
   "rewardRules": [
     {
-      "key": "daily-login",
+      "key": "daily-rewards",
       "rewardType": "DAILY_BONUS",
-      "currencyCode": "SC",
-      "currencyName": "Sweeps Coins",
+      "currencyCode": "GC",
+      "currencyName": "Gold Coins",
       "availabilityClass": "CONDITIONAL",
       "frequency": "DAILY",
       "resetType": "UNKNOWN",
-      "eligibilityNotes": "Third-party reports describe a daily login bonus of Gold Coins and Sweeps Coins. Amounts differ between reports; not confirmed by the operator.",
+      "eligibilityNotes": "Daily Rewards: log in every 24 hours to claim free rewards. Whether the 24 hours run from a fixed time or from the last claim is not stated; amounts not stated.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "hc-free",
+        "promo"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help Center 'How do I get free Gold Coins?' (Daily Rewards); promotions page (Daily Login Reward)."
+    },
+    {
+      "key": "daily-login",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweepstakes Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "DAILY",
+      "resetType": "UNKNOWN",
+      "eligibilityNotes": "Third-party reports say the daily login bonus includes Sweepstakes Coins. Amounts differ between reports; the official pages read do not state a Sweepstakes Coin amount.",
       "verificationStatus": "THIRD_PARTY_REPORTED",
       "sources": [
         "spike"
@@ -97,19 +171,1449 @@
       "minCashRedemption": "75",
       "minGiftCardRedemption": "10",
       "playthroughMultiplier": "1",
-      "playthroughNotes": "Third-party reports: Sweeps Coins must be played through once.",
-      "expirationRules": "One third-party report says Sweeps Coins are valid for 60 days. Not confirmed.",
-      "verificationRequirements": "Third-party reports: proof of ID and address required before redemption. Not confirmed.",
-      "additionalConditions": "Not confirmed by the operator. Minimum age is reported as 21 by one source and 18 by another, so it is left empty.",
-      "verificationStatus": "THIRD_PARTY_REPORTED",
+      "playthroughNotes": "Third-party reports: Sweepstakes Coins must be played through once. Not confirmed by the operator.",
+      "expirationRules": "Virtual Coins expire automatically when the account is Dormant: no game play with Virtual Coins for 60 consecutive days. Dormant accounts may be closed.",
+      "verificationRequirements": "Identity verification is required before any prize redemption: photo ID, proof of address and a selfie, uploaded under My Account; reviewed within 48 hours.",
+      "additionalConditions": "Redemption minimums (10 SC gift card, 75 SC cash) and 1x playthrough come only from third-party reports; the sweepstakes rules are not public. Sweepstakes Coins are not cash.",
+      "minimumAge": 21,
+      "verificationStatus": "PARTIALLY_VERIFIED",
       "sources": [
+        "tos",
+        "hc-age",
+        "hc-verify",
         "spike",
         "sportsgrid"
       ],
-      "provenanceNotes": "Both third-party pages give 10 SC (gift card) and 75 SC (cash) and 1x playthrough."
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official: Terms 3.1 (21+), 4.9 and 6.12 (60-day dormancy); Help Center age and verification articles. Third-party only: minimums and playthrough (The Spike and SportsGrid agree)."
     }
   ],
   "stateRules": [
+    {
+      "key": "excl-ct-registration",
+      "jurisdictionCode": "CT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ct-entertainment",
+      "jurisdictionCode": "CT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-de-registration",
+      "jurisdictionCode": "DE",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-de-entertainment",
+      "jurisdictionCode": "DE",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-de-sweepstakes",
+      "jurisdictionCode": "DE",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-de-promo-currency",
+      "jurisdictionCode": "DE",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-de-redemption",
+      "jurisdictionCode": "DE",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-id-registration",
+      "jurisdictionCode": "ID",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-id-entertainment",
+      "jurisdictionCode": "ID",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-id-sweepstakes",
+      "jurisdictionCode": "ID",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-id-promo-currency",
+      "jurisdictionCode": "ID",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-id-redemption",
+      "jurisdictionCode": "ID",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-in-registration",
+      "jurisdictionCode": "IN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-in-entertainment",
+      "jurisdictionCode": "IN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-in-sweepstakes",
+      "jurisdictionCode": "IN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-in-promo-currency",
+      "jurisdictionCode": "IN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-in-redemption",
+      "jurisdictionCode": "IN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ky-registration",
+      "jurisdictionCode": "KY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ky-entertainment",
+      "jurisdictionCode": "KY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ky-sweepstakes",
+      "jurisdictionCode": "KY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ky-promo-currency",
+      "jurisdictionCode": "KY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ky-redemption",
+      "jurisdictionCode": "KY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-la-registration",
+      "jurisdictionCode": "LA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-la-entertainment",
+      "jurisdictionCode": "LA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-la-sweepstakes",
+      "jurisdictionCode": "LA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-la-promo-currency",
+      "jurisdictionCode": "LA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-la-redemption",
+      "jurisdictionCode": "LA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-me-registration",
+      "jurisdictionCode": "ME",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-me-entertainment",
+      "jurisdictionCode": "ME",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-md-registration",
+      "jurisdictionCode": "MD",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-md-entertainment",
+      "jurisdictionCode": "MD",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-md-sweepstakes",
+      "jurisdictionCode": "MD",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-md-promo-currency",
+      "jurisdictionCode": "MD",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-md-redemption",
+      "jurisdictionCode": "MD",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-mi-registration",
+      "jurisdictionCode": "MI",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-mi-entertainment",
+      "jurisdictionCode": "MI",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-mi-sweepstakes",
+      "jurisdictionCode": "MI",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-mi-promo-currency",
+      "jurisdictionCode": "MI",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-mi-redemption",
+      "jurisdictionCode": "MI",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-mt-registration",
+      "jurisdictionCode": "MT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-mt-entertainment",
+      "jurisdictionCode": "MT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-mt-sweepstakes",
+      "jurisdictionCode": "MT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-mt-promo-currency",
+      "jurisdictionCode": "MT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-mt-redemption",
+      "jurisdictionCode": "MT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-nv-registration",
+      "jurisdictionCode": "NV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-nv-entertainment",
+      "jurisdictionCode": "NV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-nv-sweepstakes",
+      "jurisdictionCode": "NV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-nv-promo-currency",
+      "jurisdictionCode": "NV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-nv-redemption",
+      "jurisdictionCode": "NV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-nj-registration",
+      "jurisdictionCode": "NJ",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-nj-entertainment",
+      "jurisdictionCode": "NJ",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-nj-sweepstakes",
+      "jurisdictionCode": "NJ",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-nj-promo-currency",
+      "jurisdictionCode": "NJ",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-nj-redemption",
+      "jurisdictionCode": "NJ",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ny-registration",
+      "jurisdictionCode": "NY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ny-entertainment",
+      "jurisdictionCode": "NY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ok-registration",
+      "jurisdictionCode": "OK",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ok-entertainment",
+      "jurisdictionCode": "OK",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-tn-registration",
+      "jurisdictionCode": "TN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-tn-entertainment",
+      "jurisdictionCode": "TN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-wa-registration",
+      "jurisdictionCode": "WA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-wa-entertainment",
+      "jurisdictionCode": "WA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-wa-sweepstakes",
+      "jurisdictionCode": "WA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-wa-promo-currency",
+      "jurisdictionCode": "WA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-wa-redemption",
+      "jurisdictionCode": "WA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-wv-registration",
+      "jurisdictionCode": "WV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-wv-entertainment",
+      "jurisdictionCode": "WV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-wv-sweepstakes",
+      "jurisdictionCode": "WV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-wv-promo-currency",
+      "jurisdictionCode": "WV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "excl-wv-redemption",
+      "jurisdictionCode": "WV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: McLuck does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7, important notices and 3.4; Help Center location article (Nov 2026)."
+    },
+    {
+      "key": "sweeps-ca-sweepstakes",
+      "jurisdictionCode": "CA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes Coin play is not available in California.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "hc-loc",
+        "hc-age"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help Center location and age articles. Start date not stated."
+    },
+    {
+      "key": "sweeps-ca-promo-currency",
+      "jurisdictionCode": "CA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes Coin play is not available in California.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "hc-loc",
+        "hc-age"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help Center location and age articles. Start date not stated."
+    },
+    {
+      "key": "sweeps-ca-redemption",
+      "jurisdictionCode": "CA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes Coin play is not available in California.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "hc-loc",
+        "hc-age"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help Center location and age articles. Start date not stated."
+    },
+    {
+      "key": "gc-ca-entertainment",
+      "jurisdictionCode": "CA",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play is available: California is not a Prohibited Territory, and the Help Center restricts only Sweepstakes Coin play there.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tos",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v2.7; Help Center location article."
+    },
     {
       "key": "law-tn-sweepstakes",
       "jurisdictionCode": "TN",
@@ -354,5 +1858,21 @@
       "effectiveFrom": "2026-11-01T05:00:00Z"
     }
   ],
-  "referralPrograms": []
+  "referralPrograms": [
+    {
+      "key": "refer-a-friend",
+      "description": "Refer a Friend: rewards for inviting eligible friends.",
+      "referrerReward": null,
+      "refereeReward": null,
+      "requirements": "Friend registers with the referral link and completes the qualifying purchases set by the current promotion; both accounts must be eligible and verified. Amounts vary by promotion and are in separate Refer a Friend terms that were not found publicly.",
+      "termsUrl": "https://support.mcluck.com/hc/en-us/articles/38182218234781-How-does-the-Refer-a-Friend-program-work",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "hc-raf"
+      ],
+      "lastVerifiedAt": "2026-12-16T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help Center Refer a Friend article. Reward amounts not stated."
+    }
+  ]
 }
