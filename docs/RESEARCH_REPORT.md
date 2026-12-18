@@ -1,7 +1,8 @@
 SWEEPREWARDS PHASE 2B RESEARCH REPORT
 =====================================
 
-Research date: 2026-12-16 (all VERIFIED rows carry last_verified_at 2026-12-16).
+Research date: 2026-12-16 (Phase 2B rows carry last_verified_at 2026-12-16 or later; Phase 2C rows, sections
+12-13, carry 2026-12-18).
 Method: web search to locate pages, then each official page fetched in this session. Training
 knowledge was not used as a source. Facts are paraphrased; notes give page and section.
 
@@ -611,7 +612,7 @@ Gaps (UNKNOWN):
 ======================================================================
 11. LIST OF ALL UNKNOWN ITEMS
 ======================================================================
-Generated from db/seed/platforms/*.json on 2026-12-17. Each item displays as "Not confirmed" in the
+Generated from db/seed/platforms/*.json on 2026-12-18. Each item displays as "Not confirmed" in the
 app. A null field, a missing row, resetType UNKNOWN, or a status other than VERIFIED counts here.
 Jurisdictions = 50 states + DC.
 
@@ -623,7 +624,7 @@ Chumba Casino (chumba-casino)
   - referral program (no row: not found, or terms not readable)
   - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: CA, ID, IN, LA, ME, MS, NJ, NY, OK, TN, UT, WV
-  - affiliate program (affiliate_info empty for all platforms)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
 
 Cider Casino (cider-casino)
   - signup bonus (no row)
@@ -632,7 +633,27 @@ Cider Casino (cider-casino)
   - min gift card redemption
   - referral program (no row: not found, or terms not readable)
   - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
-  - affiliate program (affiliate_info empty for all platforms)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
+
+Fortune Wins (fortune-wins)
+  - daily-fc: reset time (resetType UNKNOWN)
+  - daily-fc: status ACCOUNT_DEPENDENT
+  - daily-gc: reset time (resetType UNKNOWN)
+  - min gift card redemption
+  - state eligibility: 35 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CT, DE, IL, IN, LA, ME, MT, NJ, NV, OK, TN
+  - affiliate program: found (footer links PriorityPlay, see docs/AFFILIATE_PROGRAMS.md); no sponsored link stored yet
+
+Golden Hearts Games (golden-hearts-games)
+  - daily-visit: amount
+  - daily-visit: reset time (resetType UNKNOWN)
+  - daily-visit: status ACCOUNT_DEPENDENT
+  - welcome: amount
+  - amoe: amount
+  - referral: referrer reward
+  - referral: referee reward
+  - state eligibility: 36 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
 
 High 5 Casino (high-5-casino)
   - signup bonus (no row)
@@ -642,7 +663,7 @@ High 5 Casino (high-5-casino)
   - referral: referee reward
   - state eligibility: 29 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: AZ, CA, DE, IA, ID, IN, KY, MD, ME, MT, NJ, NV, NY, PA, RI, TN, WV
-  - affiliate program (affiliate_info empty for all platforms)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
 
 LuckyLand Casino (luckyland-casino)
   - support URL
@@ -652,7 +673,7 @@ LuckyLand Casino (luckyland-casino)
   - referral program (no row: not found, or terms not readable)
   - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: CA, ID, IN, LA, ME, MS, NJ, NY, OK, TN, UT, WV
-  - affiliate program (affiliate_info empty for all platforms)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
 
 McLuck (mcluck)
   - signup bonus (no row)
@@ -668,7 +689,7 @@ McLuck (mcluck)
   - referral: referee reward
   - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: CA
-  - affiliate program (affiliate_info empty for all platforms)
+  - affiliate program: not determined (homepage blocked to plain requests); none in the Terms
 
 Modo (modo)
   - support URL
@@ -680,7 +701,7 @@ Modo (modo)
   - referral: referee reward
   - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: AZ, CA, CT, DE, ID, IN, LA, ME, MI, MT, NJ, NV, NY, OK, TN, UT, WV
-  - affiliate program (affiliate_info empty for all platforms)
+  - affiliate program: not determined (homepage not readable over plain HTTP); none in the Terms
 
 RealPrize (realprize)
   - daily-bonus: amount
@@ -692,7 +713,7 @@ RealPrize (realprize)
   - referral: referee reward
   - state eligibility: 36 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: CA, DE, IN, LA, ME, NJ, OK, TN
-  - affiliate program (affiliate_info empty for all platforms)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
 
 Spree (spree)
   - daily-login-sc: reset time (resetType UNKNOWN)
@@ -703,7 +724,7 @@ Spree (spree)
   - weekly-draw: amount
   - referral: referee reward
   - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
-  - affiliate program (affiliate_info empty for all platforms)
+  - affiliate program: none linked (an unused 'Affiliates' footer label exists in the site code)
 
 WOW Vegas (wow-vegas)
   - support URL
@@ -717,7 +738,7 @@ WOW Vegas (wow-vegas)
   - referral program (no row: not found, or terms not readable)
   - state eligibility: 43 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: CT, ME, NY, OK
-  - affiliate program (affiliate_info empty for all platforms)
+  - affiliate program: not determined (homepage not readable over plain HTTP); none in the Terms
 
 Zula Casino (zula-casino)
   - daily-login: amount
@@ -728,7 +749,7 @@ Zula Casino (zula-casino)
   - referral: referee reward
   - state eligibility: 35 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: CT, DE, IL, IN, LA, ME, MT, NJ, NV, OK, TN
-  - affiliate program (affiliate_info empty for all platforms)
+  - affiliate program: not determined (homepage blocked to plain requests); none in the Terms
 
 Official sources that could not be read (cause of most UNKNOWN items above):
   - McLuck: sweepstakes rules (no public page; third-party guides say they show only after login, and no
@@ -741,8 +762,124 @@ Official sources that could not be read (cause of most UNKNOWN items above):
     WERE read on 2026-12-17 through a headless browser with the user's approval.
   - RealPrize: help center read on 2026-12-17 (headless browser, approved); it has no relevant articles.
   - Modo: in-app Referral Program page (app-only).
+  - Fortune Wins: Participant Eligibility Requirements and Player Safety Policy (URLs not found over
+    plain HTTP).
+  - Golden Hearts Games: AMOE request page and Refer-a-Friend details (login required).
   - State law not verified (no STATE_LAW rows): CA AB831, NJ A5447, MT SB555, IN HB1052, LA HB883, and
     regulator notices for DE, IL, NV (see section 0).
 
 All STATE_LAW rows are RESTRICTED for SWEEPSTAKES, PROMO_CURRENCY and REDEMPTION only; REGISTRATION and
 ENTERTAINMENT remain UNKNOWN in those states unless an operator row says otherwise.
+
+======================================================================
+PHASE 2C ADDITIONS (2026-12-18)
+======================================================================
+Same method and status words as above. Pages were fetched with plain HTTP only; no headless browser,
+no login. Rows added in this phase carry last_verified_at 2026-12-18.
+
+----------------------------------------------------------------------
+12. FORTUNE WINS (formerly Fortune Coins)  (slug: fortune-wins)
+----------------------------------------------------------------------
+Domain check: fortunecoins.com redirects to fortunewins.com. The Terms change log (7 Apr 2026) records a
+brand-name and website-link update; the Terms and Sweepstakes Rules name Social Gaming LLC and Social
+Gaming LTD as operator. Treated as official.
+
+Fetch method: plain HTTP (server-rendered pages). No login, no browser automation.
+
+Official material fetched (2026-12-18):
+  - /terms-and-conditions: Terms and Conditions of Use v4.8, updated 31 Jul 2026
+  - /sweeps-rules: Sweepstakes Rules v4.8, updated 27 Oct 2026
+  - /promotions/promo/daily-bonus, /sign-up-bonus, /refer-a-friend-bonus (promotion pages)
+  - NOT found: Participant Eligibility Requirements and Player Safety Policy (linked by name, URL not
+    discoverable without a browser).
+
+Facts confirmed:
+  [VERIFIED] Operator: Social Gaming LLC (1201 North Market Street, Suite 111, Wilmington, DE 19801) and
+             Social Gaming LTD (Terms opening notice).
+  [VERIFIED] Excluded Territory, all checks RESTRICTED: WA, CA, NY, MI, ID (Terms header notice and
+             definitions; CA and NY added 8 Jun 2026).
+  [VERIFIED] Outside the Sweepstakes Permitted Territory (SWEEPSTAKES, PROMO_CURRENCY, REDEMPTION
+             RESTRICTED; Gold Coin play AVAILABLE): LA, OK, TN, NV, DE, CT, IL, ME, IN, NJ, MT (Sweeps
+             Rules 1.1.9).
+  [VERIFIED] Currency: Gold Coins (not redeemable) and FC; 100 FC redeem at US$1 (Rules 1.1.5-1.1.6, 4.4).
+  [VERIFIED] Daily login streak, Bronze tier: 150K/75K/150K/75K/150K/75K/300K GC and 50/25/50/25/50/25/100
+             FC on days 1-7; a missed day restarts the streak (Daily Bonus page).
+  [VERIFIED] Sign-up offer: up to 3,000,000 GC + 7,700 FC over the first week, no purchase (Sign Up page).
+  [VERIFIED] Mail-in: 500 FC per handwritten request with a one-time Mail Code; KYC first (Rules 3.2.4).
+  [VERIFIED] Redemption: minimum 5,000 FC per day (as worded), max 955,000 FC per day, play FC once
+             (more may be required for bonus FC), 18+ or age of majority; FC forfeited 60 days after the
+             last login (Rules 1.1.12, 4.13, 5.5, 5.15, 9.2).
+  [VERIFIED] Refer a Friend: 15% of the friend's first package value in bonus coins for both, up to 5
+             referrals (Refer a Friend page).
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Named (as Fortune Coins) in both the NY AG and
+             TN AG lists.
+
+Conflict between official sources:
+  - The Daily Bonus page says FC is paid every day of the streak; Sweepstakes Rules 3.2.2 say FC is given
+    as a daily bonus only when the account's FC balance is below a threshold set by the operator. The
+    daily FC row is stored as ACCOUNT_DEPENDENT with both points in the note.
+
+Gaps (UNKNOWN):
+  - Daily reset time (not stated); gift-card minimum.
+
+Affiliate program (found 2026-12-18): the official site footer links "Become an Affiliate" to
+https://priorityplay.com/ (PriorityPlay Affiliate Program, powered by Twelvio; it lists sweepstakes
+casinos among its brands). See docs/AFFILIATE_PROGRAMS.md.
+
+----------------------------------------------------------------------
+13. GOLDEN HEARTS GAMES  (slug: golden-hearts-games)
+----------------------------------------------------------------------
+Domain check: www.goldenheartsgames.com serves the Official Sweepstakes Rules and Terms, both naming
+Golden Hearts Games Inc. Treated as official.
+
+Fetch method: plain HTTP. No login, no browser automation.
+
+Official material fetched (2026-12-18):
+  - /policies/official-sweepstakes-rules: Official Sweepstakes Rules, last updated 31 Oct 2026
+  - /policies/terms-and-conditions: Terms and Conditions
+  - NOT readable: AMOE page and Refer-a-Friend page (login required)
+
+Facts confirmed:
+  [VERIFIED] Sponsor: Golden Hearts Games Inc., P.O. Box 747, Framingham, MA 01701.
+  [VERIFIED] All checks RESTRICTED: Michigan, Washington (no account or play).
+  [VERIFIED] Sweepstakes RESTRICTED, accounts and Gold Coin play AVAILABLE: CA, CT, ID, IN, IA, LA, ME,
+             MT, NV, NJ, NY, OK, TN.
+  [VERIFIED] Age: 18+ (19 in AL and NE; 21 in MS and Puerto Rico).
+  [ACCOUNT_DEPENDENT] Daily Visit Bonus: one per day via pop-up after sign-in; contents and amount vary
+             by player.
+  [VERIFIED] New Player Welcome Bonus of Gold Coins and Unplayed Sweeps Coins at account creation; amount
+             shown before sign-up, not in the rules.
+  [VERIFIED] Mail-in (AMOE): Postal Request Code, 3x5 card, one per day and five per month; amount only on
+             the AMOE page (login).
+  [VERIFIED] Redemption: Redeemable Sweeps Coins worth US$1 each; minimum 50 for a Prizeout gift card,
+             100 for ACH; Florida cap US$5,000 per monthly period; Unplayed Sweeps Coins expire after 14
+             days.
+  [PARTIALLY_VERIFIED] Refer-a-Friend exists; amounts and rules are behind login.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Named in both the NY AG and TN AG lists.
+
+Gaps (UNKNOWN): daily bonus amount and reset time; welcome bonus amount; mail-in amount; referral rewards;
+affiliate program (none linked from the homepage, Terms or Rules checked 2026-12-18).
+
+----------------------------------------------------------------------
+14. CHECKED BUT NOT ADDED (2026-12-18)
+----------------------------------------------------------------------
+  - Jackpota (www.jackpota.com): Terms of Service v2.7, updated 14 Dec 2026, operator Silver Social
+    Operations Limited (Isle of Man, 021651V). Section 2.1 says that, apart from separate no-purchase
+    contests or giveaways, there is no opportunity to win real money or any prize while playing; the
+    word "sweepstakes" does not appear, and the Sweepstakes Rules and Promotions pages show no rules.
+    Not a sweepstakes rewards platform under its current terms, so no seed file. Its footer "Partner
+    With Us" text gives a partners contact address at jackpota.com.
+  - Mega Bonanza (www.megabonanza.com): Terms of Service v3.0, updated 26 Nov 2026, operator LuminaryPlay
+    Operations Limited. Same clause as Jackpota (no opportunity to win money or prizes); no sweepstakes
+    rules. Not added. Its homepage links an affiliate signup at https://affiliates.megabonanza.com/signup/
+    (live on 2026-12-18).
+  - Funzpoints (funzpoints.com, Woopla Inc.): Official Sweepstakes Rules v4.0.16 (4 Dec 2026) document no
+    daily or sign-up reward in Premium Funzpoints (the prize currency). The free Standard Funzwheel every
+    3 hours pays only no-value Standard Funzpoints; mail-in gives 500 Premium Funzpoints and 10 Tickets.
+    Left out because it does not offer the daily or sign-up promotional rewards this app tracks.
+  - Sweeptastic (sweeptastic.com): a review and deals website, not an operator.
+  - Client-rendered sites (pages return no readable rules text over plain HTTP, so nothing could be
+    verified): NoLimitCoins, Fortune Wheelz, Funrize, Yay Casino, Crown Coins Casino, Global Poker,
+    Rolling Riches, Moozi. They need a headless browser to read.
+  - Blocked plain requests (HTTP 403), not researched: Pulsz, Stake.us, Hello Millions, Legendz,
+    Sportzino, Card Crush, Punt. Rendering these sites in a headless browser was not approved this session.

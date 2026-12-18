@@ -1,0 +1,1545 @@
+{
+  "slug": "golden-hearts-games",
+  "name": "Golden Hearts Games",
+  "description": "Social games site (solitaire and casino-style games) with Gold Coins for fun play and Sweeps Coins for promotional sweepstakes games.",
+  "officialUrl": "https://www.goldenheartsgames.com",
+  "rulesUrl": "https://www.goldenheartsgames.com/policies/official-sweepstakes-rules",
+  "supportUrl": "https://goldenheartsgames.zendesk.com/hc/en-us",
+  "facts": {
+    "legalEntity": "Golden Hearts Games Inc., P.O. Box 747, Framingham, MA 01701 (sponsor of the sweepstakes)",
+    "operationalNotice": null,
+    "verificationStatus": "VERIFIED",
+    "sources": [
+      "rules",
+      "terms"
+    ],
+    "lastVerifiedAt": "2026-12-18T12:00:00Z",
+    "verifiedBy": "phase-2b-research",
+    "provenanceNotes": "Official Sweepstakes Rules (last updated 31 Oct 2026), Sponsor section; Terms and Conditions opening paragraph."
+  },
+  "sources": [
+    {
+      "key": "rules",
+      "url": "https://www.goldenheartsgames.com/policies/official-sweepstakes-rules",
+      "type": "OFFICIAL_RULES",
+      "title": "Golden Hearts Games Official Sweepstakes Rules, last updated 31 Oct 2026"
+    },
+    {
+      "key": "terms",
+      "url": "https://www.goldenheartsgames.com/policies/terms-and-conditions",
+      "type": "OFFICIAL_RULES",
+      "title": "Golden Hearts Games Terms and Conditions"
+    },
+    {
+      "key": "tn-sb2136",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2136&GA=114",
+      "type": "REGULATOR",
+      "title": "Tennessee General Assembly: SB2136 (Public Chapter 1117), online sweepstakes games unlawful"
+    },
+    {
+      "key": "tn-ag-2025-12-29",
+      "url": "https://www.tn.gov/attorneygeneral/news/2025/12/29/pr25-61.html",
+      "type": "REGULATOR",
+      "title": "Tennessee Attorney General press release, 29 Dec 2025: cease-and-desist letters to online sweepstakes casinos"
+    },
+    {
+      "key": "ny-s5935",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S5935",
+      "type": "REGULATOR",
+      "title": "New York Senate: S5935A, signed 5 Dec 2025 (chapter 605), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ct-pa25-112",
+      "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00112-R00SB-01235-PA.PDF",
+      "type": "REGULATOR",
+      "title": "Connecticut Public Act 25-112 (SB 1235), section 14 amending CGS 42-301"
+    },
+    {
+      "key": "me-pl645",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0825&item=3&snum=132",
+      "type": "REGULATOR",
+      "title": "Maine Public Law 2026 chapter 645 (LD 2007): online sweepstakes games prohibited"
+    },
+    {
+      "key": "ok-sb1589",
+      "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1589%20ENR.PDF",
+      "type": "REGULATOR",
+      "title": "Oklahoma Enrolled SB 1589 (2026), amending 21 O.S. 941, enacted over veto"
+    },
+    {
+      "key": "ny-ag-2025-06-06",
+      "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-stops-illegal-online-sweepstakes-casinos",
+      "type": "REGULATOR",
+      "title": "New York Attorney General press release, 6 Jun 2025: 26 sweepstakes casinos end sale of sweepstakes coins in New York"
+    }
+  ],
+  "rewardRules": [
+    {
+      "key": "daily-visit",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "availabilityClass": "ACCOUNT_DEPENDENT",
+      "frequency": "DAILY",
+      "resetType": "UNKNOWN",
+      "eligibilityNotes": "Daily Visit Bonus: sign in and, if eligible, a pop-up invites you to claim it; at most one per day. It may include Gold Coins, Sweeps Coins, free spins or other items; the type and amount vary by player and can change. Free Sweeps Coins arrive as Unplayed Sweeps Coins, which expire if not used within 14 days.",
+      "verificationStatus": "ACCOUNT_DEPENDENT",
+      "sources": [
+        "rules"
+      ],
+      "provenanceNotes": "Official Sweepstakes Rules, Acquiring Sweeps Coins (Daily Visit Bonus) and Unplayed Sweeps Coins."
+    },
+    {
+      "key": "welcome",
+      "rewardType": "SIGNUP_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "ONE_TIME",
+      "eligibilityNotes": "New Player Welcome Bonus: free Gold Coins and Unplayed Sweeps Coins may be given at account creation; the amount is shown before sign-up and may be raised by a one-time promotion code. Not stated in the rules.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Acquiring Sweeps Coins (New Player Welcome Bonus)."
+    },
+    {
+      "key": "amoe",
+      "rewardType": "MAIL_IN_REQUEST",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "IRREGULAR",
+      "eligibilityNotes": "Generate a 14-digit Postal Request Code online (one per day, five per month), handwrite it with your details on a 3x5 index card and mail it to PO Box 9500, Manchester, NH 03108 from your state or an adjoining one. A Redemption Code is emailed within 10 business days for Gold Coins and Unplayed Sweeps Coins; the amount is published on the AMOE page (login required), not in the rules.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Alternative Method of Entry section."
+    }
+  ],
+  "redemptionRules": [
+    {
+      "key": "sc",
+      "currencyCode": "SC",
+      "minCashRedemption": "100",
+      "minGiftCardRedemption": "50",
+      "usdValuePerUnit": "1",
+      "playthroughMultiplier": "1",
+      "playthroughNotes": "Free coins arrive as Unplayed Sweeps Coins, which can only pay game entry fees; only prizes won are credited as Redeemable Sweeps Coins.",
+      "additionalConditions": "Gift cards via Prizeout from 50 Redeemable Sweeps Coins; ACH to a US bank from 100. Payouts may be sent back to the purchase card. A rejected ACH payout costs a $15 fee. Florida: at most US$5,000 per monthly Sweepstakes Period. Up to two accounts per household. Sweeps Coins are not cash.",
+      "expirationRules": "Unplayed Sweeps Coins expire if not used within 14 days of being awarded (sooner if stated when awarded).",
+      "verificationRequirements": "Identity verification is required before some methods of getting Sweeps Coins and before redemption; prizes of US$2,000 or more may need a signed affidavit and tax forms.",
+      "minimumAge": 18,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules: Eligibility (18; 19 in AL and NE; 21 in MS and PR), Sweeps Coins definitions, Minimum Redemption Requirements, Florida limitation, Tax section; Terms section 4."
+    }
+  ],
+  "stateRules": [
+    {
+      "key": "excl-mi-registration",
+      "jurisdictionCode": "MI",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Residents of, or people located in, this state may not create an account or play.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility; Terms and Conditions eligibility clause."
+    },
+    {
+      "key": "excl-mi-entertainment",
+      "jurisdictionCode": "MI",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Residents of, or people located in, this state may not create an account or play.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility; Terms and Conditions eligibility clause."
+    },
+    {
+      "key": "excl-mi-sweepstakes",
+      "jurisdictionCode": "MI",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Residents of, or people located in, this state may not create an account or play.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility; Terms and Conditions eligibility clause."
+    },
+    {
+      "key": "excl-mi-promo-currency",
+      "jurisdictionCode": "MI",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Residents of, or people located in, this state may not create an account or play.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility; Terms and Conditions eligibility clause."
+    },
+    {
+      "key": "excl-mi-redemption",
+      "jurisdictionCode": "MI",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Residents of, or people located in, this state may not create an account or play.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility; Terms and Conditions eligibility clause."
+    },
+    {
+      "key": "excl-wa-registration",
+      "jurisdictionCode": "WA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Residents of, or people located in, this state may not create an account or play.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility; Terms and Conditions eligibility clause."
+    },
+    {
+      "key": "excl-wa-entertainment",
+      "jurisdictionCode": "WA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Residents of, or people located in, this state may not create an account or play.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility; Terms and Conditions eligibility clause."
+    },
+    {
+      "key": "excl-wa-sweepstakes",
+      "jurisdictionCode": "WA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Residents of, or people located in, this state may not create an account or play.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility; Terms and Conditions eligibility clause."
+    },
+    {
+      "key": "excl-wa-promo-currency",
+      "jurisdictionCode": "WA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Residents of, or people located in, this state may not create an account or play.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility; Terms and Conditions eligibility clause."
+    },
+    {
+      "key": "excl-wa-redemption",
+      "jurisdictionCode": "WA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Residents of, or people located in, this state may not create an account or play.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility; Terms and Conditions eligibility clause."
+    },
+    {
+      "key": "sweeps-ca-sweepstakes",
+      "jurisdictionCode": "CA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ca-promo-currency",
+      "jurisdictionCode": "CA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ca-redemption",
+      "jurisdictionCode": "CA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-id-sweepstakes",
+      "jurisdictionCode": "ID",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-id-promo-currency",
+      "jurisdictionCode": "ID",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-id-redemption",
+      "jurisdictionCode": "ID",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-in-sweepstakes",
+      "jurisdictionCode": "IN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-in-promo-currency",
+      "jurisdictionCode": "IN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-in-redemption",
+      "jurisdictionCode": "IN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ia-sweepstakes",
+      "jurisdictionCode": "IA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ia-promo-currency",
+      "jurisdictionCode": "IA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ia-redemption",
+      "jurisdictionCode": "IA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-la-sweepstakes",
+      "jurisdictionCode": "LA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-la-promo-currency",
+      "jurisdictionCode": "LA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-la-redemption",
+      "jurisdictionCode": "LA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-mt-sweepstakes",
+      "jurisdictionCode": "MT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-mt-promo-currency",
+      "jurisdictionCode": "MT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-mt-redemption",
+      "jurisdictionCode": "MT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-nv-sweepstakes",
+      "jurisdictionCode": "NV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-nv-promo-currency",
+      "jurisdictionCode": "NV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-nv-redemption",
+      "jurisdictionCode": "NV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-nj-sweepstakes",
+      "jurisdictionCode": "NJ",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-nj-promo-currency",
+      "jurisdictionCode": "NJ",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-nj-redemption",
+      "jurisdictionCode": "NJ",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "sweeps-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes play is prohibited here; accounts and Gold Coin play are allowed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility."
+    },
+    {
+      "key": "std-ca-registration",
+      "jurisdictionCode": "CA",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-ca-entertainment",
+      "jurisdictionCode": "CA",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-ct-registration",
+      "jurisdictionCode": "CT",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-ct-entertainment",
+      "jurisdictionCode": "CT",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-id-registration",
+      "jurisdictionCode": "ID",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-id-entertainment",
+      "jurisdictionCode": "ID",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-in-registration",
+      "jurisdictionCode": "IN",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-in-entertainment",
+      "jurisdictionCode": "IN",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-ia-registration",
+      "jurisdictionCode": "IA",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-ia-entertainment",
+      "jurisdictionCode": "IA",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-la-registration",
+      "jurisdictionCode": "LA",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-la-entertainment",
+      "jurisdictionCode": "LA",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-me-registration",
+      "jurisdictionCode": "ME",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-me-entertainment",
+      "jurisdictionCode": "ME",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-mt-registration",
+      "jurisdictionCode": "MT",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-mt-entertainment",
+      "jurisdictionCode": "MT",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-nv-registration",
+      "jurisdictionCode": "NV",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-nv-entertainment",
+      "jurisdictionCode": "NV",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-nj-registration",
+      "jurisdictionCode": "NJ",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-nj-entertainment",
+      "jurisdictionCode": "NJ",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-ny-registration",
+      "jurisdictionCode": "NY",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-ny-entertainment",
+      "jurisdictionCode": "NY",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-ok-registration",
+      "jurisdictionCode": "OK",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-ok-entertainment",
+      "jurisdictionCode": "OK",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-tn-registration",
+      "jurisdictionCode": "TN",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "std-tn-entertainment",
+      "jurisdictionCode": "TN",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Accounts and Gold Coin play are allowed (sweepstakes are not).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Eligibility: 'are allowed to create accounts and play with Gold Coins'."
+    },
+    {
+      "key": "law-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    }
+  ],
+  "referralPrograms": [
+    {
+      "key": "refer-a-friend",
+      "description": "Refer-a-Friend: share a personal referral link found after signing in; earn free Sweeps Coins.",
+      "referrerReward": null,
+      "refereeReward": null,
+      "requirements": "Program rules and amounts are on the Refer-a-Friend page, which requires login.",
+      "termsUrl": null,
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Official Sweepstakes Rules, Acquiring Sweeps Coins (Referring Friends)."
+    }
+  ]
+}

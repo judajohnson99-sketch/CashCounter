@@ -1,0 +1,1516 @@
+{
+  "slug": "fortune-wins",
+  "name": "Fortune Wins",
+  "description": "Social casino (formerly Fortune Coins) with Gold Coins for standard play and FC, a promotional sweepstakes currency.",
+  "officialUrl": "https://fortunewins.com",
+  "rulesUrl": "https://fortunewins.com/sweeps-rules",
+  "supportUrl": "https://support.fortunewins.com/portal/en/home",
+  "facts": {
+    "legalEntity": "Social Gaming LLC (1201 North Market Street, Suite 111, Wilmington, DE) and Social Gaming LTD",
+    "operationalNotice": "Renamed from Fortune Coins: the Terms change log (7 Apr 2026) records a brand-name update, and fortunecoins.com redirects to fortunewins.com. Regulator notices name it as Fortune Coins.",
+    "verificationStatus": "VERIFIED",
+    "sources": [
+      "terms",
+      "sweeps"
+    ],
+    "lastVerifiedAt": "2026-12-18T12:00:00Z",
+    "verifiedBy": "phase-2b-research",
+    "provenanceNotes": "Terms and Conditions of Use v4.8 opening notice and change log; Sweepstakes Rules v4.8 introduction. Redirect observed on 18 Dec 2026."
+  },
+  "sources": [
+    {
+      "key": "terms",
+      "url": "https://fortunewins.com/terms-and-conditions",
+      "type": "OFFICIAL_RULES",
+      "title": "Fortune Wins Terms and Conditions of Use, version 4.8, updated 31 Jul 2026"
+    },
+    {
+      "key": "sweeps",
+      "url": "https://fortunewins.com/sweeps-rules",
+      "type": "OFFICIAL_RULES",
+      "title": "Fortune Wins Sweepstakes Rules, version 4.8, updated 27 Oct 2026"
+    },
+    {
+      "key": "daily",
+      "url": "https://fortunewins.com/promotions/promo/daily-bonus",
+      "type": "OFFICIAL_SITE",
+      "title": "Fortune Wins promotion page: Daily Login Bonus"
+    },
+    {
+      "key": "signup",
+      "url": "https://fortunewins.com/promotions/promo/sign-up-bonus",
+      "type": "OFFICIAL_SITE",
+      "title": "Fortune Wins promotion page: Sign Up Bonus"
+    },
+    {
+      "key": "raf",
+      "url": "https://fortunewins.com/promotions/promo/refer-a-friend-bonus",
+      "type": "OFFICIAL_SITE",
+      "title": "Fortune Wins promotion page: Refer a Friend Bonus"
+    },
+    {
+      "key": "tn-sb2136",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2136&GA=114",
+      "type": "REGULATOR",
+      "title": "Tennessee General Assembly: SB2136 (Public Chapter 1117), online sweepstakes games unlawful"
+    },
+    {
+      "key": "tn-ag-2025-12-29",
+      "url": "https://www.tn.gov/attorneygeneral/news/2025/12/29/pr25-61.html",
+      "type": "REGULATOR",
+      "title": "Tennessee Attorney General press release, 29 Dec 2025: cease-and-desist letters to online sweepstakes casinos"
+    },
+    {
+      "key": "ny-s5935",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S5935",
+      "type": "REGULATOR",
+      "title": "New York Senate: S5935A, signed 5 Dec 2025 (chapter 605), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ct-pa25-112",
+      "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00112-R00SB-01235-PA.PDF",
+      "type": "REGULATOR",
+      "title": "Connecticut Public Act 25-112 (SB 1235), section 14 amending CGS 42-301"
+    },
+    {
+      "key": "me-pl645",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0825&item=3&snum=132",
+      "type": "REGULATOR",
+      "title": "Maine Public Law 2026 chapter 645 (LD 2007): online sweepstakes games prohibited"
+    },
+    {
+      "key": "ok-sb1589",
+      "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1589%20ENR.PDF",
+      "type": "REGULATOR",
+      "title": "Oklahoma Enrolled SB 1589 (2026), amending 21 O.S. 941, enacted over veto"
+    },
+    {
+      "key": "ny-ag-2025-06-06",
+      "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-stops-illegal-online-sweepstakes-casinos",
+      "type": "REGULATOR",
+      "title": "New York Attorney General press release, 6 Jun 2025: 26 sweepstakes casinos end sale of sweepstakes coins in New York"
+    }
+  ],
+  "rewardRules": [
+    {
+      "key": "daily-fc",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "FC",
+      "currencyName": "FC (promotional sweepstakes coins)",
+      "amountMin": "25",
+      "amountMax": "100",
+      "availabilityClass": "ACCOUNT_DEPENDENT",
+      "frequency": "DAILY",
+      "resetType": "UNKNOWN",
+      "eligibilityNotes": "7-day login streak claimed in the Coin Store's Free Rewards; missing a day restarts at Day 1. Bronze tier pays 50/25/50/25/50/25/100 FC on days 1-7 (325 FC a week); higher VIP tiers and a new player's first week pay more. The Sweepstakes Rules say FC is given as a daily bonus only when the account's FC balance is below a threshold the operator sets. 100 FC redeem at US$1 under the rules. The reset time is not stated.",
+      "verificationStatus": "ACCOUNT_DEPENDENT",
+      "sources": [
+        "daily",
+        "sweeps"
+      ],
+      "provenanceNotes": "Daily Login Bonus page (streak table, Bronze tier); Sweepstakes Rules 3.2.2 (balance threshold) and 4.4."
+    },
+    {
+      "key": "daily-gc",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "GC",
+      "currencyName": "Gold Coins",
+      "amountMin": "75000",
+      "amountMax": "300000",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "DAILY",
+      "resetType": "UNKNOWN",
+      "eligibilityNotes": "Gold Coins in the same 7-day streak: Bronze tier 150K/75K/150K/75K/150K/75K/300K GC (975K a week). Gold Coins cannot be redeemed for prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "daily",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Daily Login Bonus page; Sweepstakes Rules 1.1.5."
+    },
+    {
+      "key": "signup",
+      "rewardType": "SIGNUP_BONUS",
+      "currencyCode": "FC",
+      "currencyName": "FC (promotional sweepstakes coins)",
+      "amountMax": "7700",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "ONE_TIME",
+      "eligibilityNotes": "No-purchase welcome offer over the first week: up to 3,000,000 GC + 7,700 FC in total, including Day 1 actions (phone verification 100K GC + 200 FC, email consent 100K GC + 200 FC, Wheel of Luck up to 200K GC + 5,200 FC, Day 1 login) plus daily logins, a 150-spin welcome quest and referrals. All figures are maximums.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "signup",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sign Up Bonus page (Day 1 and first-week tables); Sweepstakes Rules 3.2.5-3.2.7."
+    },
+    {
+      "key": "mail-in",
+      "rewardType": "MAIL_IN_REQUEST",
+      "currencyCode": "FC",
+      "currencyName": "FC (promotional sweepstakes coins)",
+      "amountMin": "500",
+      "amountMax": "500",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "IRREGULAR",
+      "eligibilityNotes": "500 FC per handwritten request using a one-time Mail Code generated in the account (new code after a waiting period), mailed in a No. 10 envelope from the state of the account address to a PO box in Thornhill, Ontario. KYC must be completed first. Sweepstakes Permitted Territories only.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules 3.2.4 to 3.2.4.11."
+    }
+  ],
+  "redemptionRules": [
+    {
+      "key": "fc",
+      "currencyCode": "FC",
+      "minCashRedemption": "5000",
+      "minGiftCardRedemption": null,
+      "usdValuePerUnit": "0.01",
+      "playthroughMultiplier": "1",
+      "playthroughNotes": "FC must be played once before redemption unless the operator requires otherwise; higher playthrough may be set on bonus FC (registration, Facebook connect, daily, phone verification, referral, marketing, mystery). Plays on the game WAR do not count.",
+      "additionalConditions": "Rule 5.5 reads 'You may redeem a minimum of 5000 FC per day' (stored as the cash minimum). Maximum 955,000 FC requested per day; maximum total win 15,000,000 FC in 48 hours; Florida single-play prizes capped at 490,000 FC. One redemption per 24 hours may be enforced. Paid in USD (CAD in Canada) or by Visa virtual card. FC are not cash.",
+      "expirationRules": "FC are valid for 60 days from the last login, then forfeited after an email notice. Accounts inactive for 18 months may be deactivated.",
+      "verificationRequirements": "Identity, credit, banking or other documents may be requested; extra checks above US$2,000; documents due within 30 days; review may take up to one month.",
+      "minimumAge": 18,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules 1.1.12 (18 or age of majority), 4.4 (100 FC = US$1), 4.13, 4.15, 5.5, 5.8, 5.11-5.15, 9.2; Terms 3 (account deactivation)."
+    }
+  ],
+  "stateRules": [
+    {
+      "key": "excl-wa-registration",
+      "jurisdictionCode": "WA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-wa-entertainment",
+      "jurisdictionCode": "WA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-wa-sweepstakes",
+      "jurisdictionCode": "WA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-wa-promo-currency",
+      "jurisdictionCode": "WA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-wa-redemption",
+      "jurisdictionCode": "WA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-ca-registration",
+      "jurisdictionCode": "CA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-ca-entertainment",
+      "jurisdictionCode": "CA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-ca-sweepstakes",
+      "jurisdictionCode": "CA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-ca-promo-currency",
+      "jurisdictionCode": "CA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-ca-redemption",
+      "jurisdictionCode": "CA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-ny-registration",
+      "jurisdictionCode": "NY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-ny-entertainment",
+      "jurisdictionCode": "NY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-mi-registration",
+      "jurisdictionCode": "MI",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-mi-entertainment",
+      "jurisdictionCode": "MI",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-mi-sweepstakes",
+      "jurisdictionCode": "MI",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-mi-promo-currency",
+      "jurisdictionCode": "MI",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-mi-redemption",
+      "jurisdictionCode": "MI",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-id-registration",
+      "jurisdictionCode": "ID",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-id-entertainment",
+      "jurisdictionCode": "ID",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-id-sweepstakes",
+      "jurisdictionCode": "ID",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-id-promo-currency",
+      "jurisdictionCode": "ID",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "excl-id-redemption",
+      "jurisdictionCode": "ID",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: accounts cannot be created from this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 header notice and definition of Excluded Territory; also outside the Sweepstakes Permitted Territory (Sweepstakes Rules 1.1.9)."
+    },
+    {
+      "key": "sweeps-la-sweepstakes",
+      "jurisdictionCode": "LA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-la-promo-currency",
+      "jurisdictionCode": "LA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-la-redemption",
+      "jurisdictionCode": "LA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-nv-sweepstakes",
+      "jurisdictionCode": "NV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-nv-promo-currency",
+      "jurisdictionCode": "NV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-nv-redemption",
+      "jurisdictionCode": "NV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-de-sweepstakes",
+      "jurisdictionCode": "DE",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-de-promo-currency",
+      "jurisdictionCode": "DE",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-de-redemption",
+      "jurisdictionCode": "DE",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-il-sweepstakes",
+      "jurisdictionCode": "IL",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-il-promo-currency",
+      "jurisdictionCode": "IL",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-il-redemption",
+      "jurisdictionCode": "IL",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-in-sweepstakes",
+      "jurisdictionCode": "IN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-in-promo-currency",
+      "jurisdictionCode": "IN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-in-redemption",
+      "jurisdictionCode": "IN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-nj-sweepstakes",
+      "jurisdictionCode": "NJ",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-nj-promo-currency",
+      "jurisdictionCode": "NJ",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-nj-redemption",
+      "jurisdictionCode": "NJ",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-mt-sweepstakes",
+      "jurisdictionCode": "MT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-mt-promo-currency",
+      "jurisdictionCode": "MT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "sweeps-mt-redemption",
+      "jurisdictionCode": "MT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Outside the Sweepstakes Permitted Territory: FC play and redemption are not offered here.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v4.8 clause 1.1.9."
+    },
+    {
+      "key": "std-la-entertainment",
+      "jurisdictionCode": "LA",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "std-ok-entertainment",
+      "jurisdictionCode": "OK",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "std-tn-entertainment",
+      "jurisdictionCode": "TN",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "std-nv-entertainment",
+      "jurisdictionCode": "NV",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "std-de-entertainment",
+      "jurisdictionCode": "DE",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "std-ct-entertainment",
+      "jurisdictionCode": "CT",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "std-il-entertainment",
+      "jurisdictionCode": "IL",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "std-me-entertainment",
+      "jurisdictionCode": "ME",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "std-in-entertainment",
+      "jurisdictionCode": "IN",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "std-nj-entertainment",
+      "jurisdictionCode": "NJ",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "std-mt-entertainment",
+      "jurisdictionCode": "MT",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "Gold Coin play: this state is not in the Terms' Excluded Territory.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms v4.8 definition of Excluded Territory."
+    },
+    {
+      "key": "law-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    }
+  ],
+  "referralPrograms": [
+    {
+      "key": "refer-a-friend",
+      "description": "Refer a Friend Bonus: share a personal link; bonus coins when the friend buys their first Coin Store package.",
+      "referrerReward": "Bonus coins equal to 15% of the friend's first Coin Store package value, for up to 5 successful referrals.",
+      "refereeReward": "A Welcome Bonus after first login, and the same 15% bonus when they buy their first package.",
+      "requirements": "Friend must create an account and complete verification; the shared bonus needs a purchase. Invites per 24 hours are limited.",
+      "termsUrl": "https://fortunewins.com/promotions/promo/refer-a-friend-bonus",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "raf",
+        "sweeps"
+      ],
+      "lastVerifiedAt": "2026-12-18T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Refer a Friend Bonus page; Sweepstakes Rules 3.2.8."
+    }
+  ]
+}
