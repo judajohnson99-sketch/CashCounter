@@ -1,6 +1,6 @@
 # Affiliate programs: what was found, and how to add a link
 
-Checked 2026-12-18 and 2026-12-19. Only official operator pages count here: the operator's own homepage footer, Terms,
+Checked 2026-12-18 and 2026-12-19 (pages read with a headless browser where plain requests were blocked). Only official operator pages count here: the operator's own homepage footer, Terms,
 Sweepstakes Rules, or a page those link to. Review sites and affiliate directories were not used as a
 source. No affiliate URL was invented and none is stored in the seed data. Sponsored links are set by
 you, one platform at a time, with `npm run affiliate:set` (below).
@@ -12,20 +12,26 @@ you, one platform at a time, with `npm run affiliate:set` (below).
 | Fortune Wins (`fortune-wins`) | **Yes**: PriorityPlay Affiliate Program, https://priorityplay.com/ | The fortunewins.com footer link "Become an Affiliate" points there. PriorityPlay ("powered by Twelvio") says it covers sweepstakes casinos and pays RevShare, CPA, or a hybrid. |
 | Jumbo88 (`jumbo88`) | **Yes**: Jumbo88 Affiliate Program, apply at https://affiliate.trovamedia.com/signup?brand=jumbo88 | The jumbo88.com footer link "Affiliates" opens /affiliates ("Partner with Jumbo88"), whose Apply button links there; contact contact@trovamedia.com. It offers lifetime revenue share, a self-serve portal and monthly payment. |
 | Spree (`spree`) | Not linked | The site code has an "Affiliates" footer label, but the live footer menu has no link for it. Ask Spree support. |
-| Chumba Casino, LuckyLand Casino, High 5 Casino, RealPrize, Cider Casino, Golden Hearts Games, Sidepot, Baba Casino, Moonspin | None found | Site pages (homepage or promotions footer), Terms and Sweepstakes Rules were checked; none mentions an affiliate program. |
-| McLuck, Zula Casino | Not determined | The homepage blocks plain requests (Cloudflare). The Terms don't mention an affiliate program. |
-| Modo, WOW Vegas | Not determined | The homepage gives no readable content over plain HTTP. The Terms don't mention an affiliate program. |
+| Chumba Casino, LuckyLand Casino, High 5 Casino, RealPrize, Cider Casino, Golden Hearts Games, Sidepot, Baba Casino, Moonspin, WOW Vegas, Hello Millions, SpinBlitz, PlayFame, ACE.com, Yay Casino, Rolling Riches | None found | Site pages (homepage or promotions footer), Terms and the rules or help-center pages that are public were checked; none mentions an affiliate program. |
+| McLuck (`mcluck`), SpinQuest (`spinquest`) | Contact only | The footer lists a partners address: partners@mcluck.com and partners@spinquest.com. No program page was found; email them to ask. |
+| Zula Casino (`zula-casino`), Sportzino (`sportzino`) | Probably, not confirmed | The footer has a "Become an Affiliate" item, but its destination could not be captured (on Sportzino, a Cloudflare challenge appeared). Ask support for the program URL. |
+| Modo (`modo`) | Not determined | The homepage shows a location check to the browser. The Terms don't mention an affiliate program. |
 
 "None found" means none was found on those pages. It does not mean the operator has no program.
 
 ## Operators not in the app
 
-These were checked but not added. Under their current Terms, play has no prize, so they don't fit
-the app. They're listed because their sites publish a partner contact.
+These were checked but not added. They're listed because their sites publish a partner contact.
+Mega Bonanza and Jackpota: under their current Terms, play has no prize, so they don't fit the app.
 
 - Mega Bonanza: affiliate signup at https://affiliates.megabonanza.com/signup/, linked from the homepage
   and live on 2026-12-18.
 - Jackpota: the footer "Partner With Us" text gives a partners contact address at jackpota.com.
+- Chanced (Gold Coin Group LLC): affiliate site https://chancedaffiliates.com/ (run through Income
+  Access, "up to 30%" revenue share and hybrid deals); apply at
+  https://affiliates.chanced.com/registration.asp; contact affiliates@chanced.com. Chanced is a
+  prize sweepstakes, but it isn't in the app because its Sweeps Rules and promotion pages were blocked
+  (HTTP 403), so its daily and sign-up rewards could not be confirmed.
 
 ## Before you join
 

@@ -1,0 +1,2056 @@
+{
+  "slug": "rolling-riches",
+  "name": "Rolling Riches",
+  "description": "Social casino-style games site with Gold Coins for fun play and Sweepstakes Coins for promotional sweepstakes play.",
+  "officialUrl": "https://www.rollingriches.com",
+  "rulesUrl": null,
+  "supportUrl": "https://rollingricheshelp.zendesk.com/hc/en-us",
+  "facts": {
+    "legalEntity": "Mixxxed Bag LLC, 197 E. California Avenue, #300, Las Vegas, Nevada 89104",
+    "operationalNotice": "The Sweepstakes Rules are on the platform but not on a public page, so daily, welcome and mail-in amounts are not confirmed.",
+    "verificationStatus": "VERIFIED",
+    "sources": [
+      "terms"
+    ],
+    "lastVerifiedAt": "2026-12-19T12:00:00Z",
+    "verifiedBy": "phase-2b-research",
+    "provenanceNotes": "Terms and Conditions Version 1:23 (updated December 11, 2026), section on ownership. The Terms are a PDF linked from the site footer; the help center was read through its public API."
+  },
+  "sources": [
+    {
+      "key": "terms",
+      "url": "https://s3.us-west-1.amazonaws.com/aws.rollingriches.com/rollingriches/PDFs/Rolling_Riches_Terms_and_Conditions_FINAL_1-23.pdf",
+      "type": "OFFICIAL_RULES",
+      "title": "Rolling Riches Terms and Conditions (PDF, Version 1:23, updated December 11, 2026)"
+    },
+    {
+      "key": "hc-get-sc",
+      "url": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/20901488999821-How-can-I-get-Sweepstake-Coins",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Rolling Riches Help: How can I get Sweepstake Coins?"
+    },
+    {
+      "key": "hc-free",
+      "url": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/20896283582221-Is-playing-for-free",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Rolling Riches Help: Is playing for free? (updated 22 Jul 2026)"
+    },
+    {
+      "key": "hc-min",
+      "url": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/20922084007949-What-is-the-minimum-amount-of-Sweepstake-Coins-I-can-redeem-for-a-prize",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Rolling Riches Help: minimum Sweepstake Coins to redeem"
+    },
+    {
+      "key": "hc-options",
+      "url": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/35847661821837-What-redemption-options-does-Rolling-Riches-have",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Rolling Riches Help: What redemption options does Rolling Riches have?"
+    },
+    {
+      "key": "hc-verify",
+      "url": "https://rollingricheshelp.zendesk.com/hc/en-us/articles/20899161063053-What-kind-of-documentation-do-I-need-to-verify-my-account",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Rolling Riches Help: verification documents"
+    },
+    {
+      "key": "tn-sb2136",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2136&GA=114",
+      "type": "REGULATOR",
+      "title": "Tennessee General Assembly: SB2136 (Public Chapter 1117), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ny-s5935",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S5935",
+      "type": "REGULATOR",
+      "title": "New York Senate: S5935A, signed 5 Dec 2025 (chapter 605), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ct-pa25-112",
+      "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00112-R00SB-01235-PA.PDF",
+      "type": "REGULATOR",
+      "title": "Connecticut Public Act 25-112 (SB 1235), section 14 amending CGS 42-301"
+    },
+    {
+      "key": "me-pl645",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0825&item=3&snum=132",
+      "type": "REGULATOR",
+      "title": "Maine Public Law 2026 chapter 645 (LD 2007): online sweepstakes games prohibited"
+    },
+    {
+      "key": "ok-sb1589",
+      "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1589%20ENR.PDF",
+      "type": "REGULATOR",
+      "title": "Oklahoma Enrolled SB 1589 (2026), amending 21 O.S. 941, enacted over veto"
+    }
+  ],
+  "rewardRules": [
+    {
+      "key": "daily-login",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweepstakes Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "DAILY",
+      "resetType": "UNKNOWN",
+      "eligibilityNotes": "Daily Bonus: log in daily to claim a free bonus. The help center lists daily login bonuses as a source of Sweepstakes Coins; the Terms say Gold Coins may be awarded as a daily login bonus. Amounts and reset time are not public.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "hc-get-sc",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help center 'How can I get Sweepstake Coins?'; Terms definition of Gold Coins."
+    },
+    {
+      "key": "welcome",
+      "rewardType": "SIGNUP_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweepstakes Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "ONE_TIME",
+      "eligibilityNotes": "New players receive a welcome bonus of Gold Coins and Sweepstakes Coins when they join; no purchase required. Amounts are not public.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "hc-free",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help center 'Is playing for free?' (updated 22 Jul 2026); Terms definition of Sweepstakes Coins (may be given at registration)."
+    },
+    {
+      "key": "mail-in",
+      "rewardType": "MAIL_IN_REQUEST",
+      "currencyCode": "SC",
+      "currencyName": "Sweepstakes Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "IRREGULAR",
+      "eligibilityNotes": "Postal request: a free alternative method of entry under the Sweepstakes Rules. The address and amount are in the Sweepstakes Rules, which are not public.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "hc-get-sc",
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help center 'How can I get Sweepstake Coins?' (postal request); Terms (free alternative method of entry)."
+    }
+  ],
+  "redemptionRules": [
+    {
+      "key": "sc",
+      "currencyCode": "SC",
+      "minCashRedemption": "100",
+      "minGiftCardRedemption": null,
+      "usdValuePerUnit": "1",
+      "playthroughMultiplier": "1",
+      "playthroughNotes": "Sweepstakes Coins must be played once before they are eligible to be redeemed (Terms 6(15)).",
+      "additionalConditions": "Minimum balance of 100 Sweepstakes Coins ($100) eligible for redemption; the current method is debit card, processed Monday to Friday. Daily maximum prize redemption value is $1,000. Sweepstakes Coins are not cash.",
+      "expirationRules": "An account not logged into or out of for more than 12 consecutive months is Inactive and may be closed; balances then expire and reset to zero.",
+      "verificationRequirements": "Full verification before redeeming: government photo ID, a selfie, and proof of address if requested.",
+      "minimumAge": 18,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-min",
+        "hc-options",
+        "hc-verify"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms (age 18, or 19 in Alabama, Nebraska and Ohio; play once; $1,000 daily maximum; Inactive Accounts); help center redemption and verification articles."
+    }
+  ],
+  "stateRules": [
+    {
+      "key": "excl-ca-registration",
+      "jurisdictionCode": "CA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ca-entertainment",
+      "jurisdictionCode": "CA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ca-sweepstakes",
+      "jurisdictionCode": "CA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ca-promo-currency",
+      "jurisdictionCode": "CA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ca-redemption",
+      "jurisdictionCode": "CA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ct-registration",
+      "jurisdictionCode": "CT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ct-entertainment",
+      "jurisdictionCode": "CT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-de-registration",
+      "jurisdictionCode": "DE",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-de-entertainment",
+      "jurisdictionCode": "DE",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-de-sweepstakes",
+      "jurisdictionCode": "DE",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-de-promo-currency",
+      "jurisdictionCode": "DE",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-de-redemption",
+      "jurisdictionCode": "DE",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-hi-registration",
+      "jurisdictionCode": "HI",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-hi-entertainment",
+      "jurisdictionCode": "HI",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-hi-sweepstakes",
+      "jurisdictionCode": "HI",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-hi-promo-currency",
+      "jurisdictionCode": "HI",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-hi-redemption",
+      "jurisdictionCode": "HI",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-id-registration",
+      "jurisdictionCode": "ID",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-id-entertainment",
+      "jurisdictionCode": "ID",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-id-sweepstakes",
+      "jurisdictionCode": "ID",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-id-promo-currency",
+      "jurisdictionCode": "ID",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-id-redemption",
+      "jurisdictionCode": "ID",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-il-registration",
+      "jurisdictionCode": "IL",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-il-entertainment",
+      "jurisdictionCode": "IL",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-il-sweepstakes",
+      "jurisdictionCode": "IL",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-il-promo-currency",
+      "jurisdictionCode": "IL",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-il-redemption",
+      "jurisdictionCode": "IL",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-in-registration",
+      "jurisdictionCode": "IN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-in-entertainment",
+      "jurisdictionCode": "IN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-in-sweepstakes",
+      "jurisdictionCode": "IN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-in-promo-currency",
+      "jurisdictionCode": "IN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-in-redemption",
+      "jurisdictionCode": "IN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ia-registration",
+      "jurisdictionCode": "IA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ia-entertainment",
+      "jurisdictionCode": "IA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ia-sweepstakes",
+      "jurisdictionCode": "IA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ia-promo-currency",
+      "jurisdictionCode": "IA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ia-redemption",
+      "jurisdictionCode": "IA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ky-registration",
+      "jurisdictionCode": "KY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ky-entertainment",
+      "jurisdictionCode": "KY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ky-sweepstakes",
+      "jurisdictionCode": "KY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ky-promo-currency",
+      "jurisdictionCode": "KY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ky-redemption",
+      "jurisdictionCode": "KY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-la-registration",
+      "jurisdictionCode": "LA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-la-entertainment",
+      "jurisdictionCode": "LA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-la-sweepstakes",
+      "jurisdictionCode": "LA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-la-promo-currency",
+      "jurisdictionCode": "LA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-la-redemption",
+      "jurisdictionCode": "LA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-me-registration",
+      "jurisdictionCode": "ME",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-me-entertainment",
+      "jurisdictionCode": "ME",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-md-registration",
+      "jurisdictionCode": "MD",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-md-entertainment",
+      "jurisdictionCode": "MD",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-md-sweepstakes",
+      "jurisdictionCode": "MD",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-md-promo-currency",
+      "jurisdictionCode": "MD",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-md-redemption",
+      "jurisdictionCode": "MD",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-mi-registration",
+      "jurisdictionCode": "MI",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-mi-entertainment",
+      "jurisdictionCode": "MI",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-mi-sweepstakes",
+      "jurisdictionCode": "MI",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-mi-promo-currency",
+      "jurisdictionCode": "MI",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-mi-redemption",
+      "jurisdictionCode": "MI",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-mt-registration",
+      "jurisdictionCode": "MT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-mt-entertainment",
+      "jurisdictionCode": "MT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-mt-sweepstakes",
+      "jurisdictionCode": "MT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-mt-promo-currency",
+      "jurisdictionCode": "MT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-mt-redemption",
+      "jurisdictionCode": "MT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-nv-registration",
+      "jurisdictionCode": "NV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-nv-entertainment",
+      "jurisdictionCode": "NV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-nv-sweepstakes",
+      "jurisdictionCode": "NV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-nv-promo-currency",
+      "jurisdictionCode": "NV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-nv-redemption",
+      "jurisdictionCode": "NV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-nj-registration",
+      "jurisdictionCode": "NJ",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-nj-entertainment",
+      "jurisdictionCode": "NJ",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-nj-sweepstakes",
+      "jurisdictionCode": "NJ",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-nj-promo-currency",
+      "jurisdictionCode": "NJ",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-nj-redemption",
+      "jurisdictionCode": "NJ",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ny-registration",
+      "jurisdictionCode": "NY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ny-entertainment",
+      "jurisdictionCode": "NY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ok-registration",
+      "jurisdictionCode": "OK",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ok-entertainment",
+      "jurisdictionCode": "OK",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-tn-registration",
+      "jurisdictionCode": "TN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-tn-entertainment",
+      "jurisdictionCode": "TN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ut-registration",
+      "jurisdictionCode": "UT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ut-entertainment",
+      "jurisdictionCode": "UT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ut-sweepstakes",
+      "jurisdictionCode": "UT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ut-promo-currency",
+      "jurisdictionCode": "UT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-ut-redemption",
+      "jurisdictionCode": "UT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-wa-registration",
+      "jurisdictionCode": "WA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-wa-entertainment",
+      "jurisdictionCode": "WA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-wa-sweepstakes",
+      "jurisdictionCode": "WA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-wa-promo-currency",
+      "jurisdictionCode": "WA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-wa-redemption",
+      "jurisdictionCode": "WA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-wv-registration",
+      "jurisdictionCode": "WV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-wv-entertainment",
+      "jurisdictionCode": "WV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-wv-sweepstakes",
+      "jurisdictionCode": "WV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-wv-promo-currency",
+      "jurisdictionCode": "WV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "excl-wv-redemption",
+      "jurisdictionCode": "WV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Restricted Territory: players from this state are restricted from participation on the platform.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms and Conditions opening notice and definition of Restricted Territories."
+    },
+    {
+      "key": "law-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    }
+  ],
+  "referralPrograms": []
+}

@@ -1,0 +1,1867 @@
+{
+  "slug": "playfame",
+  "name": "PlayFame",
+  "description": "Social casino-style games site with Gold Coins for fun play and Sweepstakes Coins for promotional sweepstakes play.",
+  "officialUrl": "https://www.playfame.com",
+  "rulesUrl": null,
+  "supportUrl": "https://support.playfame.com/hc/en-us",
+  "facts": {
+    "legalEntity": "Playfame Operations Limited (Isle of Man, 021484V), Third Floor, 34 Hope Street, Douglas, IM1 1AP, Isle of Man",
+    "operationalNotice": "The sweepstakes rules are not public (visiting the rules URL returns 'Page Not Found' when signed out), so Sweepstakes Coin amounts and redemption minimums are not confirmed.",
+    "verificationStatus": "VERIFIED",
+    "sources": [
+      "terms"
+    ],
+    "lastVerifiedAt": "2026-12-19T12:00:00Z",
+    "verifiedBy": "phase-2b-research",
+    "provenanceNotes": "Terms of Service (updated 4 Nov 2026) opening paragraph; site footer. Pages read with a headless browser with the user's approval; help center read through its public API."
+  },
+  "sources": [
+    {
+      "key": "terms",
+      "url": "https://www.playfame.com/terms-of-service",
+      "type": "OFFICIAL_RULES",
+      "title": "PlayFame Terms of Service, updated 4 Nov 2026"
+    },
+    {
+      "key": "hc-loc",
+      "url": "https://support.playfame.com/hc/en-us/articles/15640723009309-Is-PlayFame-available-in-my-location",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "PlayFame Help Center: Is PlayFame available in my location?"
+    },
+    {
+      "key": "hc-free",
+      "url": "https://support.playfame.com/hc/en-us/articles/20597732079517-How-do-I-get-free-Gold-Coins",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "PlayFame Help Center: How do I get free Gold Coins?"
+    },
+    {
+      "key": "hc-age",
+      "url": "https://support.playfame.com/hc/en-us/articles/15640826308125-What-is-the-minimum-age-to-play-at-PlayFame",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "PlayFame Help Center: minimum age"
+    },
+    {
+      "key": "hc-verify",
+      "url": "https://support.playfame.com/hc/en-us/articles/15639994644637-How-do-I-verify-my-PlayFame-Account",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "PlayFame Help Center: How do I verify my account?"
+    },
+    {
+      "key": "hc-welcome",
+      "url": "https://support.playfame.com/hc/en-us/articles/39474363068317-How-do-I-claim-my-PlayFame-welcome-reward",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "PlayFame Help Center: How do I claim my welcome reward?"
+    },
+    {
+      "key": "hc-raf",
+      "url": "https://support.playfame.com/hc/en-us/articles/20597850210589-How-does-the-Refer-a-Friend-program-work",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "PlayFame Help Center: How does the Refer a Friend program work?"
+    },
+    {
+      "key": "tn-sb2136",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2136&GA=114",
+      "type": "REGULATOR",
+      "title": "Tennessee General Assembly: SB2136 (Public Chapter 1117), online sweepstakes games unlawful"
+    },
+    {
+      "key": "tn-ag-2025-12-29",
+      "url": "https://www.tn.gov/attorneygeneral/news/2025/12/29/pr25-61.html",
+      "type": "REGULATOR",
+      "title": "Tennessee Attorney General press release, 29 Dec 2025: cease-and-desist letters to online sweepstakes casinos"
+    },
+    {
+      "key": "ny-s5935",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S5935",
+      "type": "REGULATOR",
+      "title": "New York Senate: S5935A, signed 5 Dec 2025 (chapter 605), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ct-pa25-112",
+      "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00112-R00SB-01235-PA.PDF",
+      "type": "REGULATOR",
+      "title": "Connecticut Public Act 25-112 (SB 1235), section 14 amending CGS 42-301"
+    },
+    {
+      "key": "me-pl645",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0825&item=3&snum=132",
+      "type": "REGULATOR",
+      "title": "Maine Public Law 2026 chapter 645 (LD 2007): online sweepstakes games prohibited"
+    },
+    {
+      "key": "ok-sb1589",
+      "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1589%20ENR.PDF",
+      "type": "REGULATOR",
+      "title": "Oklahoma Enrolled SB 1589 (2026), amending 21 O.S. 941, enacted over veto"
+    },
+    {
+      "key": "ny-ag-2025-06-06",
+      "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-stops-illegal-online-sweepstakes-casinos",
+      "type": "REGULATOR",
+      "title": "New York Attorney General press release, 6 Jun 2025: 26 sweepstakes casinos end sale of sweepstakes coins in New York"
+    }
+  ],
+  "rewardRules": [
+    {
+      "key": "daily-rewards",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "GC",
+      "currencyName": "Gold Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "INTERVAL",
+      "resetType": "ROLLING_FROM_CLAIM",
+      "resetIntervalMinutes": 1440,
+      "eligibilityNotes": "Daily Rewards: sign in every 24 hours to claim free rewards. The help center lists this under free Gold Coins; whether Sweepstakes Coins are included, and the amounts, are not stated on public pages.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "hc-free"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help Center 'How do I get free Gold Coins?' (Daily Rewards)."
+    },
+    {
+      "key": "welcome",
+      "rewardType": "SIGNUP_BONUS",
+      "currencyCode": "GC",
+      "currencyName": "Gold Coins",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "ONE_TIME",
+      "eligibilityNotes": "A welcome reward is claimed after the account is confirmed; its current amount is on a promotion page and is not confirmed here.",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "hc-welcome"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help Center welcome-reward article: claim after account confirmation; amount is on a separate information page."
+    }
+  ],
+  "redemptionRules": [
+    {
+      "key": "sc",
+      "currencyCode": "SC",
+      "minCashRedemption": null,
+      "minGiftCardRedemption": null,
+      "usdValuePerUnit": null,
+      "playthroughMultiplier": null,
+      "playthroughNotes": null,
+      "additionalConditions": "Prize redemptions exist (the help center calls the site a promotional sweepstakes platform), but minimums, coin value and playthrough are in sweepstakes rules that are not public. Sweepstakes Coins are not cash.",
+      "expirationRules": "An account inactive for 60 days or longer is Dormant and may be closed (Terms 4.9 and 6.12).",
+      "verificationRequirements": "Before a prize redemption: photo ID, proof of address and a selfie, uploaded under My Account.",
+      "minimumAge": 21,
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "terms",
+        "hc-age",
+        "hc-verify"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service 3.1, 4.9 and 6.12; help center age and verification articles."
+    }
+  ],
+  "stateRules": [
+    {
+      "key": "excl-ct-registration",
+      "jurisdictionCode": "CT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ct-entertainment",
+      "jurisdictionCode": "CT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-de-registration",
+      "jurisdictionCode": "DE",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-de-entertainment",
+      "jurisdictionCode": "DE",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-de-sweepstakes",
+      "jurisdictionCode": "DE",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-de-promo-currency",
+      "jurisdictionCode": "DE",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-de-redemption",
+      "jurisdictionCode": "DE",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-id-registration",
+      "jurisdictionCode": "ID",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-id-entertainment",
+      "jurisdictionCode": "ID",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-id-sweepstakes",
+      "jurisdictionCode": "ID",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-id-promo-currency",
+      "jurisdictionCode": "ID",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-id-redemption",
+      "jurisdictionCode": "ID",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-in-registration",
+      "jurisdictionCode": "IN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-in-entertainment",
+      "jurisdictionCode": "IN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-in-sweepstakes",
+      "jurisdictionCode": "IN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-in-promo-currency",
+      "jurisdictionCode": "IN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-in-redemption",
+      "jurisdictionCode": "IN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ky-registration",
+      "jurisdictionCode": "KY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ky-entertainment",
+      "jurisdictionCode": "KY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ky-sweepstakes",
+      "jurisdictionCode": "KY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ky-promo-currency",
+      "jurisdictionCode": "KY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ky-redemption",
+      "jurisdictionCode": "KY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-la-registration",
+      "jurisdictionCode": "LA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-la-entertainment",
+      "jurisdictionCode": "LA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-la-sweepstakes",
+      "jurisdictionCode": "LA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-la-promo-currency",
+      "jurisdictionCode": "LA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-la-redemption",
+      "jurisdictionCode": "LA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-me-registration",
+      "jurisdictionCode": "ME",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-me-entertainment",
+      "jurisdictionCode": "ME",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-md-registration",
+      "jurisdictionCode": "MD",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-md-entertainment",
+      "jurisdictionCode": "MD",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-md-sweepstakes",
+      "jurisdictionCode": "MD",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-md-promo-currency",
+      "jurisdictionCode": "MD",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-md-redemption",
+      "jurisdictionCode": "MD",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-mi-registration",
+      "jurisdictionCode": "MI",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-mi-entertainment",
+      "jurisdictionCode": "MI",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-mi-sweepstakes",
+      "jurisdictionCode": "MI",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-mi-promo-currency",
+      "jurisdictionCode": "MI",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-mi-redemption",
+      "jurisdictionCode": "MI",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-mt-registration",
+      "jurisdictionCode": "MT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-mt-entertainment",
+      "jurisdictionCode": "MT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-mt-sweepstakes",
+      "jurisdictionCode": "MT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-mt-promo-currency",
+      "jurisdictionCode": "MT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-mt-redemption",
+      "jurisdictionCode": "MT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-nv-registration",
+      "jurisdictionCode": "NV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-nv-entertainment",
+      "jurisdictionCode": "NV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-nv-sweepstakes",
+      "jurisdictionCode": "NV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-nv-promo-currency",
+      "jurisdictionCode": "NV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-nv-redemption",
+      "jurisdictionCode": "NV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-nj-registration",
+      "jurisdictionCode": "NJ",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-nj-entertainment",
+      "jurisdictionCode": "NJ",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-nj-sweepstakes",
+      "jurisdictionCode": "NJ",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-nj-promo-currency",
+      "jurisdictionCode": "NJ",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-nj-redemption",
+      "jurisdictionCode": "NJ",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ny-registration",
+      "jurisdictionCode": "NY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ny-entertainment",
+      "jurisdictionCode": "NY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ok-registration",
+      "jurisdictionCode": "OK",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ok-entertainment",
+      "jurisdictionCode": "OK",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-tn-registration",
+      "jurisdictionCode": "TN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-tn-entertainment",
+      "jurisdictionCode": "TN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-wa-registration",
+      "jurisdictionCode": "WA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-wa-entertainment",
+      "jurisdictionCode": "WA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-wa-sweepstakes",
+      "jurisdictionCode": "WA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-wa-promo-currency",
+      "jurisdictionCode": "WA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-wa-redemption",
+      "jurisdictionCode": "WA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-wv-registration",
+      "jurisdictionCode": "WV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-wv-entertainment",
+      "jurisdictionCode": "WV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-wv-sweepstakes",
+      "jurisdictionCode": "WV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-wv-promo-currency",
+      "jurisdictionCode": "WV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "excl-wv-redemption",
+      "jurisdictionCode": "WV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Prohibited Territory: the operator does not offer any of its services in this state.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service important notice (Prohibited Territories); help center location article."
+    },
+    {
+      "key": "sweeps-ca-sweepstakes",
+      "jurisdictionCode": "CA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes Coin play is not available in California.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service ('we no longer offer promotional contests in California'); help center location article."
+    },
+    {
+      "key": "sweeps-ca-promo-currency",
+      "jurisdictionCode": "CA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes Coin play is not available in California.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service ('we no longer offer promotional contests in California'); help center location article."
+    },
+    {
+      "key": "sweeps-ca-redemption",
+      "jurisdictionCode": "CA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Sweepstakes Coin play is not available in California.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service ('we no longer offer promotional contests in California'); help center location article."
+    },
+    {
+      "key": "gc-ca-registration",
+      "jurisdictionCode": "CA",
+      "checkType": "REGISTRATION",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "California is not a Prohibited Territory; Gold Coin play is available.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service Prohibited Territories list; help center location article."
+    },
+    {
+      "key": "gc-ca-entertainment",
+      "jurisdictionCode": "CA",
+      "checkType": "ENTERTAINMENT",
+      "status": "AVAILABLE",
+      "origin": "OPERATOR",
+      "notes": "California is not a Prohibited Territory; Gold Coin play is available.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "hc-loc"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service Prohibited Territories list; help center location article."
+    },
+    {
+      "key": "law-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful. Named by the Tennessee Attorney General among platforms that received a cease-and-desist letter and indicated intent to comply (press release 29 Dec 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136",
+        "tn-ag-2025-12-29"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time. AG release lists this platform.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    }
+  ],
+  "referralPrograms": [
+    {
+      "key": "refer-a-friend",
+      "description": "Refer a Friend: rewards for inviting eligible friends.",
+      "referrerReward": null,
+      "refereeReward": null,
+      "requirements": "The friend registers with your referral link and completes the qualifying purchases set by the current promotion; both accounts must be eligible and verified. Amounts vary by promotion.",
+      "termsUrl": "https://support.playfame.com/hc/en-us/articles/20597850210589-How-does-the-Refer-a-Friend-program-work",
+      "verificationStatus": "PARTIALLY_VERIFIED",
+      "sources": [
+        "hc-raf"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Help Center Refer a Friend article. Reward amounts not stated."
+    }
+  ]
+}

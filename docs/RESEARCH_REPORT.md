@@ -2,7 +2,7 @@ SWEEPREWARDS PHASE 2B RESEARCH REPORT
 =====================================
 
 Research date: 2026-12-16 (Phase 2B rows carry last_verified_at 2026-12-16 or later; Phase 2C rows, sections
-12-13, carry 2026-12-18; Phase 2D rows, sections 15-18, carry 2026-12-19).
+12-13, carry 2026-12-18; Phase 2D rows, sections 15-18, and Phase 2E rows, sections 20-25, carry 2026-12-19).
 Method: web search to locate pages, then each official page fetched in this session. Training
 knowledge was not used as a source. Facts are paraphrased; notes give page and section.
 
@@ -616,6 +616,21 @@ Generated from db/seed/platforms/*.json on 2026-12-19. Each item displays as "No
 app. A null field, a missing row, resetType UNKNOWN, or a status other than VERIFIED counts here.
 Jurisdictions = 50 states + DC.
 
+ACE.com (ace)
+  - official rules URL
+  - mail-in amount (no row)
+  - daily-reward-wheel: amount
+  - daily-reward-wheel: status ACCOUNT_DEPENDENT
+  - welcome-sc: status PARTIALLY_VERIFIED
+  - min cash redemption
+  - min gift card redemption
+  - coin to US$ ratio
+  - playthrough
+  - redemption rule status PARTIALLY_VERIFIED
+  - referral: referee reward
+  - state eligibility: 31 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
+
 Baba Casino (baba-casino)
   - coin-vault-daily: amount
   - coin-vault-daily: reset time (resetType UNKNOWN)
@@ -663,6 +678,22 @@ Golden Hearts Games (golden-hearts-games)
   - state eligibility: 36 of 51 jurisdictions have no row (UNKNOWN for every check)
   - affiliate program: none found on official pages checked (homepage, terms, rules)
 
+HelloMillions (hellomillions)
+  - official rules URL
+  - mail-in amount (no row)
+  - daily-rewards: amount
+  - welcome: amount
+  - welcome: status PARTIALLY_VERIFIED
+  - min cash redemption
+  - min gift card redemption
+  - coin to US$ ratio
+  - playthrough
+  - redemption rule status PARTIALLY_VERIFIED
+  - referral: referrer reward
+  - referral: referee reward
+  - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
+
 High 5 Casino (high-5-casino)
   - signup bonus (no row)
   - daily-bonus: amount
@@ -708,7 +739,7 @@ McLuck (mcluck)
   - referral: referee reward
   - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: CA
-  - affiliate program: not determined (homepage blocked to plain requests); none in the Terms
+  - affiliate program: contact only: homepage footer lists partners@mcluck.com; no program page found
 
 Modo (modo)
   - support URL
@@ -720,7 +751,7 @@ Modo (modo)
   - referral: referee reward
   - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: AZ, CA, CT, DE, ID, IN, LA, ME, MI, MT, NJ, NV, NY, OK, TN, UT, WV
-  - affiliate program: not determined (homepage not readable over plain HTTP); none in the Terms
+  - affiliate program: not determined (homepage shows a location check to the browser); none in the Terms
 
 Moonspin (moonspin)
   - signup bonus (no row)
@@ -729,6 +760,22 @@ Moonspin (moonspin)
   - min gift card redemption
   - coin to US$ ratio
   - playthrough
+  - referral: referee reward
+  - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
+
+PlayFame (playfame)
+  - official rules URL
+  - mail-in amount (no row)
+  - daily-rewards: amount
+  - welcome: amount
+  - welcome: status PARTIALLY_VERIFIED
+  - min cash redemption
+  - min gift card redemption
+  - coin to US$ ratio
+  - playthrough
+  - redemption rule status PARTIALLY_VERIFIED
+  - referral: referrer reward
   - referral: referee reward
   - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
   - affiliate program: none found on official pages checked (homepage, terms, rules)
@@ -745,6 +792,20 @@ RealPrize (realprize)
   - REGISTRATION UNKNOWN in rows-present states: CA, DE, IN, LA, ME, NJ, OK, TN
   - affiliate program: none found on official pages checked (homepage, terms, rules)
 
+Rolling Riches (rolling-riches)
+  - official rules URL
+  - daily-login: amount
+  - daily-login: reset time (resetType UNKNOWN)
+  - daily-login: status PARTIALLY_VERIFIED
+  - welcome: amount
+  - welcome: status PARTIALLY_VERIFIED
+  - mail-in: amount
+  - mail-in: status PARTIALLY_VERIFIED
+  - min gift card redemption
+  - referral program (no row: not found, or terms not readable)
+  - state eligibility: 29 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
+
 Sidepot (sidepot)
   - signup bonus (no row)
   - daily-bonus: amount
@@ -755,6 +816,53 @@ Sidepot (sidepot)
   - referral program (no row: not found, or terms not readable)
   - state eligibility: 28 of 51 jurisdictions have no row (UNKNOWN for every check)
   - affiliate program: none found on official pages checked (homepage, terms, rules)
+
+SpinBlitz (spinblitz)
+  - official rules URL
+  - mail-in amount (no row)
+  - daily-rewards: amount
+  - welcome: amount
+  - welcome: status PARTIALLY_VERIFIED
+  - min cash redemption
+  - min gift card redemption
+  - coin to US$ ratio
+  - playthrough
+  - redemption rule status PARTIALLY_VERIFIED
+  - referral: referrer reward
+  - referral: referee reward
+  - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
+
+SpinQuest (spinquest)
+  - support URL
+  - signup bonus (no row)
+  - daily-login-sc: amount
+  - daily-login-sc: status PARTIALLY_VERIFIED
+  - min gift card redemption
+  - playthrough
+  - referral program (no row: not found, or terms not readable)
+  - state eligibility: 37 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CA, CT, ID, IN, LA, ME, MI, MT, NJ, NV, NY, OK, TN, WA
+  - affiliate program: contact only: footer lists partners@spinquest.com; no program page found
+
+Sportzino (sportzino)
+  - official rules URL
+  - support URL
+  - mail-in amount (no row)
+  - daily-login: amount
+  - daily-login: status PARTIALLY_VERIFIED
+  - signup: status PARTIALLY_VERIFIED
+  - min cash redemption
+  - min gift card redemption
+  - coin to US$ ratio
+  - expiration
+  - verification requirements
+  - minimum age
+  - redemption rule status PARTIALLY_VERIFIED
+  - referral: referee reward
+  - state eligibility: 41 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CT, ME, OK, TN
+  - affiliate program: footer lists 'Become an Affiliate'; destination not captured (Cloudflare challenge), not confirmed
 
 Spree (spree)
   - daily-login-sc: reset time (resetType UNKNOWN)
@@ -779,7 +887,26 @@ WOW Vegas (wow-vegas)
   - referral program (no row: not found, or terms not readable)
   - state eligibility: 43 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: CT, ME, NY, OK
-  - affiliate program: not determined (homepage not readable over plain HTTP); none in the Terms
+  - affiliate program: none found (homepage footer and Terms read)
+
+Yay Casino (yay-casino)
+  - official rules URL
+  - mail-in amount (no row)
+  - daily-login: amount
+  - daily-login: reset time (resetType UNKNOWN)
+  - daily-login: status PARTIALLY_VERIFIED
+  - signup: status PARTIALLY_VERIFIED
+  - min cash redemption
+  - min gift card redemption
+  - playthrough
+  - expiration
+  - verification requirements
+  - minimum age
+  - redemption rule status PARTIALLY_VERIFIED
+  - referral: referee reward
+  - state eligibility: 42 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - REGISTRATION UNKNOWN in rows-present states: CT, ME, OK, TN
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
 
 Zula Casino (zula-casino)
   - daily-login: amount
@@ -790,9 +917,13 @@ Zula Casino (zula-casino)
   - referral: referee reward
   - state eligibility: 35 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: CT, DE, IL, IN, LA, ME, MT, NJ, NV, OK, TN
-  - affiliate program: not determined (homepage blocked to plain requests); none in the Terms
+  - affiliate program: footer lists 'Become an Affiliate'; destination not captured, not confirmed
 
 Official sources that could not be read (cause of most UNKNOWN items above):
+  - Hello Millions, SpinBlitz, PlayFame, ACE.com: sweepstakes rules ("Page Not Found" when signed out).
+  - SpinQuest: none outstanding for its rules; no sign-up or referral terms published.
+  - Yay Casino, Sportzino: Official Rules and Participant Eligibility Requirements (not linked publicly).
+  - Rolling Riches: Sweepstakes Rules (on the platform, not on a public page).
   - McLuck: sweepstakes rules (no public page; third-party guides say they show only after login, and no
     login was attempted). The Terms, site pages and Help Center WERE read on 2026-12-17 through a
     headless browser with the user's approval.
@@ -1044,3 +1175,145 @@ amount; affiliate program (none found). The site lists crypto payment methods.
     Sweeps, Bare Knuckle Sweeps, Ruby Sweeps (403/blocked: Chanced, Play Fame, SpinBlitz, Scrooge,
     Ace.com, Clubs Poker, Pulsz Bingo, Sweep King, Sweep Las Vegas, SpinQuest; unreachable: SweepSlots,
     LuckyBird, Sweep Betz; Cazino showed a maintenance page).
+
+======================================================================
+PHASE 2E ADDITIONS (2026-12-19)
+======================================================================
+Same method and status words. With the user's approval, public pages were rendered in a headless
+browser (no login, no challenge solving; pages that stayed blocked were skipped). Help centers were
+read through their public Zendesk API; PDF terms were downloaded and converted to text. Rows added in
+this phase carry last_verified_at 2026-12-19.
+
+----------------------------------------------------------------------
+20. HELLO MILLIONS, SPINBLITZ, PLAYFAME  (slugs: hellomillions, spinblitz, playfame)
+----------------------------------------------------------------------
+Official material read: each site's /terms-of-service (updated 4 Nov 2026) and its help center
+(location, free coins, age, verification, welcome reward and refer-a-friend articles). The
+sweepstakes rules URL returns "Page Not Found" when signed out, so rulesUrl is null.
+
+Facts confirmed:
+  [VERIFIED] Operator: Hello Millions and SpinBlitz: B-Two Operations Limited (Isle of Man,
+             021483V); PlayFame: Playfame Operations Limited (Isle of Man, 021484V); both Third Floor,
+             34 Hope Street, Douglas, IM1 1AP.
+  [VERIFIED] Prohibited, all checks RESTRICTED: CT, DE, ID, IN, KY, LA, ME, MD, MI, MT, NV, NJ, NY,
+             OK, TN, WA, WV. California: sweepstakes checks RESTRICTED, registration and entertainment
+             AVAILABLE (help center location article).
+  [VERIFIED] Daily rewards: Gold Coins every 24 hours from the last claim (help center).
+  [PARTIALLY_VERIFIED] Welcome reward (Gold Coins); refer-a-friend program; redemption needs ID, proof
+             of address and selfie; age 21; 60-day dormancy.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK. Named in the TN AG list (all three) and the NY AG list
+             (SpinBlitz, Play Fame).
+Gaps (UNKNOWN): redemption minimums and coin value (in the non-public sweepstakes rules); mail-in.
+
+----------------------------------------------------------------------
+21. ACE.COM  (slug: ace)
+----------------------------------------------------------------------
+Official material read: /terms-of-service, Daily Reward Wheel and Welcome Reward promotion pages,
+help center (welcome rewards updated 21 Apr 2026, free Gold Coins, expiry, documents, referral
+updated 7 Jan 2026).
+
+Facts confirmed:
+  [VERIFIED] Operator: Full Stop Limited (Isle of Man, 022310V), Second Floor, 18-20 North Quay,
+             Douglas, IM1 4LE.
+  [VERIFIED] Prohibited, all checks RESTRICTED: CA, CT, DE, ID, IN, KY, LA, ME, MD, MI, MT, NV, NJ, NY,
+             OK, PA, RI, TN, WA, WV.
+  [ACCOUNT_DEPENDENT] Daily Reward Wheel: random Gold Coin rewards every 24 hours.
+  [PARTIALLY_VERIFIED] Welcome: 7,500 GC + 2.50 SC (help center); the promotion page names only the GC.
+  [VERIFIED] Referral: 50,000 GC + 25 SC once the friend's purchases pass $100; 150,000 GC + 75 SC at
+             $1,400. Age 21; GC valid 60 days from last login.
+Gaps (UNKNOWN): sweepstakes rules not public (redemption minimum, coin value, mail-in).
+
+----------------------------------------------------------------------
+22. SPINQUEST  (slug: spinquest)
+----------------------------------------------------------------------
+Official material read: /privacy/sweepstakes-rules and /privacy/terms-and-conditions (rendered).
+
+Facts confirmed:
+  [VERIFIED] Sponsor: Social Gaming Room LLC, 1401 21st ST STE R, Sacramento, CA 95811.
+  [VERIFIED] Excluded from the Sweepstakes (sweepstakes checks RESTRICTED): CA, CT, ID, IN, LA, ME, MI,
+             MT, NV, NJ, NY, OK, WA. Age 18.
+  [PARTIALLY_VERIFIED] Daily: free Sweep Coins every 24 hours after the last claim; amount not stated.
+  [VERIFIED] Mail-in: 5 Sweep Coins per request with a 6-digit Postal Request Code (valid 30 days).
+  [VERIFIED] Redemption: minimum 50 Sweep Coins, 1 SC = $1.00, one request per day, Florida cap
+             $5,000 per entry period; coins expire after 60 days with no game play.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK. Not named in the NY AG or TN AG lists.
+Gaps (UNKNOWN): daily amount; sign-up bonus (none published); referral program (none found).
+Affiliate: the footer lists a partners contact, partners@spinquest.com; no program page found.
+
+----------------------------------------------------------------------
+23. YAY CASINO  (slug: yay-casino)
+----------------------------------------------------------------------
+Official material read: Terms and Conditions PDF (Version 1.7, published 6 Aug 2026), Daily Bonus
+page (September 2026), Sign Up Bonus page (January 2026), Yay Rewards+ page.
+
+Facts confirmed:
+  [VERIFIED] Operator: Social Gaming LLC, 2711 Centerville Road, Suite 400, Wilmington, DE 19808.
+  [VERIFIED] Excluded Territory, all checks RESTRICTED: ID, MI, CA, NY, WA.
+  [PARTIALLY_VERIFIED] Daily: progressive GC + SC login bonus over 7 days, once per day with a claim
+             window; amounts and window length not published (resetType UNKNOWN).
+  [PARTIALLY_VERIFIED] Sign-up: 40,000 GC + 4 SC across registration, opt-ins and first daily bonus,
+             plus 20 free spins. A further 80,000 GC + 8 SC depends on 150 SC-mode spins; not counted.
+  [VERIFIED] Yay Rewards+ (replaces refer-a-friend): 10% of qualified referrals' eligible gameplay,
+             monthly; friend must purchase $19.99 or more.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK. Named in the NY AG and TN AG lists.
+Gaps (UNKNOWN): Official Rules and Participant Eligibility Requirements not public (minimum
+redemption, playthrough, expiry); minimum age is "age of majority" (21 for crypto), stored as null.
+
+----------------------------------------------------------------------
+24. SPORTZINO  (slug: sportzino)
+----------------------------------------------------------------------
+Official material read: Terms and Conditions of Use PDF (Version 2.2, published 24 Jun 2026), Daily
+Login Bonus, Welcome Bonus and Refer a Friend promotion pages. The site also offers sports
+predictions; only its sweepstakes rewards are recorded.
+
+Facts confirmed:
+  [VERIFIED] Operator: SSPS LLC, 1201 North Market Street, Suite 111-H77, Wilmington, DE.
+  [VERIFIED] Excluded Territory, all checks RESTRICTED: WA, ID, CA, NY, GA, MI.
+  [PARTIALLY_VERIFIED] Daily: 7-day streak claimed every 24 hours; the page's header (Day 1 =
+             20,000 GC + 1 SC) and its table (Day 1 = 2,000 GC + 0.2 SC ... Day 7 = 15,000 GC + 2 SC)
+             disagree, so no amount is stored. Free SC must be played through once.
+  [PARTIALLY_VERIFIED] Sign-up: 170,000 GC + 7 SC across seven no-purchase tasks.
+  [PARTIALLY_VERIFIED] Refer a Friend: reward tied to the friend's first Coin Store package, up to
+             30 free SC.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK. Named in the NY AG and TN AG lists.
+Gaps (UNKNOWN): Official Rules not public (minimum redemption, coin value, mail-in); age stored null.
+Affiliate: footer lists "Become an Affiliate"; the destination could not be captured (Cloudflare
+challenge), so not confirmed.
+
+----------------------------------------------------------------------
+25. ROLLING RICHES  (slug: rolling-riches)
+----------------------------------------------------------------------
+Official material read: Terms and Conditions PDF (Version 1:23, updated 11 Dec 2026), help center
+(Sweepstake Coins, free play, minimum, redemption options, verification, age, location).
+
+Facts confirmed:
+  [VERIFIED] Operator: Mixxxed Bag LLC, 197 E. California Avenue, #300, Las Vegas, NV 89104 (same
+             company as Sidepot).
+  [VERIFIED] Restricted Territories, all checks RESTRICTED: CA, CT, DE, HI, ID, IL, IN, IA, KY, LA, ME,
+             MD, MI, MT, NV, NJ, NY, OK, TN, UT, WA, WV (Terms; the July 2026 help article omits OK).
+  [VERIFIED] Redemption: minimum 100 SC ($100), play once, $1,000 daily maximum, debit card; ID and
+             selfie; age 18 (19 in AL, NE, OH); balances reset if an account is inactive 12 months.
+  [PARTIALLY_VERIFIED] Daily login bonus, welcome bonus and postal request exist; amounts are in
+             Sweepstakes Rules that are not public.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK. Not named in the NY AG or TN AG lists.
+Gaps (UNKNOWN): all reward amounts; daily reset; referral program (none found).
+
+----------------------------------------------------------------------
+26. CHECKED BUT NOT ADDED (2026-12-19, Phase 2E)
+----------------------------------------------------------------------
+  - Chanced (Gold Coin Group LLC): Terms v2026.1 read (Excluded Territory CA, CT, ID, IL, IN, LA, ME,
+    MI, MT, NV, NJ, NY, OK, TN, WA; 21+; minimum SC100), but the Sweeps Rules, promotions, refer-a-
+    friend and payment FAQ pages return 403 even in the browser, so no daily or sign-up reward could be
+    confirmed. Affiliate program found (see docs/AFFILIATE_PROGRAMS.md).
+  - Card Crush (Vision NL Limited): a card-collection product with Mystery Boxes and Mystery Coins; no
+    daily or sign-up reward and no free entry method found in the Terms or help center.
+  - Pulsz: Terms say there is no opportunity to win real money or any prize.
+  - Legendz (Carbon Star Ventures, Costa Rica): Terms v3.4 (5 Nov 2026) read; Sweeps Rules and reward
+    details are not on any public page.
+  - A1 Development LLC sites (NoLimitCoins, Fortune Wheelz, Tao Fortune, Stormrush, FunzCity, Funrize):
+    the Terms of Use (/page/agreement/) say no prize can be won except in "no purchase necessary"
+    promotional contests, whose rules and reward amounts are not public.
+  - Global Poker: rules and terms pages render empty in the browser.
+  - Crown Coins Casino: homepage renders only a sign-up prompt; no rules found.
+  - LoneStar.com: an unrelated site, not an operator.
+  - Still blocked (Cloudflare challenge, skipped): Stake.us, Punt, Scrooge. Moozi was unreachable.
