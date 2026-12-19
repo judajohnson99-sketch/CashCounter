@@ -1,0 +1,2250 @@
+{
+  "slug": "sidepot",
+  "name": "Sidepot",
+  "description": "Social casino-style games site with Gold Coins for fun play and Sweeps for promotional sweepstakes games.",
+  "officialUrl": "https://sidepot.us",
+  "rulesUrl": "https://sidepot.us/documents/sidepot-sweepstake-rules",
+  "supportUrl": "https://sidepot.us/documents/faq",
+  "facts": {
+    "legalEntity": "Mixxxed Bag LLC (trading as Sidepot)",
+    "operationalNotice": null,
+    "verificationStatus": "VERIFIED",
+    "sources": [
+      "terms"
+    ],
+    "lastVerifiedAt": "2026-12-19T12:00:00Z",
+    "verifiedBy": "phase-2b-research",
+    "provenanceNotes": "Terms of Use v1.7 (updated 2 Sep 2026), opening paragraph."
+  },
+  "sources": [
+    {
+      "key": "rules",
+      "url": "https://sidepot.us/documents/sidepot-sweepstake-rules",
+      "type": "OFFICIAL_RULES",
+      "title": "Sidepot Sweepstakes Rules, version 1.8, updated 30 Oct 2026"
+    },
+    {
+      "key": "terms",
+      "url": "https://sidepot.us/documents/terms-and-conditions",
+      "type": "OFFICIAL_RULES",
+      "title": "Sidepot Terms of Use, version 1.7, updated 2 Sep 2026"
+    },
+    {
+      "key": "promos",
+      "url": "https://sidepot.us/en/promotions",
+      "type": "OFFICIAL_SITE",
+      "title": "Sidepot Promotions page"
+    },
+    {
+      "key": "tn-sb2136",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2136&GA=114",
+      "type": "REGULATOR",
+      "title": "Tennessee General Assembly: SB2136 (Public Chapter 1117), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ny-s5935",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S5935",
+      "type": "REGULATOR",
+      "title": "New York Senate: S5935A, signed 5 Dec 2025 (chapter 605), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ct-pa25-112",
+      "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00112-R00SB-01235-PA.PDF",
+      "type": "REGULATOR",
+      "title": "Connecticut Public Act 25-112 (SB 1235), section 14 amending CGS 42-301"
+    },
+    {
+      "key": "me-pl645",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0825&item=3&snum=132",
+      "type": "REGULATOR",
+      "title": "Maine Public Law 2026 chapter 645 (LD 2007): online sweepstakes games prohibited"
+    },
+    {
+      "key": "ok-sb1589",
+      "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1589%20ENR.PDF",
+      "type": "REGULATOR",
+      "title": "Oklahoma Enrolled SB 1589 (2026), amending 21 O.S. 941, enacted over veto"
+    },
+    {
+      "key": "ny-ag-2025-06-06",
+      "url": "https://ag.ny.gov/press-release/2025/attorney-general-james-stops-illegal-online-sweepstakes-casinos",
+      "type": "REGULATOR",
+      "title": "New York Attorney General press release, 6 Jun 2025: 26 sweepstakes casinos end sale of sweepstakes coins in New York"
+    }
+  ],
+  "rewardRules": [
+    {
+      "key": "daily-bonus",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps",
+      "availabilityClass": "ACCOUNT_DEPENDENT",
+      "frequency": "DAILY",
+      "resetType": "UNKNOWN",
+      "eligibilityNotes": "Free Gold Coin awards come with Sweeps only when your Sweeps wallet is at zero with no pending claims; afterwards, with no pending claims and under 1 Sweeps, a periodic free Gold Coin bonus adds 0.10 Sweeps. The amounts are shown on the platform and are the same for everyone. The site footer names this the Daily Bonus.",
+      "verificationStatus": "ACCOUNT_DEPENDENT",
+      "sources": [
+        "rules",
+        "promos"
+      ],
+      "provenanceNotes": "Sweepstakes Rules v1.8 section 2.2(a); site footer text ('Customer Benefits, Daily Bonus, Mail a Request'). The first-award amount and reset time are not stated."
+    },
+    {
+      "key": "mail-in",
+      "rewardType": "MAIL_IN_REQUEST",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "IRREGULAR",
+      "eligibilityNotes": "Mail a stamped #10 envelope marked 'Sidepot Sweepstakes Credits' with one handwritten 3x5 Request Card (Postal Request Code, full legal name, account email, username and other listed details) to Sidepot Sweepstakes Department, P.O. Box 8220, Manchester, NH 03108. Not open in the excluded states. The amount is shown on the platform, not in the rules.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v1.8 sections 2.2(d) to 2.4."
+    },
+    {
+      "key": "home-screen",
+      "rewardType": "OTHER",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps",
+      "amountMin": "1",
+      "amountMax": "1",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "ONE_TIME",
+      "eligibilityNotes": "Add sidepot.us to your device home screen (Safari on iPhone/iPad, Chrome on Android) to receive 1 free SC.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "promos"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Promotions page: 'Add Sidepot to Your Home Screen & Receive 1 FREE SC'."
+    },
+    {
+      "key": "push-notifications",
+      "rewardType": "OTHER",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps",
+      "amountMin": "1",
+      "amountMax": "1",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "ONE_TIME",
+      "eligibilityNotes": "Allow push notifications while signed in to receive 1 free SC.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "promos"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Promotions page: 'Enable Push Notifications & Receive 1 FREE SC'."
+    }
+  ],
+  "redemptionRules": [
+    {
+      "key": "sweeps",
+      "currencyCode": "SC",
+      "minCashRedemption": "100",
+      "minGiftCardRedemption": null,
+      "usdValuePerUnit": "1",
+      "playthroughMultiplier": "1",
+      "playthroughNotes": "Free Sweeps must be played at least once before they count toward a prize claim; the operator may require up to 20 plays for some allocations.",
+      "additionalConditions": "Minimum claim 100 eligible Sweeps, which the rules say currently corresponds to a US$100 prize. Maximum US$5,000 per weekly Sweepstakes Period (Monday to Sunday, Eastern time); larger claims are deferred. Handling or processing fees may apply.",
+      "expirationRules": "Sweeps are valid for 30 days from your last login and then expire; no login for 60 days forfeits the whole Sweeps balance.",
+      "verificationRequirements": "Before any prize claim: government photo ID, biometric face scan, proof of address and SSN validation. KYC is also required at registration (FAQ).",
+      "minimumAge": 18,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Sweepstakes Rules v1.8 sections 1.1, 1.8, 2.8, 3 and 6.2 to 6.6."
+    }
+  ],
+  "stateRules": [
+    {
+      "key": "excl-al-registration",
+      "jurisdictionCode": "AL",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-al-entertainment",
+      "jurisdictionCode": "AL",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-al-sweepstakes",
+      "jurisdictionCode": "AL",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-al-promo-currency",
+      "jurisdictionCode": "AL",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-al-redemption",
+      "jurisdictionCode": "AL",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-az-registration",
+      "jurisdictionCode": "AZ",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-az-entertainment",
+      "jurisdictionCode": "AZ",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-az-sweepstakes",
+      "jurisdictionCode": "AZ",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-az-promo-currency",
+      "jurisdictionCode": "AZ",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-az-redemption",
+      "jurisdictionCode": "AZ",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ca-registration",
+      "jurisdictionCode": "CA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ca-entertainment",
+      "jurisdictionCode": "CA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ca-sweepstakes",
+      "jurisdictionCode": "CA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ca-promo-currency",
+      "jurisdictionCode": "CA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ca-redemption",
+      "jurisdictionCode": "CA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ct-registration",
+      "jurisdictionCode": "CT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ct-entertainment",
+      "jurisdictionCode": "CT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-de-registration",
+      "jurisdictionCode": "DE",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-de-entertainment",
+      "jurisdictionCode": "DE",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-de-sweepstakes",
+      "jurisdictionCode": "DE",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-de-promo-currency",
+      "jurisdictionCode": "DE",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-de-redemption",
+      "jurisdictionCode": "DE",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-id-registration",
+      "jurisdictionCode": "ID",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-id-entertainment",
+      "jurisdictionCode": "ID",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-id-sweepstakes",
+      "jurisdictionCode": "ID",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-id-promo-currency",
+      "jurisdictionCode": "ID",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-id-redemption",
+      "jurisdictionCode": "ID",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-in-registration",
+      "jurisdictionCode": "IN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-in-entertainment",
+      "jurisdictionCode": "IN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-in-sweepstakes",
+      "jurisdictionCode": "IN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-in-promo-currency",
+      "jurisdictionCode": "IN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-in-redemption",
+      "jurisdictionCode": "IN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ia-registration",
+      "jurisdictionCode": "IA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ia-entertainment",
+      "jurisdictionCode": "IA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ia-sweepstakes",
+      "jurisdictionCode": "IA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ia-promo-currency",
+      "jurisdictionCode": "IA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ia-redemption",
+      "jurisdictionCode": "IA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ky-registration",
+      "jurisdictionCode": "KY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ky-entertainment",
+      "jurisdictionCode": "KY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ky-sweepstakes",
+      "jurisdictionCode": "KY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ky-promo-currency",
+      "jurisdictionCode": "KY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ky-redemption",
+      "jurisdictionCode": "KY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-la-registration",
+      "jurisdictionCode": "LA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-la-entertainment",
+      "jurisdictionCode": "LA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-la-sweepstakes",
+      "jurisdictionCode": "LA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-la-promo-currency",
+      "jurisdictionCode": "LA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-la-redemption",
+      "jurisdictionCode": "LA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-me-registration",
+      "jurisdictionCode": "ME",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-me-entertainment",
+      "jurisdictionCode": "ME",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-md-registration",
+      "jurisdictionCode": "MD",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-md-entertainment",
+      "jurisdictionCode": "MD",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-md-sweepstakes",
+      "jurisdictionCode": "MD",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-md-promo-currency",
+      "jurisdictionCode": "MD",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-md-redemption",
+      "jurisdictionCode": "MD",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-mi-registration",
+      "jurisdictionCode": "MI",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-mi-entertainment",
+      "jurisdictionCode": "MI",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-mi-sweepstakes",
+      "jurisdictionCode": "MI",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-mi-promo-currency",
+      "jurisdictionCode": "MI",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-mi-redemption",
+      "jurisdictionCode": "MI",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ms-registration",
+      "jurisdictionCode": "MS",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ms-entertainment",
+      "jurisdictionCode": "MS",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ms-sweepstakes",
+      "jurisdictionCode": "MS",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ms-promo-currency",
+      "jurisdictionCode": "MS",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ms-redemption",
+      "jurisdictionCode": "MS",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-mt-registration",
+      "jurisdictionCode": "MT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-mt-entertainment",
+      "jurisdictionCode": "MT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-mt-sweepstakes",
+      "jurisdictionCode": "MT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-mt-promo-currency",
+      "jurisdictionCode": "MT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-mt-redemption",
+      "jurisdictionCode": "MT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-nj-registration",
+      "jurisdictionCode": "NJ",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-nj-entertainment",
+      "jurisdictionCode": "NJ",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-nj-sweepstakes",
+      "jurisdictionCode": "NJ",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-nj-promo-currency",
+      "jurisdictionCode": "NJ",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-nj-redemption",
+      "jurisdictionCode": "NJ",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ny-registration",
+      "jurisdictionCode": "NY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ny-entertainment",
+      "jurisdictionCode": "NY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-nv-registration",
+      "jurisdictionCode": "NV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-nv-entertainment",
+      "jurisdictionCode": "NV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-nv-sweepstakes",
+      "jurisdictionCode": "NV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-nv-promo-currency",
+      "jurisdictionCode": "NV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-nv-redemption",
+      "jurisdictionCode": "NV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ok-registration",
+      "jurisdictionCode": "OK",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ok-entertainment",
+      "jurisdictionCode": "OK",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-tn-registration",
+      "jurisdictionCode": "TN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-tn-entertainment",
+      "jurisdictionCode": "TN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ut-registration",
+      "jurisdictionCode": "UT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ut-entertainment",
+      "jurisdictionCode": "UT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ut-sweepstakes",
+      "jurisdictionCode": "UT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ut-promo-currency",
+      "jurisdictionCode": "UT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-ut-redemption",
+      "jurisdictionCode": "UT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-wa-registration",
+      "jurisdictionCode": "WA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-wa-entertainment",
+      "jurisdictionCode": "WA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-wa-sweepstakes",
+      "jurisdictionCode": "WA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-wa-promo-currency",
+      "jurisdictionCode": "WA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-wa-redemption",
+      "jurisdictionCode": "WA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-wv-registration",
+      "jurisdictionCode": "WV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-wv-entertainment",
+      "jurisdictionCode": "WV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-wv-sweepstakes",
+      "jurisdictionCode": "WV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-wv-promo-currency",
+      "jurisdictionCode": "WV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "excl-wv-redemption",
+      "jurisdictionCode": "WV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Excluded Territory: Gold Coin games may not be accessed from this state and residents are excluded from the sweepstakes and prizes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Use v1.7 definitions (Excluded Territory) and section 4.4; Sweepstakes Rules v1.8 sections 1.1 and 6.3."
+    },
+    {
+      "key": "law-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912). Named by the New York Attorney General among platforms whose operators are ending the sale of sweepstakes coins in New York after cease-and-desist letters (press release 6 Jun 2025).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935",
+        "ny-ag-2025-06-06"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date. NY AG release lists this platform.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    }
+  ],
+  "referralPrograms": []
+}

@@ -1,6 +1,6 @@
 # Affiliate programs: what was found, and how to add a link
 
-Checked 2026-12-18. Only official operator pages count here: the operator's own homepage footer, Terms,
+Checked 2026-12-18 and 2026-12-19. Only official operator pages count here: the operator's own homepage footer, Terms,
 Sweepstakes Rules, or a page those link to. Review sites and affiliate directories were not used as a
 source. No affiliate URL was invented and none is stored in the seed data. Sponsored links are set by
 you, one platform at a time, with `npm run affiliate:set` (below).
@@ -10,8 +10,9 @@ you, one platform at a time, with `npm run affiliate:set` (below).
 | Platform | Affiliate program | Where it was found |
 | --- | --- | --- |
 | Fortune Wins (`fortune-wins`) | **Yes**: PriorityPlay Affiliate Program, https://priorityplay.com/ | The fortunewins.com footer link "Become an Affiliate" points there. PriorityPlay ("powered by Twelvio") says it covers sweepstakes casinos and pays RevShare, CPA, or a hybrid. |
+| Jumbo88 (`jumbo88`) | **Yes**: Jumbo88 Affiliate Program, apply at https://affiliate.trovamedia.com/signup?brand=jumbo88 | The jumbo88.com footer link "Affiliates" opens /affiliates ("Partner with Jumbo88"), whose Apply button links there; contact contact@trovamedia.com. It offers lifetime revenue share, a self-serve portal and monthly payment. |
 | Spree (`spree`) | Not linked | The site code has an "Affiliates" footer label, but the live footer menu has no link for it. Ask Spree support. |
-| Chumba Casino, LuckyLand Casino, High 5 Casino, RealPrize, Cider Casino, Golden Hearts Games | None found | Homepage, Terms and Sweepstakes Rules were checked; none mentions an affiliate program. |
+| Chumba Casino, LuckyLand Casino, High 5 Casino, RealPrize, Cider Casino, Golden Hearts Games, Sidepot, Baba Casino, Moonspin | None found | Site pages (homepage or promotions footer), Terms and Sweepstakes Rules were checked; none mentions an affiliate program. |
 | McLuck, Zula Casino | Not determined | The homepage blocks plain requests (Cloudflare). The Terms don't mention an affiliate program. |
 | Modo, WOW Vegas | Not determined | The homepage gives no readable content over plain HTTP. The Terms don't mention an affiliate program. |
 
@@ -28,6 +29,8 @@ the app. They're listed because their sites publish a partner contact.
 
 ## Before you join
 
+- Both programs found (PriorityPlay for Fortune Wins, Trova Media for Jumbo88) pay revenue share,
+  which depends on what referred users spend.
 - The PriorityPlay page says it pays a share of "referred customers' net revenue" (RevShare) or a fixed
   amount per purchase (CPA). Either way, the payment depends on what referred users spend. The app
   describes itself as an information tool, not a gambling product. Decide whether that kind of income
@@ -53,6 +56,8 @@ Once you have your tracking URL (it must be https):
 ```bash
 npm run affiliate:set -- --slug fortune-wins --url "https://YOUR-TRACKING-URL" \
   --partner "PriorityPlay" --terms "https://URL-OF-THE-PROGRAM-TERMS"
+
+npm run affiliate:set -- --slug jumbo88 --url "https://YOUR-TRACKING-URL" --partner "Trova Media"
 ```
 
 To remove it:

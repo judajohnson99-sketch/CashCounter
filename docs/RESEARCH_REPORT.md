@@ -2,7 +2,7 @@ SWEEPREWARDS PHASE 2B RESEARCH REPORT
 =====================================
 
 Research date: 2026-12-16 (Phase 2B rows carry last_verified_at 2026-12-16 or later; Phase 2C rows, sections
-12-13, carry 2026-12-18).
+12-13, carry 2026-12-18; Phase 2D rows, sections 15-18, carry 2026-12-19).
 Method: web search to locate pages, then each official page fetched in this session. Training
 knowledge was not used as a source. Facts are paraphrased; notes give page and section.
 
@@ -612,9 +612,17 @@ Gaps (UNKNOWN):
 ======================================================================
 11. LIST OF ALL UNKNOWN ITEMS
 ======================================================================
-Generated from db/seed/platforms/*.json on 2026-12-18. Each item displays as "Not confirmed" in the
+Generated from db/seed/platforms/*.json on 2026-12-19. Each item displays as "Not confirmed" in the
 app. A null field, a missing row, resetType UNKNOWN, or a status other than VERIFIED counts here.
 Jurisdictions = 50 states + DC.
+
+Baba Casino (baba-casino)
+  - coin-vault-daily: amount
+  - coin-vault-daily: reset time (resetType UNKNOWN)
+  - coin-vault-daily: status ACCOUNT_DEPENDENT
+  - referral program (no row: not found, or terms not readable)
+  - state eligibility: 28 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
 
 Chumba Casino (chumba-casino)
   - signup bonus (no row)
@@ -665,6 +673,17 @@ High 5 Casino (high-5-casino)
   - REGISTRATION UNKNOWN in rows-present states: AZ, CA, DE, IA, ID, IN, KY, MD, ME, MT, NJ, NV, NY, PA, RI, TN, WV
   - affiliate program: none found on official pages checked (homepage, terms, rules)
 
+Jumbo88 (jumbo88)
+  - daily-rewards: amount
+  - daily-rewards: reset time (resetType UNKNOWN)
+  - daily-rewards: status PARTIALLY_VERIFIED
+  - welcome: amount
+  - welcome: status PARTIALLY_VERIFIED
+  - min gift card redemption
+  - coin to US$ ratio
+  - state eligibility: 31 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program: found (/affiliates, Trova Media signup; see docs/AFFILIATE_PROGRAMS.md); no sponsored link stored yet
+
 LuckyLand Casino (luckyland-casino)
   - support URL
   - signup bonus (no row)
@@ -703,6 +722,17 @@ Modo (modo)
   - REGISTRATION UNKNOWN in rows-present states: AZ, CA, CT, DE, ID, IN, LA, ME, MI, MT, NJ, NV, NY, OK, TN, UT, WV
   - affiliate program: not determined (homepage not readable over plain HTTP); none in the Terms
 
+Moonspin (moonspin)
+  - signup bonus (no row)
+  - daily-mystery-gift: amount
+  - daily-mystery-gift: status ACCOUNT_DEPENDENT
+  - min gift card redemption
+  - coin to US$ ratio
+  - playthrough
+  - referral: referee reward
+  - state eligibility: 33 of 51 jurisdictions have no row (UNKNOWN for every check)
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
+
 RealPrize (realprize)
   - daily-bonus: amount
   - daily-bonus: reset time (resetType UNKNOWN)
@@ -713,6 +743,17 @@ RealPrize (realprize)
   - referral: referee reward
   - state eligibility: 36 of 51 jurisdictions have no row (UNKNOWN for every check)
   - REGISTRATION UNKNOWN in rows-present states: CA, DE, IN, LA, ME, NJ, OK, TN
+  - affiliate program: none found on official pages checked (homepage, terms, rules)
+
+Sidepot (sidepot)
+  - signup bonus (no row)
+  - daily-bonus: amount
+  - daily-bonus: reset time (resetType UNKNOWN)
+  - daily-bonus: status ACCOUNT_DEPENDENT
+  - mail-in: amount
+  - min gift card redemption
+  - referral program (no row: not found, or terms not readable)
+  - state eligibility: 28 of 51 jurisdictions have no row (UNKNOWN for every check)
   - affiliate program: none found on official pages checked (homepage, terms, rules)
 
 Spree (spree)
@@ -765,6 +806,8 @@ Official sources that could not be read (cause of most UNKNOWN items above):
   - Fortune Wins: Participant Eligibility Requirements and Player Safety Policy (URLs not found over
     plain HTTP).
   - Golden Hearts Games: AMOE request page and Refer-a-Friend details (login required).
+  - American Luck (not added): Terms and Sweeps Rules PDFs (location set by client-side code).
+  - Sixty6 and Sweep Jungle (not added): Sweep Rules (no public URL found).
   - State law not verified (no STATE_LAW rows): CA AB831, NJ A5447, MT SB555, IN HB1052, LA HB883, and
     regulator notices for DE, IL, NV (see section 0).
 
@@ -883,3 +926,121 @@ affiliate program (none linked from the homepage, Terms or Rules checked 2026-12
     Rolling Riches, Moozi. They need a headless browser to read.
   - Blocked plain requests (HTTP 403), not researched: Pulsz, Stake.us, Hello Millions, Legendz,
     Sportzino, Card Crush, Punt. Rendering these sites in a headless browser was not approved this session.
+
+======================================================================
+PHASE 2D ADDITIONS (2026-12-19)
+======================================================================
+Same method and status words. Plain HTTP only (no headless browser, no login). Rows added in this
+phase carry last_verified_at 2026-12-19.
+
+----------------------------------------------------------------------
+15. JUMBO88  (slug: jumbo88)
+----------------------------------------------------------------------
+Official material fetched (2026-12-19): /sweepstakes-rules (effective 30 Oct 2026), /terms-of-use
+(updated 30 Oct 2026), /bonus-terms (effective 11 Dec 2026), /refer-a-friend-terms (effective
+24 Jun 2026), /faq, /affiliates.
+
+Facts confirmed:
+  [VERIFIED] Operator: InspireCore US Inc., a Delaware corporation, 200 Continental Drive, Suite 401,
+             Newark, DE 19713 (Rules sections 1 and 6).
+  [VERIFIED] Restricted Territories, all checks RESTRICTED: CA, CT, DE, ID, IL, IN, LA, ME, MD, MI, MT,
+             NV, NJ, NY, OK, PA, RI, TN, WA, WV (Terms eligibility; Rules section 2).
+  [VERIFIED] Mail-in: 1 Sweepstakes Coin per request with a 14-digit Postal Request Code (Rules 6).
+  [VERIFIED] Redemption: minimum 100 Sweeps Coins (FAQ); play free SC once before redeeming, more for
+             promotional SC per offer terms (Rules 7, Bonus Terms 2); Florida cap US$5,000 per monthly
+             period (Rules 9); coins expire after 60 days with no game play (Terms, Dormant); 18+.
+  [VERIFIED] Invite-a-Friend: referrer only; 50,000 GC + 25 SC when the friend's purchases reach $50
+             within 30 days, a further 100,000 GC + 75 SC at $500 (Promotion Terms 5).
+  [PARTIALLY_VERIFIED] Daily rewards and a new-player starter pack exist (FAQ); amounts not published.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK (section 0). Not named in the NY AG or TN AG lists.
+Gaps (UNKNOWN): daily reward amount and reset; welcome amount; coin-to-dollar value; gift-card minimum.
+Affiliate program (found): /affiliates "Partner with Jumbo88" (lifetime revenue share); Apply button
+links https://affiliate.trovamedia.com/signup?brand=jumbo88; contact contact@trovamedia.com.
+
+----------------------------------------------------------------------
+16. SIDEPOT  (slug: sidepot)
+----------------------------------------------------------------------
+Official material fetched (2026-12-19): /documents/sidepot-sweepstake-rules (v1.8, updated 30 Oct
+2026), /documents/terms-and-conditions (v1.7, updated 2 Sep 2026), /en/promotions, /documents/faq.
+
+Facts confirmed:
+  [VERIFIED] Operator: Mixxxed Bag LLC (Terms opening paragraph).
+  [VERIFIED] Excluded Territory, all checks RESTRICTED: AL, AZ, CA, CT, DE, ID, IN, IA, KY, LA, ME, MD,
+             MI, MS, MT, NJ, NY, NV, OK, TN, UT, WA, WV (Terms definitions and 4.4; Rules 1.1, 6.3).
+  [ACCOUNT_DEPENDENT] Daily Bonus: free Gold Coin awards add Sweeps only at a zero Sweeps balance; then
+             0.10 Sweeps per periodic bonus while under 1 Sweeps (Rules 2.2(a)).
+  [VERIFIED] 1 free SC each for adding the site to the home screen and for enabling push notifications
+             (Promotions page).
+  [VERIFIED] Redemption: minimum 100 Sweeps, "currently corresponds to a $100 prize"; play once (up to
+             20 times); max US$5,000 per weekly period; Sweeps valid 30 days from last login, whole
+             balance forfeited after 60 days without login; 18+ (Rules 2.8, 3, 6).
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK. Named in the NY AG list.
+Gaps (UNKNOWN): sign-up bonus (none documented); mail-in amount ("shown on the platform"); daily reset
+time; referral program (none found); affiliate program (none found).
+
+----------------------------------------------------------------------
+17. BABA CASINO  (slug: baba-casino)
+----------------------------------------------------------------------
+Official material fetched (2026-12-19): /legal/sweepstakes-rules (Play Rules v22.0, updated 28 Oct
+2026), /legal/terms-and-conditions (v21.0, updated 28 Oct 2026), /faq/.
+
+Facts confirmed:
+  [VERIFIED] Operator: Baba Entertainment Ltd. (23 Begin Rd, floor 4, Tel Aviv, Israel) and Baba
+             Global Inc. (Rules section 2; Terms opening).
+  [VERIFIED] Not available, all checks RESTRICTED: ID, TN, MI, NV, WA, NE, HI, MS, NY, ND, VT, CA, CT,
+             MT, DE, WV, MD, LA, IN, ME, IA, OK, NJ (Terms opening; Rules 1.a).
+  [ACCOUNT_DEPENDENT] Coin Vault Daily Bonus once per day; Gold Coins always, Sweeps Coins "from time to
+             time"; the rules say the clock resets at 6 AM in the player's own time zone (Rules 3.b.ii).
+             Stored with resetType UNKNOWN because the app has no per-player reset time yet.
+  [VERIFIED] Welcome Bonus: 2 Sweeps Coins after verification (Rules 3.b.iv); FAQ adds 500,000 GC.
+  [VERIFIED] Mail-in: 1 Sweeps Coin per valid card (Rules 3.b.iii).
+  [VERIFIED] Redemption: 1 SC = US$1 prize; minimum US$100 (100 SC); play once (up to 20); limits of
+             US$10,000/day and US$100,000/month may apply; SC expire 60 days after last login; 21+.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK. Not named in the NY AG or TN AG lists.
+Gaps (UNKNOWN): daily SC amount; referral program (none found); affiliate program (none found).
+
+----------------------------------------------------------------------
+18. MOONSPIN  (slug: moonspin)
+----------------------------------------------------------------------
+Official material fetched (2026-12-19): /documents/sweepstakes-rules (updated 1 Nov 2026),
+/documents/terms-and-conditions (updated 1 Nov 2026), /en/promotions, /en/promotions/refer-a-friend.
+
+Facts confirmed:
+  [VERIFIED] Operator: Solar Bloom LLC (Wyoming, 2025-001608219), 312 W. 2nd St #2678, Casper, WY
+             82601 (Rules section 2; site footer; Terms).
+  [VERIFIED] Excluded Territory, all checks RESTRICTED: ID, LA, NV, ME, MI, MT, NE, ND, GA, CT, DE, IN,
+             NY, NJ, CA, TN, OK, WA (Terms definitions; Rules 1.1).
+  [ACCOUNT_DEPENDENT] Daily Mystery Gift once every 24 hours while the SC balance is below 1; may be SC,
+             free spins or Gold Coins (Rules 3.2(c)). Stored as a rolling 24-hour reset.
+  [VERIFIED] Mail-in: 1 Sweep Coin per valid card (Rules 3.3).
+  [VERIFIED] Redemption: minimum 100 eligible SC per month; possible limits US$1,000/day and US$5,000
+             per period; Florida cap US$5,000; SC expire 60 days and GC 180 days after last login; 18+.
+  [VERIFIED] Refer a Friend: 10% back in SC on a friend's purchases of $10 or more, up to 100 SC a month.
+  [VERIFIED] STATE_LAW: TN, NY, CT, ME, OK. Named in the TN AG list.
+Gaps (UNKNOWN): sign-up bonus (none documented); coin-to-dollar value; playthrough multiple; daily gift
+amount; affiliate program (none found). The site lists crypto payment methods.
+
+----------------------------------------------------------------------
+19. CHECKED BUT NOT ADDED (2026-12-19)
+----------------------------------------------------------------------
+  - Sixty6 (sixty6.com) and Sweep Jungle (sweepjungle.com), both Kinetix Ventures, Inc.: Sixty6's Terms
+    say it "does not offer real-money gambling, sweepstakes, cash prizes, or rewards of monetary value",
+    while its Reward Redemption Policy v1.7 describes redeeming Sweep Coins for promotional rewards.
+    The Sweep Rules both documents rely on could not be found at any public URL. Not added until the
+    official sources agree.
+  - Sweepico (sweepico.com, UTech Solutions LLC): the User Agreement says there is no opportunity to
+    win real money or any prize while playing. Not a prize platform.
+  - Thrillzz (thrillzz.com, Thrillzz Inc.): a social sportsbook (spreads, totals, parlays); its Terms
+    say its coins cannot be redeemed for prizes of value. Out of scope. Its /partners/ page runs a
+    creator referral program.
+  - American Luck (americanluck.com): promotion pages read (7-day login streak; 70,000 GC + 6 SC
+    sign-up; refer-a-friend), but the Terms and Sweeps Rules are PDFs whose location is set by
+    client-side code, so the operator, prize redemption and state rules could not be confirmed.
+  - Lucky Rush (luckyrush.io): Sweepstakes Policy and Terms PDFs (26 Oct 2026) do not name the
+    operator; the policy says to email support for the company name. Not added.
+  - Megafrenzy.com: a review site linking to other operators, not an operator.
+  - Client-rendered or blocked (no readable rules over plain HTTP): FunzCity, Tao Fortune, LoneStar,
+    StormRush, The Money Factory, Jolly Sweeps, MySweepz, 7Sweep, Speed Sweeps, Dime Sweeps, Rich
+    Sweeps, Bare Knuckle Sweeps, Ruby Sweeps (403/blocked: Chanced, Play Fame, SpinBlitz, Scrooge,
+    Ace.com, Clubs Poker, Pulsz Bingo, Sweep King, Sweep Las Vegas, SpinQuest; unreachable: SweepSlots,
+    LuckyBird, Sweep Betz; Cazino showed a maintenance page).

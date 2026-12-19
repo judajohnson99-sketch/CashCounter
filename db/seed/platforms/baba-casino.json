@@ -1,0 +1,2227 @@
+{
+  "slug": "baba-casino",
+  "name": "Baba Casino",
+  "description": "Social casino-style games site with Gold Coins for fun play and Sweeps Coins for promotional sweepstakes games.",
+  "officialUrl": "https://babacasino.com",
+  "rulesUrl": "https://babacasino.com/legal/sweepstakes-rules",
+  "supportUrl": "https://babacasino.com/faq/",
+  "facts": {
+    "legalEntity": "Baba Entertainment Ltd. (23 Begin Rd, floor 4, Tel Aviv, Israel) and Baba Global Inc.",
+    "operationalNotice": null,
+    "verificationStatus": "VERIFIED",
+    "sources": [
+      "rules",
+      "terms"
+    ],
+    "lastVerifiedAt": "2026-12-19T12:00:00Z",
+    "verifiedBy": "phase-2b-research",
+    "provenanceNotes": "Play Rules v22.0 (updated 28 Oct 2026) section 2 Sponsor/Promoter; Terms of Service v21.0 (updated 28 Oct 2026) opening paragraph."
+  },
+  "sources": [
+    {
+      "key": "rules",
+      "url": "https://babacasino.com/legal/sweepstakes-rules",
+      "type": "OFFICIAL_RULES",
+      "title": "Baba Casino Play Rules (sweepstakes rules), version 22.0, updated 28 Oct 2026"
+    },
+    {
+      "key": "terms",
+      "url": "https://babacasino.com/legal/terms-and-conditions",
+      "type": "OFFICIAL_RULES",
+      "title": "Baba Casino Terms of Service, version 21.0, updated 28 Oct 2026"
+    },
+    {
+      "key": "faq",
+      "url": "https://babacasino.com/faq/",
+      "type": "OFFICIAL_SUPPORT",
+      "title": "Baba Casino FAQ"
+    },
+    {
+      "key": "tn-sb2136",
+      "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default.aspx?BillNumber=SB2136&GA=114",
+      "type": "REGULATOR",
+      "title": "Tennessee General Assembly: SB2136 (Public Chapter 1117), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ny-s5935",
+      "url": "https://www.nysenate.gov/legislation/bills/2025/S5935",
+      "type": "REGULATOR",
+      "title": "New York Senate: S5935A, signed 5 Dec 2025 (chapter 605), online sweepstakes games unlawful"
+    },
+    {
+      "key": "ct-pa25-112",
+      "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00112-R00SB-01235-PA.PDF",
+      "type": "REGULATOR",
+      "title": "Connecticut Public Act 25-112 (SB 1235), section 14 amending CGS 42-301"
+    },
+    {
+      "key": "me-pl645",
+      "url": "https://legislature.maine.gov/legis/bills/getPDF.asp?paper=SP0825&item=3&snum=132",
+      "type": "REGULATOR",
+      "title": "Maine Public Law 2026 chapter 645 (LD 2007): online sweepstakes games prohibited"
+    },
+    {
+      "key": "ok-sb1589",
+      "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1589%20ENR.PDF",
+      "type": "REGULATOR",
+      "title": "Oklahoma Enrolled SB 1589 (2026), amending 21 O.S. 941, enacted over veto"
+    }
+  ],
+  "rewardRules": [
+    {
+      "key": "coin-vault-daily",
+      "rewardType": "DAILY_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "availabilityClass": "ACCOUNT_DEPENDENT",
+      "frequency": "DAILY",
+      "resetType": "UNKNOWN",
+      "eligibilityNotes": "Coin Vault Daily Bonus: sign in and click Collect on the pop-up, once per day. It always grants Gold Coins and 'from time to time' Sweeps Coins; amounts are not stated. The rules say the daily clock resets at 6 AM in the player's own time zone (the app does not yet model per-player reset times, so the reset is shown as not confirmed).",
+      "verificationStatus": "ACCOUNT_DEPENDENT",
+      "sources": [
+        "rules",
+        "faq"
+      ],
+      "provenanceNotes": "Play Rules v22.0 section 3.b.ii (Daily Bonus); FAQ 'How can I get free Sweeps Coins?'."
+    },
+    {
+      "key": "welcome",
+      "rewardType": "SIGNUP_BONUS",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "amountMin": "2",
+      "amountMax": "2",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "ONE_TIME",
+      "eligibilityNotes": "One-time Welcome Bonus of 2 Sweeps Coins for new players, credited automatically after successful verification. The FAQ adds 500,000 Gold Coins at registration, no purchase required.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules",
+        "faq"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Play Rules v22.0 section 3.b.iv; FAQ 'What bonus do new players get?'."
+    },
+    {
+      "key": "mail-in",
+      "rewardType": "MAIL_IN_REQUEST",
+      "currencyCode": "SC",
+      "currencyName": "Sweeps Coins",
+      "amountMin": "1",
+      "amountMax": "1",
+      "availabilityClass": "CONDITIONAL",
+      "frequency": "IRREGULAR",
+      "eligibilityNotes": "Generate a 13-character SC Request Code and statement on the Sweepstakes Code Generation page, then mail a handwritten 4x6 card (full legal name, player ID, account email, the code and the exact statement) in a stamped envelope marked 'Sweepstakes Entry' to Baba Entertainment Ltd, Baba Casino, PO Box 8211, Manchester NH 03108, from your verified state. One card per envelope; 1 Sweeps Coin per valid card.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Play Rules v22.0 section 3.b.iii."
+    }
+  ],
+  "redemptionRules": [
+    {
+      "key": "sc",
+      "currencyCode": "SC",
+      "minCashRedemption": "100",
+      "minGiftCardRedemption": "100",
+      "usdValuePerUnit": "1",
+      "playthroughMultiplier": "1",
+      "playthroughNotes": "Sweeps Coins must be played once before they can be redeemed; the operator may require up to 20 plays.",
+      "additionalConditions": "Each Sweeps Coin won in play redeems for a prize worth US$1; minimum redemption US$100 (100 eligible Sweeps Coins) for any prize type, including gift cards. Limits of US$10,000 per day and US$100,000 per calendar month may apply; payments over US$2,500 may take longer or be split.",
+      "expirationRules": "Sweeps Coins expire 60 days after your last login; they may also be forfeited if the account is deactivated.",
+      "verificationRequirements": "Sweeps play requires full name, address, date of birth and SSN, and may involve extended player verification; winners are verified before prizes are paid.",
+      "minimumAge": 21,
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Play Rules v22.0 sections 1.a, 1.d, 3.a, 3.b.iii, 4.d, 4.f and the prize redemption section (minimum US$100)."
+    }
+  ],
+  "stateRules": [
+    {
+      "key": "excl-id-registration",
+      "jurisdictionCode": "ID",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-id-entertainment",
+      "jurisdictionCode": "ID",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-id-sweepstakes",
+      "jurisdictionCode": "ID",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-id-promo-currency",
+      "jurisdictionCode": "ID",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-id-redemption",
+      "jurisdictionCode": "ID",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-tn-registration",
+      "jurisdictionCode": "TN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-tn-entertainment",
+      "jurisdictionCode": "TN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-mi-registration",
+      "jurisdictionCode": "MI",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-mi-entertainment",
+      "jurisdictionCode": "MI",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-mi-sweepstakes",
+      "jurisdictionCode": "MI",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-mi-promo-currency",
+      "jurisdictionCode": "MI",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-mi-redemption",
+      "jurisdictionCode": "MI",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nv-registration",
+      "jurisdictionCode": "NV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nv-entertainment",
+      "jurisdictionCode": "NV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nv-sweepstakes",
+      "jurisdictionCode": "NV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nv-promo-currency",
+      "jurisdictionCode": "NV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nv-redemption",
+      "jurisdictionCode": "NV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-wa-registration",
+      "jurisdictionCode": "WA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-wa-entertainment",
+      "jurisdictionCode": "WA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-wa-sweepstakes",
+      "jurisdictionCode": "WA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-wa-promo-currency",
+      "jurisdictionCode": "WA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-wa-redemption",
+      "jurisdictionCode": "WA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ne-registration",
+      "jurisdictionCode": "NE",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ne-entertainment",
+      "jurisdictionCode": "NE",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ne-sweepstakes",
+      "jurisdictionCode": "NE",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ne-promo-currency",
+      "jurisdictionCode": "NE",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ne-redemption",
+      "jurisdictionCode": "NE",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-hi-registration",
+      "jurisdictionCode": "HI",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-hi-entertainment",
+      "jurisdictionCode": "HI",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-hi-sweepstakes",
+      "jurisdictionCode": "HI",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-hi-promo-currency",
+      "jurisdictionCode": "HI",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-hi-redemption",
+      "jurisdictionCode": "HI",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ms-registration",
+      "jurisdictionCode": "MS",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ms-entertainment",
+      "jurisdictionCode": "MS",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ms-sweepstakes",
+      "jurisdictionCode": "MS",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ms-promo-currency",
+      "jurisdictionCode": "MS",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ms-redemption",
+      "jurisdictionCode": "MS",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ny-registration",
+      "jurisdictionCode": "NY",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ny-entertainment",
+      "jurisdictionCode": "NY",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nd-registration",
+      "jurisdictionCode": "ND",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nd-entertainment",
+      "jurisdictionCode": "ND",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nd-sweepstakes",
+      "jurisdictionCode": "ND",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nd-promo-currency",
+      "jurisdictionCode": "ND",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nd-redemption",
+      "jurisdictionCode": "ND",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-vt-registration",
+      "jurisdictionCode": "VT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-vt-entertainment",
+      "jurisdictionCode": "VT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-vt-sweepstakes",
+      "jurisdictionCode": "VT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-vt-promo-currency",
+      "jurisdictionCode": "VT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-vt-redemption",
+      "jurisdictionCode": "VT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ca-registration",
+      "jurisdictionCode": "CA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ca-entertainment",
+      "jurisdictionCode": "CA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ca-sweepstakes",
+      "jurisdictionCode": "CA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ca-promo-currency",
+      "jurisdictionCode": "CA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ca-redemption",
+      "jurisdictionCode": "CA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ct-registration",
+      "jurisdictionCode": "CT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ct-entertainment",
+      "jurisdictionCode": "CT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-mt-registration",
+      "jurisdictionCode": "MT",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-mt-entertainment",
+      "jurisdictionCode": "MT",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-mt-sweepstakes",
+      "jurisdictionCode": "MT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-mt-promo-currency",
+      "jurisdictionCode": "MT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-mt-redemption",
+      "jurisdictionCode": "MT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-de-registration",
+      "jurisdictionCode": "DE",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-de-entertainment",
+      "jurisdictionCode": "DE",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-de-sweepstakes",
+      "jurisdictionCode": "DE",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-de-promo-currency",
+      "jurisdictionCode": "DE",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-de-redemption",
+      "jurisdictionCode": "DE",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-wv-registration",
+      "jurisdictionCode": "WV",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-wv-entertainment",
+      "jurisdictionCode": "WV",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-wv-sweepstakes",
+      "jurisdictionCode": "WV",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-wv-promo-currency",
+      "jurisdictionCode": "WV",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-wv-redemption",
+      "jurisdictionCode": "WV",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-md-registration",
+      "jurisdictionCode": "MD",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-md-entertainment",
+      "jurisdictionCode": "MD",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-md-sweepstakes",
+      "jurisdictionCode": "MD",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-md-promo-currency",
+      "jurisdictionCode": "MD",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-md-redemption",
+      "jurisdictionCode": "MD",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-la-registration",
+      "jurisdictionCode": "LA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-la-entertainment",
+      "jurisdictionCode": "LA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-la-sweepstakes",
+      "jurisdictionCode": "LA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-la-promo-currency",
+      "jurisdictionCode": "LA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-la-redemption",
+      "jurisdictionCode": "LA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-in-registration",
+      "jurisdictionCode": "IN",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-in-entertainment",
+      "jurisdictionCode": "IN",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-in-sweepstakes",
+      "jurisdictionCode": "IN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-in-promo-currency",
+      "jurisdictionCode": "IN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-in-redemption",
+      "jurisdictionCode": "IN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-me-registration",
+      "jurisdictionCode": "ME",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-me-entertainment",
+      "jurisdictionCode": "ME",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ia-registration",
+      "jurisdictionCode": "IA",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ia-entertainment",
+      "jurisdictionCode": "IA",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ia-sweepstakes",
+      "jurisdictionCode": "IA",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ia-promo-currency",
+      "jurisdictionCode": "IA",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ia-redemption",
+      "jurisdictionCode": "IA",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ok-registration",
+      "jurisdictionCode": "OK",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ok-entertainment",
+      "jurisdictionCode": "OK",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nj-registration",
+      "jurisdictionCode": "NJ",
+      "checkType": "REGISTRATION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nj-entertainment",
+      "jurisdictionCode": "NJ",
+      "checkType": "ENTERTAINMENT",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nj-sweepstakes",
+      "jurisdictionCode": "NJ",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nj-promo-currency",
+      "jurisdictionCode": "NJ",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "excl-nj-redemption",
+      "jurisdictionCode": "NJ",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "OPERATOR",
+      "notes": "Baba Casino is not available in this state, and residents are excluded from the sweepstakes.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "terms",
+        "rules"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Terms of Service v21.0 opening section (availability); Play Rules v22.0 section 1.a."
+    },
+    {
+      "key": "law-tn-sweepstakes",
+      "jurisdictionCode": "TN",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-promo-currency",
+      "jurisdictionCode": "TN",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-tn-redemption",
+      "jurisdictionCode": "TN",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Tennessee SB2136 (Public Chapter 1117), effective 2026-05-22: operating, conducting or commercially promoting online sweepstakes games, including dual- or multi-currency systems, is unlawful.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "tn-sb2136"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Tennessee General Assembly bill page for SB2136: caption 'As enacted', bill summary and amendment 1; effective date 05/22/2026; signed by Governor. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-05-22T05:00:00Z"
+    },
+    {
+      "key": "law-ny-sweepstakes",
+      "jurisdictionCode": "NY",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-promo-currency",
+      "jurisdictionCode": "NY",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ny-redemption",
+      "jurisdictionCode": "NY",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "New York S5935A (chapter 605 of 2025, signed 5 Dec 2025, effective immediately): operating, conducting or promoting online sweepstakes games that use a dual-currency system is unlawful (Racing, Pari-Mutuel Wagering and Breeding Law section 912).",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ny-s5935"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "NY Senate bill page: status Signed by Governor, actions table (signed chap.605 on 5 Dec 2025), bill text sections 2 and 3. effectiveFrom is local midnight Eastern time on the signing date.",
+      "effectiveFrom": "2025-12-05T05:00:00Z"
+    },
+    {
+      "key": "law-ct-sweepstakes",
+      "jurisdictionCode": "CT",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-promo-currency",
+      "jurisdictionCode": "CT",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-ct-redemption",
+      "jurisdictionCode": "CT",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Connecticut Public Act 25-112, section 14 (CGS 42-301, effective 1 Oct 2025): no person may conduct or promote a sweepstakes that allows or facilitates participation in real or simulated online casino gaming unless licensed.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ct-pa25-112"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Public Act 25-112 PDF, section 14; bill status page shows signed 24 Jun 2025. effectiveFrom is local midnight Eastern time.",
+      "effectiveFrom": "2025-10-01T04:00:00Z"
+    },
+    {
+      "key": "law-me-sweepstakes",
+      "jurisdictionCode": "ME",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-promo-currency",
+      "jurisdictionCode": "ME",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-me-redemption",
+      "jurisdictionCode": "ME",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Maine Public Law 2026 chapter 645 (LD 2007, approved 6 Apr 2026), 8 MRSA sections 1351 and 1352: operating or promoting an online sweepstakes game using a dual-currency system is a civil violation.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "me-pl645"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Chapter 645 PDF, sections 1351 (definitions) and 1352 (prohibition). The fetched text states no effective date, so effectiveFrom is left empty."
+    },
+    {
+      "key": "law-ok-sweepstakes",
+      "jurisdictionCode": "OK",
+      "checkType": "SWEEPSTAKES",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-promo-currency",
+      "jurisdictionCode": "OK",
+      "checkType": "PROMO_CURRENCY",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    },
+    {
+      "key": "law-ok-redemption",
+      "jurisdictionCode": "OK",
+      "checkType": "REDEMPTION",
+      "status": "RESTRICTED",
+      "origin": "STATE_LAW",
+      "notes": "Oklahoma SB 1589 (enacted over veto, effective 1 Nov 2026) amends 21 O.S. 941: online casino games played for any representative of value, including dual-currency systems, are a felony offense.",
+      "verificationStatus": "VERIFIED",
+      "sources": [
+        "ok-sb1589"
+      ],
+      "lastVerifiedAt": "2026-12-19T12:00:00Z",
+      "verifiedBy": "phase-2b-research",
+      "provenanceNotes": "Enrolled SB 1589 PDF, section 1 (definitions A.1 and A.2, offense B) and section 2 (effective date); status page shows veto overridden 14 May 2026. effectiveFrom is local midnight Central time.",
+      "effectiveFrom": "2026-11-01T05:00:00Z"
+    }
+  ],
+  "referralPrograms": []
+}
