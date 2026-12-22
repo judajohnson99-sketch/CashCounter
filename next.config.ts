@@ -8,6 +8,8 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  // Pin the workspace root to this repo so lockfiles in parent directories are never picked up.
+  turbopack: { root: import.meta.dirname },
   serverExternalPackages: ["@node-rs/argon2"],
   poweredByHeader: false,
   async headers() {
